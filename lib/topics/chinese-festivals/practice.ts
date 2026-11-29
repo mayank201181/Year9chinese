@@ -163,7 +163,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "spring-festival",
       question:
-        "Write the 2-character Chinese noun for the lucky **red packets** given to children at Spring Festival. (Type Simplified Hanzi or tone-marked Pinyin.)",
+        "Write the Chinese noun for the lucky **red packets** (or the money inside them) given to children at Spring Festival. (Type Simplified Hanzi or tone-marked Pinyin.)",
       answer: {
         type: "text",
         accept: ["红包", "hóngbāo", "压岁钱", "yāsuìqián"],
@@ -1131,7 +1131,7 @@ export const practice: TopicPractice = {
         "Check every character is Simplified Chinese and drop 很 after 比.",
       ],
       modelAnswer:
-        "我最喜欢的中国节日是春节，它在农历正月初一。(Wǒ zuì xǐhuan de Zhōngguó jiérì shì Chūnjié, tā zài Nónglì Zhēngyuè chūyī.) 去年除夕，我和家人在外婆家吃了丰盛的年夜饭，还一起去牛车水看了花灯。(Qùnián chúxī, wǒ hé jiārén zài wàipó jiā chīle fēngshèng de niányèfàn, hái yìqǐ qù Niúchēshuǐ kànle huādēng.) 我觉得春节比端午节更热闹，而且春节的红色和鱼象征好运和年年有余。(Wǒ juéde Chūnjié bǐ Duānwǔjié gèng rènao, érqiě Chūnjié de hóngsè hé yú xiàngzhēng hǎoyùn hé niánnián yǒuyú.) 虽然准备节日有点儿累，但是全家人团聚非常幸福。(Suīrán zhǔnbèi jiérì yǒudiǎnr lèi, dànshì quánjiārén tuánjù fēicháng xìngfú.) 明年春节，我打算帮妈妈贴春联，还要学包饺子！(Míngnián Chūnjié, wǒ dǎsuàn bāng māma tiē chūnlián, hái yào xué bāo jiǎozi!)",
+        "我最喜欢的中国节日是春节，它在农历正月初一。(Wǒ zuì xǐhuan de Zhōngguó jiérì shì Chūnjié, tā zài Nónglì Zhēngyuè chūyī.) 去年除夕，我和家人在外婆家吃了丰盛的年夜饭，还一起去牛车水看了花灯。(Qùnián chúxī, wǒ hé jiārén zài wàipó jiā chīle fēngshèng de niányèfàn, hái yìqǐ qù Niúchēshuǐ kànle huādēng.) 我觉得春节比端午节更热闹，而且春节的红色和鱼象征好运和年年有余。(Wǒ juéde Chūnjié bǐ Duānwǔjié gèng rènao, érqiě Chūnjié de hóngsè hé yú xiàngzhēng hǎoyùn hé niánnián yǒuyú.) 明年春节，我打算帮妈妈贴春联，还要学包饺子！(Míngnián Chūnjié, wǒ dǎsuàn bāng māma tiē chūnlián, hái yào xué bāo jiǎozi!)",
       markScheme: [
         {
           point: "Identifies a Chinese festival and its accurate lunar date (正月初一 / 正月十五 / 五月初五 / 八月十五).",
@@ -1171,7 +1171,7 @@ export const practice: TopicPractice = {
         "Explain that day 15 (正月十五 & 八月十五) is the full moon (满月), symbolising 团圆!",
       ],
       modelAnswer:
-        "中秋节吃月饼，纪念或讲述嫦娥奔月的传说；端午节吃粽子，为了纪念爱国诗人屈原；元宵节吃汤圆，庆祝新年第一个满月。(Zhōngqiūjié chī yuèbǐng, jiǎngshù Cháng'é bēn yuè de chuánshuō; Duānwǔjié chī zòngzi, wèile jìniàn àiguó shīrén Qū Yuán; Yuánxiāojié chī tāngyuán, qìngzhù xīnnián dì yī gè mǎnyuè.) 元宵节在正月十五，中秋节在八月十五，因为农历十五的月亮又大又圆，所以这两个节日都象征全家团圆！(Yuánxiāojié zài Zhēngyuè shíwǔ, Zhōngqiūjié zài Bāyuè shíwǔ, yīnwèi Nónglì shíwǔ de yuèliang yòu dà yòu yuán, suǒyǐ zhè liǎng gè jiérì dōu xiàngzhēng quánjiā tuányuán!)",
+        "中秋节吃月饼，讲述嫦娥奔月的传说；端午节吃粽子，为了纪念爱国诗人屈原；元宵节吃汤圆，庆祝新年第一个满月。(Zhōngqiūjié chī yuèbǐng, jiǎngshù Cháng'é bēn yuè de chuánshuō; Duānwǔjié chī zòngzi, wèile jìniàn àiguó shīrén Qū Yuán; Yuánxiāojié chī tāngyuán, qìngzhù xīnnián dì yī gè mǎnyuè.) 元宵节在正月十五，中秋节在八月十五，因为农历十五的月亮又大又圆，所以这两个节日都象征全家团圆！(Yuánxiāojié zài Zhēngyuè shíwǔ, Zhōngqiūjié zài Bāyuè shíwǔ, yīnwèi Nónglì shíwǔ de yuèliang yòu dà yòu yuán, suǒyǐ zhè liǎng gè jiérì dōu xiàngzhēng quánjiā tuányuán!)",
       markScheme: [
         {
           point: "Matches all three festival foods cleanly (月饼, 粽子, 汤圆/元宵).",

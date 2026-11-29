@@ -80,7 +80,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "Look for the dedicated classifier used for rooms inside a house.",
-          "层 counts storeys/floors of a building, whereas 張 and 把 are for furniture.",
+          "层 counts storeys/floors of a building, whereas 张 and 把 are for furniture.",
         ],
         explanation:
           "**间 (jiān)** is the specific classifier for rooms: **三间卧室** (sān jiān wòshì — three bedrooms). **层 (céng)** counts storeys/floors, not individual rooms.",
@@ -1501,15 +1501,15 @@ export const mcqPapers: Paper[] = [
           "having thirty storeys and express glass lifts",
           "floating on wooden stilts above a river",
           "combining every room into one studio flat",
-          "arranging rooms around a central south-facing courtyard",
+          "arranging rooms around a central enclosed courtyard",
         ],
         answerIndex: 3,
         hints: [
-          "Look at the final character 院 (yuán/yuàn) as in 院子 (courtyard).",
+          "Look at the final character 院 (yuàn) as in 院子 (courtyard).",
           "Historic Beijing homes face south (坐北朝南) to capture maximum winter sunlight.",
         ],
         explanation:
-          "A Beijing **四合院 (sìhéyuàn)** is a traditional courtyard residence **arranging rooms around a central south-facing courtyard (院子)** for winter sunshine (**坐北朝南**). High-rise flats with lifts are modern **公寓** or **组屋**.",
+          "A Beijing **四合院 (sìhéyuàn)** is a traditional courtyard residence **arranging rooms around a central courtyard (院子)**, with the main hall facing south for winter sunshine (**坐北朝南**). High-rise flats with lifts are modern **公寓** or **组屋**.",
       },
       {
         id: "house-furniture-m4-q14",

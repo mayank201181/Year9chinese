@@ -285,13 +285,13 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "wearing-clothes-glasses",
         question: "Which exact measure word pairs with **耳环 (ěrhuán — earrings)** in **妈妈戴着一___漂亮的银耳环**?",
-        options: ["顶 (dǐng)", "对 (duì)", "副 (fù)", "块 (kuài)"],
+        options: ["顶 (dǐng)", "对 (duì)", "条 (tiáo)", "块 (kuài)"],
         answerIndex: 1,
         hints: [
-          "顶 is for hats, 副 is for glasses, and 块 is for wristwatches.",
+          "顶 is for hats, 条 is for long thin items, and 块 is for wristwatches.",
           "Earrings come as a matching left-and-right set counted with duì.",
         ],
-        explanation: "Earrings take the measure word **对 (duì)**: **一对耳环 (yí duì ěrhuán)**. Students often pick **副 (fù)** by confusing earrings with glasses (**一副眼镜**), or **顶 (dǐng)** which belongs to hats.",
+        explanation: "Earrings take the measure word **对 (duì)**: **一对耳环 (yí duì ěrhuán)**. (**一副耳环** is also heard, so it is not offered here.) **条 (tiáo)** is for long, thin items like necklaces, and **顶 (dǐng)** belongs to hats.",
       },
       {
         id: "appearance-personality-m1-q18",
@@ -412,7 +412,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "我弟弟又聪明又懒。",
           "我表姐又很友好又很耐心。",
-          "王老师又幽默又严格。",
+          "王老师又幽默又粗心。",
           "我堂姐又聪明又勤快。",
         ],
         answerIndex: 3,
@@ -420,7 +420,7 @@ export const mcqPapers: Paper[] = [
           "Both adjectives inside 又…又… must share the SAME tone (both positive or both negative).",
           "Also NEVER place 很 inside 又…又…!",
         ],
-        explanation: "**我堂姐又聪明又勤快** links two positive traits (**聪明** clever and **勤快** hardworking) with NO **很**. Mixing positive + negative (**又聪明又懒**, **又幽默又严格**) or adding **很** is ungrammatical.",
+        explanation: "**我堂姐又聪明又勤快** links two positive traits (**聪明** clever and **勤快** hardworking) with NO **很**. Mixing positive + negative (**又聪明又懒**, **又幽默又粗心**) or adding **很** is ungrammatical.",
       },
       {
         id: "appearance-personality-m2-q06",
@@ -957,7 +957,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "comparing-people",
-        question: "Which sentence adds an **exact comparison AND a personality contrast** at IGCSE Grade-9 standard?",
+        question: "Which sentence adds an **exact comparison AND a 虽然…但是… contrast** at IGCSE Grade-9 standard?",
         options: [
           "虽然哥哥比我高十厘米，但是我跟他一样喜欢打篮球。",
           "哥哥是高十厘米，我和哥哥比一样喜欢打篮球。",
@@ -1129,7 +1129,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: ["条 counts long, flowing garments such as trousers, skirts, and dresses."],
-        explanation: "**连衣裙 (liányīqún — dress)** takes **条**: **一条连衣裙**. A common error is using **件** (for tops like **衬衫** and **毛衣**) or **双** (for shoes like **运动鞋**) with dresses and skirts.",
+        explanation: "**连衣裙 (liányīqún — dress)** takes **条**: **一条连衣裙**. **衬衫** and **毛衣** take **件**, and **运动鞋** takes **双**. (You may also hear **一件连衣裙**, but **条** is the standard pairing taught here.)",
       },
       {
         id: "appearance-personality-m4-q05",
@@ -1377,7 +1377,7 @@ export const mcqPapers: Paper[] = [
           "Check every verb (穿 vs 戴) AND every classifier (条, 副, 套, 双, 对, 件, 块) carefully!",
           "Which classifier belongs with 帽子 (hat)?",
         ],
-        explanation: "**戴着一副帽子** is wrong because hats take **顶 (dǐng)** (**一顶帽子**), NOT **副 (fù)** (which is exclusively for glasses/sunglasses). Many students verify **戴着** for a hat and miss the sneaked-in classifier mismatch!",
+        explanation: "**戴着一副帽子** is wrong because hats take **顶 (dǐng)** (**一顶帽子**), NOT **副 (fù)** (used for glasses/sunglasses and some matched sets, never hats). Many students verify **戴着** for a hat and miss the sneaked-in classifier mismatch!",
       },
       {
         id: "appearance-personality-m4-q19",
@@ -1495,7 +1495,7 @@ export const mcqPapers: Paper[] = [
         question: "Which pair of adjectives shares the **SAME polarity** so both words can legally go inside **又…又…**?",
         options: [
           "聪明和懒 (clever and lazy)",
-          "善良和严格 (kind and strict)",
+          "善良和粗心 (kind and careless)",
           "友好和害羞 (friendly and shy)",
           "懒和粗心 (lazy and careless)",
         ],
@@ -1710,7 +1710,7 @@ export const mcqPapers: Paper[] = [
           "In class: 很严格 (strict). After class: 开玩笑 (jokes → 幽默) and 耐心回答问题 (patient).",
           "Check which summary ALSO obeys 虽然…但是…, 有点儿, and same-polarity 又…又…!",
         ],
-        explanation: "**陈老师虽然上课时有点儿严格，但是课后又幽默又有耐心** captures both his classroom strictness and his after-class humour (**开玩笑**) and patience (**耐心回答**) while obeying every grammar rule. Note how **一点儿严格** and **又严格又粗心** fail both comprehension and grammar.",
+        explanation: "**陈老师虽然上课时有点儿严格，但是课后又幽默又有耐心** captures both his classroom strictness and his after-class humour (**开玩笑**) and patience (**耐心回答**) while obeying every grammar rule. Note how **一点儿严格** breaks the 有点儿 rule, and **又严格又粗心** contradicts the passage (he is never described as careless).",
       },
       {
         id: "appearance-personality-m5-q17",

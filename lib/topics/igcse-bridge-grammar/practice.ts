@@ -231,7 +231,7 @@ export const practice: TopicPractice = {
             accept: ["养", "yǎng"],
             display: "养 (yǎng)",
           },
-          hints: ["This 3rd-tone verb (yǎng) is always paired with 宠物 (chǒngwù)."],
+          hints: ["This 3rd-tone verb (yǎng) is the verb in 养宠物 (yǎng chǒngwù — to keep a pet)."],
           solution: ["养宠物 (yǎng chǒngwù) → 我家养了一只小狗。"],
         },
         {
@@ -506,7 +506,7 @@ export const practice: TopicPractice = {
             "Use 养了一只… or 两条… plus a personality adjective like 可爱 / 活泼.",
           ],
           modelAnswer:
-            "大家好！我叫林浩，今年十四岁，生日是四月九号。(Dàjiā hǎo! Wǒ jiào Lín Hào, jīnnián shísì suì, shēngrì shì Sìyuè jiǔ hào.) 我是新加坡人，现在跟家人住在一套公寓里。(Wǒ shì Xīnjiāpōrén, xiànzài gēn jiārén zhù zài yí tào gōngyù lǐ.) 我家有四口人：爸爸、妈妈、妹妹和我。(Wǒ jiā yǒu sì kǒu rén: bàba, māma, mèimei hé wǒ.) 我们还养了一只又聪明又活泼的小狗，它叫乐乐。(Wǒmen hái yǎngle yì zhī yòu cōngmíng yòu huópō de xiǎogǒu, tā jiào Lèle.)",
+            "大家好！我叫林浩，今年十四岁，生日是四月九号。(Dàjiā hǎo! Wǒ jiào Lín Hào, jīnnián shísì suì, shēngrì shì Sìyuè jiǔ hào.) 我是新加坡人，现在跟家人住在新加坡的一套公寓里。(Wǒ shì Xīnjiāpōrén, xiànzài gēn jiārén zhù zài Xīnjiāpō de yí tào gōngyù lǐ.) 我家有四口人：爸爸、妈妈、妹妹和我。(Wǒ jiā yǒu sì kǒu rén: bàba, māma, mèimei hé wǒ.) 我们还养了一只又聪明又活泼的小狗，它叫乐乐。(Wǒmen hái yǎngle yì zhī yòu cōngmíng yòu huópō de xiǎogǒu, tā jiào Lèle.)",
           markScheme: [
             {
               point: "Gives name and age accurately without 是 (叫… + 今年…岁).",
@@ -1136,7 +1136,7 @@ export const practice: TopicPractice = {
         "Include at least two paired connectives (因为…所以…, 虽然…但是…, 不但…而且…, 如果…就…).",
       ],
       modelAnswer:
-        "大家好！我叫陈思敏，今年十四岁，现在跟父母和弟弟住在新加坡，我家有四口人，还养了一只可爱的橘猫。(Dàjiā hǎo! Wǒ jiào Chén Sīmǐn, jīnnián shísì suì, xiànzài gēn fùmǔ hé dìdi zhù zài Xīnjiāpō, wǒ jiā yǒu sì kǒu rén, hái yǎngle yì zhī kě'ài de júmāo.) 每天早上我先起床、刷牙，然后吃早饭，最后七点一刻坐校车去东陵学校。(Měitiān zǎoshang wǒ xiān qǐchuáng, shuāyá, ránhòu chī zǎofàn, zuìhòu qīdiǎn yíkè zuò xiàochē qù Dōnglíng Xuéxiào.) 课余时间我经常弹钢琴，周末我常常弹钢琴弹一个小时。(Kèyú shíjiān wǒ jīngcháng tán gāngqín, zhōumò wǒ chángcháng tán gāngqín tán yí gè xiǎoshí.) 去年暑假，我和家人去过北京，爬了长城，非常难忘。(Qùnián shǔjià, wǒ hé jiārén qùguo Běijīng, pále Chángchéng, fēicháng nánwàng.) 因为我很喜欢中文，而且觉得学外语很有用，所以明年我打算参加IGCSE中文考试，将来想再去上海交流学习！(Yīnwèi wǒ hěn xǐhuan Zhōngwén, érqiě juéde xué wàiyǔ hěn yǒuyòng, suǒyǐ míngnián wǒ dǎsuàn cānjiā IGCSE Zhōngwén kǎoshì, jiānglái xiǎng zài qù Shànghǎi jiāoliú xuéxí!)",
+        "大家好！我叫陈思敏，今年十四岁，住在新加坡，我家有四口人，还养了一只可爱的橘猫。(Dàjiā hǎo! Wǒ jiào Chén Sīmǐn, jīnnián shísì suì, zhù zài Xīnjiāpō, wǒ jiā yǒu sì kǒu rén, hái yǎngle yì zhī kě'ài de júmāo.) 每天早上我先起床，然后吃早饭，最后坐校车去上学。(Měitiān zǎoshang wǒ xiān qǐchuáng, ránhòu chī zǎofàn, zuìhòu zuò xiàochē qù shàngxué.) 周末我经常弹钢琴，每次弹一个小时。(Zhōumò wǒ jīngcháng tán gāngqín, měicì tán yí gè xiǎoshí.) 去年暑假，我和家人去过北京，爬了长城。(Qùnián shǔjià, wǒ hé jiārén qùguo Běijīng, pále Chángchéng.) 因为我很喜欢中文，所以我打算明年参加IGCSE中文考试！(Yīnwèi wǒ hěn xǐhuan Zhōngwén, suǒyǐ wǒ dǎsuàn míngnián cānjiā IGCSE Zhōngwén kǎoshì!)",
       markScheme: [
         {
           point: "Accurate personal intro + household (口人) + pet (养 + classifier).",

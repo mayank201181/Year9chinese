@@ -537,14 +537,14 @@ export const mcqPapers: Paper[] = [
         guideRef: "stpvo-tenses-aspect",
         question: "Which sentence expresses a **future plan** negated accurately?",
         options: [
-          "下个周末我没打算去游泳。",
+          "下个周末我没打算了去游泳。",
           "下个周末我打算没去游泳。",
           "下个周末我不打算去游泳。",
           "下个周末我不打算去了游泳。",
         ],
         answerIndex: 2,
         explanation:
-          "Future intentions and mental verbs like `打算` (plan to) are negated with `不`, never `没` and never with past `了`: `下个周末我不打算去游泳`.",
+          "Future intentions and mental verbs like `打算` (plan to) are negated with `不` (not `没`), and never with past `了`: `下个周末我不打算去游泳`.",
         hints: [
           "Future plans and mental verbs (打算, 想) take 不, not 没.",
           "Check where 不 sits: directly before 打算.",

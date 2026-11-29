@@ -1118,7 +1118,7 @@ export const practice: TopicPractice = {
         "Use 因为爸爸对猫毛过敏，所以…… + 将来我想领养…….",
       ],
       modelAnswer:
-        "我哥哥有两只仓鼠和三条金鱼。虽然仓鼠很安静，但是每星期清理笼子有点儿麻烦。因为爸爸对猫毛过敏，所以我们不能养猫，所以将来我想领养一只温顺的乌龟。(Wǒ gēge yǒu liǎng zhī cāngshǔ hé sān tiáo jīnyú. Suīrán cāngshǔ hěn ānjìng, dànshì měi xīngqī qīnglǐ lóngzi yǒudiǎnr máfan. Yīnwèi bàba duì māomáo guòmǐn, suǒyǐ wǒmen bù néng yǎng māo, suǒyǐ jiānglái wǒ xiǎng lǐngyǎng yì zhī wēnshùn de wūguī.)",
+        "我哥哥有两只仓鼠和三条金鱼。虽然仓鼠很安静，但是每星期清理笼子有点儿麻烦。因为爸爸对猫毛过敏，所以我们不能养猫，因此将来我想领养一只温顺的乌龟。(Wǒ gēge yǒu liǎng zhī cāngshǔ hé sān tiáo jīnyú. Suīrán cāngshǔ hěn ānjìng, dànshì měi xīngqī qīnglǐ lóngzi yǒudiǎnr máfan. Yīnwèi bàba duì māomáo guòmǐn, suǒyǐ wǒmen bù néng yǎng māo, yīncǐ jiānglái wǒ xiǎng lǐngyǎng yì zhī wēnshùn de wūguī.)",
       markScheme: [
         {
           point: "Accurate animal counts & measure words: 两只仓鼠 and 三条金鱼",

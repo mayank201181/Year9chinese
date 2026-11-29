@@ -72,7 +72,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "local-facilities",
         question: "Choose the grammatically correct sentence for **'Near my home there is a supermarket and a library.'**",
         options: [
-          "在我家附近有一家超市和一个图书馆。",
+          "我家附近在一家超市和一个图书馆。",
           "附近我家有一家超市和一个图书馆。",
           "我家附近是在一家超市和一个图书馆。",
           "我家附近有一家超市和一个图书馆。",
@@ -80,10 +80,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "附近 (nearby) behaves like a position word and goes AFTER 我家.",
-          "Never add 在 before the Place in a Place + 有 + Object existence sentence!",
+          "Use 有 (not 在) as the verb in a Place + 有 + Object existence sentence!",
         ],
         explanation:
-          "**我家附近有一家超市和一个图书馆。** (Wǒ jiā fùjìn yǒu yì jiā chāoshì hé yí gè túshūguǎn.) places **附近** after **我家** and uses **有** without a leading 在.",
+          "**我家附近有一家超市和一个图书馆。** (Wǒ jiā fùjìn yǒu yì jiā chāoshì hé yí gè túshūguǎn.) places **附近** after **我家** and uses **有** (not 在) as the existence verb.",
       },
       {
         id: "neighbourhood-m1-q05",
@@ -153,7 +153,7 @@ export const mcqPapers: Paper[] = [
         question: "Choose the grammatically correct sentence for **'My home is very close to school.'**",
         options: [
           "我家跟学校很近。",
-          "我家到学校很近。",
+          "我家离开学校很近。",
           "我家是离学校很近。",
           "我家离学校很近。",
         ],
@@ -163,7 +163,7 @@ export const mcqPapers: Paper[] = [
           "Never insert 是 before 很近 or 很远!",
         ],
         explanation:
-          "**我家离学校很近。** (Wǒ jiā lí xuéxiào hěn jìn.) follows **`A 离 B + 很近`** without **是**. Using 跟, 到, or adding 是 is incorrect.",
+          "**我家离学校很近。** (Wǒ jiā lí xuéxiào hěn jìn.) follows **`A 离 B + 很近`** without **是**. Using 跟, 离开, or adding 是 is incorrect.",
       },
       {
         id: "neighbourhood-m1-q09",
@@ -353,7 +353,7 @@ export const mcqPapers: Paper[] = [
         question: "Choose the accurate Mandarin sentence for **'The MRT station is only 500 metres from my home.'**",
         options: [
           "地铁站离我家只有五百米。",
-          "地铁站到我家只有五百米。",
+          "地铁站离开我家只有五百米。",
           "地铁站跟我家是五百米。",
           "从地铁站我家离五百米。",
         ],
@@ -363,7 +363,7 @@ export const mcqPapers: Paper[] = [
           "Include 只有 (zhǐ yǒu — only has) right before 五百米.",
         ],
         explanation:
-          "**地铁站离我家只有五百米。** (Dìtiězhàn lí wǒ jiā zhǐ yǒu wǔbǎi mǐ.) follows **`A 离 B + 只有 + exact distance`**. A classic exam trap is translating 'from' with **到** or **跟** or inserting **是** instead of **离**.",
+          "**地铁站离我家只有五百米。** (Dìtiězhàn lí wǒ jiā zhǐ yǒu wǔbǎi mǐ.) follows **`A 离 B + 只有 + exact distance`**. A classic exam trap is translating 'from' with **离开** or **跟** or inserting **是** instead of **离**.",
       },
       {
         id: "neighbourhood-m1-q19",
@@ -569,7 +569,7 @@ export const mcqPapers: Paper[] = [
           "字 (zì) means 'character' — literally '十-character junction'.",
         ],
         explanation:
-          "**十字路口 (shízì lùkǒu)** literally means 'ten-character junction' because **十** looks exactly like a **+** crossroads!",
+          "**十字路口 (shízì lùkǒu)** literally means '十-character junction' because **十** looks exactly like a **+** crossroads!",
       },
       {
         id: "neighbourhood-m2-q09",
@@ -1311,17 +1311,17 @@ export const mcqPapers: Paper[] = [
         question: "Choose the grammatically accurate sentence for **'Opposite the school there is a sports centre.'**",
         options: [
           "学校对面有一个体育中心。",
-          "在学校对面有一个体育中心。",
+          "学校对面在一个体育中心。",
           "对面学校有一个体育中心。",
           "学校对面是一个体育中心有。",
         ],
         answerIndex: 0,
         hints: [
           "Position words like 对面 (opposite) always go AFTER the reference noun (学校).",
-          "Drop the leading 在 in a Place + 有 + Object existence sentence!",
+          "Use 有 (not 在) after the Place in a Place + 有 + Object existence sentence!",
         ],
         explanation:
-          "**学校对面有一个体育中心。** (Xuéxiào duìmiàn yǒu yí gè tǐyù zhōngxīn.) puts **对面** after **学校** and opens directly with **Place + 有**. Writing **在学校对面有…** (extra leading 在) or **对面学校…** (English word order) are the two biggest errors here.",
+          "**学校对面有一个体育中心。** (Xuéxiào duìmiàn yǒu yí gè tǐyù zhōngxīn.) puts **对面** after **学校** and opens directly with **Place + 有**. Writing **学校对面在…** (在 instead of 有) or **对面学校…** (English word order) are the two biggest errors here.",
       },
       {
         id: "neighbourhood-m4-q06",
@@ -1621,7 +1621,7 @@ export const mcqPapers: Paper[] = [
           "Only one option avoids all of those traps cleanly.",
         ],
         explanation:
-          "**我家附近有一个公园。地铁站离我家只有五百米，从我家到地铁站走路只要五分钟。** nails every rule: no leading **在**, **附近** after **我家**, **离** without **是**, **从…到…**, and **走路**. The distractors illustrate the exact errors examiners penalise: *在我家附近有*, *是五百米*, *骑地铁*, and *离…到…*.",
+          "**我家附近有一个公园。地铁站离我家只有五百米，从我家到地铁站走路只要五分钟。** nails every rule: no leading **在**, **附近** after **我家**, **离** without **是**, **从…到…**, and **走路**. The distractors illustrate the exact errors examiners penalise: *附近我家*, *是五百米*, *骑地铁*, and *离…到…*.",
       },
     ],
   },
@@ -2360,7 +2360,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "giving-directions",
-        question: "Read this student's draft:\n**① 在我家附近有一家医院。 ② 医院离学校很近。 ③ 从学校出来，往右拐在第一个路口。 ④ 医院就在你的左边。**\nWhich TWO sentences contain grammar errors?",
+        question: "Read this student's draft:\n**① 附近我家有一家医院。 ② 医院离学校很近。 ③ 从学校出来，往右拐在第一个路口。 ④ 医院就在你的左边。**\nWhich TWO sentences contain grammar errors?",
         options: [
           "Sentences ① and ②",
           "Sentences ② and ④",
@@ -2369,11 +2369,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Check ① for a forbidden leading word before 我家附近有.",
+          "Check ① for the position of 附近 relative to 我家.",
           "Check ③ for Place → Direction → Verb order at the intersection.",
         ],
         explanation:
-          "Sentence ① wrongly adds a leading **在** (*在我家附近有* → **我家附近有**), and sentence ③ wrongly places **在第一个路口** after **往右拐** (*往右拐在第一个路口* → **在第一个路口往右拐**). Sentences ② (**医院离学校很近**) and ④ (**医院就在你的左边**) are completely accurate.",
+          "Sentence ① wrongly puts **附近** before **我家** (*附近我家有* → **我家附近有**), and sentence ③ wrongly places **在第一个路口** after **往右拐** (*往右拐在第一个路口* → **在第一个路口往右拐**). Sentences ② (**医院离学校很近**) and ④ (**医院就在你的左边**) are completely accurate.",
       },
       {
         id: "neighbourhood-m6-q18",

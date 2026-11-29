@@ -97,7 +97,7 @@ export const morePapers: Paper[] = [
         guideRef: "igcse-self-intro-family-pets",
         marks: 3,
         question:
-          "Write two linked sentences in Simplified Chinese with tone-marked Pinyin describing your mother's sister's older daughter: include (1) one born physical feature, (2) one accessory she wears (glasses or a hat), and (3) two balanced positive personality traits linked together without extra intensity adverbs.",
+          "Write two linked sentences in Simplified Chinese with tone-marked Pinyin describing your mother's sister's daughter, who is older than you: include (1) one born physical feature, (2) one accessory she wears (glasses or a hat), and (3) two balanced positive personality traits linked together without extra intensity adverbs.",
         hints: [
           "Maternal older female cousin = 表姐 (biǎojiě); born features take 长着 (zhǎngzhe).",
           "Accessories like glasses or hats take 戴着 (dàizhe), NEVER 穿着.",
@@ -633,7 +633,7 @@ export const morePapers: Paper[] = [
           "Verify 100% Simplified Chinese (学, 习, 书, 虽, 为, 过, 两) before finishing.",
         ],
         modelAnswer:
-          "小明，你好！最近在学校我很忙，但是过得很开心。(Xiǎomíng, nǐ hǎo! Zuìjìn zài xuéxiào wǒ hěn máng, dànshì guò de hěn kāixīn.) 我最喜欢中文课，因为我们的中文老师不但非常耐心，而且特别幽默。(Wǒ zuì xǐhuan Zhōngwén kè, yīnwèi wǒmen de Zhōngwén lǎoshī búdàn fēicháng nàixīn, érqiě tèbié yōumò.) 虽然每天的科学和数学作业有点儿多，但是我觉得很有挑战性，也很有趣。(Suīrán měitiān de kēxué hé shùxué zuòyè yǒudiǎnr duō, dànshì wǒ juéde hěn yǒu tiǎozhànxìng, yě hěn yǒuqù.) 上个星期五放学以后，我跟同学在学校运动场踢足球踢了一个小时，大家都非常放松。(Shàng gè xīngqīwǔ fàngxué yǐhòu, wǒ gēn tóngxué zài xuéxiào yùndòngchǎng tī zúqiú tīle yí gè xiǎoshí, dàjiā dōu fēicháng fàngsōng.) 平时周末，我喜欢一边听轻音乐，一边在书房里复习生词。(Píngshí zhōumò, wǒ xǐhuan yìbiān tīng qīng yīnyuè, yìbiān zài shūfáng lǐ fùxí shēngcí.) 如果你明年暑假来新加坡，我就带你去东海岸骑自行车、吃美食。希望很快收到你的回信！(Rúguǒ nǐ míngnián shǔjià lái Xīnjiāpō, wǒ jiù dài nǐ qù Dōnghǎi'àn qí zìxíngchē, chī měishí. Xīwàng hěn kuài shōudào nǐ de huíxìn!)",
+          "小明，你好！(Xiǎomíng, nǐ hǎo!) 我们的中文老师不但非常耐心，而且特别幽默。(Wǒmen de Zhōngwén lǎoshī búdàn fēicháng nàixīn, érqiě tèbié yōumò.) 虽然数学作业有点儿多，但是很有趣。(Suīrán shùxué zuòyè yǒudiǎnr duō, dànshì hěn yǒuqù.) 上个星期五，我跟同学在运动场踢足球踢了一个小时。(Shàng gè xīngqīwǔ, wǒ gēn tóngxué zài yùndòngchǎng tī zúqiú tīle yí gè xiǎoshí.) 周末我喜欢一边听音乐，一边复习生词。(Zhōumò wǒ xǐhuan yìbiān tīng yīnyuè, yìbiān fùxí shēngcí.) 如果你明年暑假来新加坡，我就带你去东海岸骑自行车、吃美食。希望很快收到你的回信！(Rúguǒ nǐ míngnián shǔjià lái Xīnjiāpō, wǒ jiù dài nǐ qù Dōnghǎi'àn qí zìxíngchē, chī měishí. Xīwàng hěn kuài shōudào nǐ de huíxìn!)",
         markScheme: [
           {
             point: "Praises a favourite subject or teacher accurately using 不但…，而且….",

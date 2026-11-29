@@ -761,7 +761,7 @@ export const practice: TopicPractice = {
           question: "Translate **Maths is harder than History** into Simplified Mandarin (remember: NO **很**!).",
           answer: {
             type: "text",
-            accept: ["数学比历史难", "shùxué bǐ lìshǐ nán"],
+            accept: ["数学比历史难", "shùxué bǐ lìshǐ nán", "数学比历史更难", "shùxué bǐ lìshǐ gèng nán"],
             display: "数学比历史难 (Shùxué bǐ lìshǐ nán)",
           },
           traps: [
@@ -902,7 +902,7 @@ export const practice: TopicPractice = {
             "Comparison + future: 科学比历史更有趣，科学老师教得很好。明年十年级我打算选修中文和化学。",
           ],
           modelAnswer:
-            "我在唐林信托学校读九年级。我们从上午八点到下午三点半上课，每天有六节课。学校设施非常先进，我最喜欢科学实验室，每个星期三都在那里做实验。我觉得科学比历史更有趣，科学老师既幽默又耐心，教得很好。明年十年级我打算选修中文和化学，希望将来能考出好成绩。(Wǒ zài Tánglín Xìntuō Xuéxiào dú jiǔ niánjí. Wǒmen cóng shàngwǔ bā diǎn dào xiàwǔ sān diǎn bàn shàngkè, měitiān yǒu liù jié kè. Xuéxiào shèshī fēicháng xiānjìn, wǒ zuì xǐhuan kēxué shíyànshì, měi ge xīngqīsān dōu zài nàlǐ zuò shíyàn. Wǒ juéde kēxué bǐ lìshǐ gèng yǒuqù, kēxué lǎoshī jì yōumò yòu nàixīn, jiāo de hěn hǎo. Míngnián shí niánjí wǒ dǎsuàn xuǎnxiū Zhōngwén hé huàxué, xīwàng jiānglái néng kǎochū hǎo chéngjì.)",
+            "我在唐林信托学校读九年级。我们从上午八点到下午三点半上课，每天有六节课。我最喜欢科学实验室，每个星期三都在那里做实验。我觉得科学比历史更有趣，科学老师既幽默又耐心，教得很好。明年十年级我打算选修中文和化学。(Wǒ zài Tánglín Xìntuō Xuéxiào dú jiǔ niánjí. Wǒmen cóng shàngwǔ bā diǎn dào xiàwǔ sān diǎn bàn shàngkè, měitiān yǒu liù jié kè. Wǒ zuì xǐhuan kēxué shíyànshì, měi ge xīngqīsān dōu zài nàlǐ zuò shíyàn. Wǒ juéde kēxué bǐ lìshǐ gèng yǒuqù, kēxué lǎoshī jì yōumò yòu nàixīn, jiāo de hěn hǎo. Míngnián shí niánjí wǒ dǎsuàn xuǎnxiū Zhōngwén hé huàxué.)",
           markScheme: [
             {
               point: "Includes school hours (从……到……) and daily lesson count with 节",

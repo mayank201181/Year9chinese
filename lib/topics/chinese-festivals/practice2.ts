@@ -301,7 +301,7 @@ export const morePapers: Paper[] = [
           "Place 在滨海湾花园 BEFORE the simultaneous 一边…一边… actions, and finish with 象征全家团圆.",
         ],
         modelAnswer:
-          "中秋节在农历八月十五。那天晚上，月亮又大又圆。我们全家人一边在滨海湾花园赏月，一边吃冰皮月饼、喝绿茶，因为圆圆的月饼象征全家团圆。(Alternatively: 我们在滨海湾花园一边赏月，一边吃冰皮月饼、喝绿茶，因为圆圆的月饼象征全家团圆。)\nPinyin: Zhōngqiūjié zài Nónglì Bāyuè shíwǔ. Nàtiān wǎnshang, yuèliang yòu dà yòu yuán. Wǒmen quánjiārén zài Bīnhǎiwān Huāyuán yìbiān shǎngyuè, yìbiān chī bīngpí yuèbǐng, hē lǜchá, yīnwèi yuányuán de yuèbǐng xiàngzhēng quánjiā tuányuán.",
+          "中秋节在农历八月十五。那天晚上，月亮又大又圆。我们全家人在滨海湾花园一边赏月，一边吃冰皮月饼、喝绿茶，因为圆圆的月饼象征全家团圆。(Alternatively: 我们在滨海湾花园一边赏月，一边吃冰皮月饼、喝绿茶，因为圆圆的月饼象征全家团圆。)\nPinyin: Zhōngqiūjié zài Nónglì Bāyuè shíwǔ. Nàtiān wǎnshang, yuèliang yòu dà yòu yuán. Wǒmen quánjiārén zài Bīnhǎiwān Huāyuán yìbiān shǎngyuè, yìbiān chī bīngpí yuèbǐng, hē lǜchá, yīnwèi yuányuán de yuèbǐng xiàngzhēng quánjiā tuányuán.",
         markScheme: [
           {
             point: "Translates the lunar date accurately as 农历八月十五 without an illegal 初.",
@@ -429,7 +429,7 @@ export const morePapers: Paper[] = [
         guideRef: "festival-comparisons-writing",
         marks: 3,
         question:
-          "Spot ALL SIX Traditional characters (`繁体字`) hiding in this Year 9 draft, pair each one with its standard Simplified Chinese (`简体字`) replacement, and rewrite the entire sentence cleanly with tone-marked Pinyin:\n`在中国傳統節日里，人们划龍舟、看花燈，一起慶祝全家团圓。`",
+          "Spot ALL SIX Traditional characters (`繁体字`) hiding in this Year 9 draft, pair each one with its standard Simplified Chinese (`简体字`) replacement, and rewrite the entire sentence cleanly with tone-marked Pinyin:\n`在中国傳统節日里，人们划龍舟、看花燈，一起慶祝全家团圓。`",
         hints: [
           "Check the six target characters highlighted in Exam Mistakes: 传统, 节日, 龙舟, 花灯, 庆祝, 团圆.",
           "Scan every single character carefully from left to right so you don't miss the last one!",
@@ -571,7 +571,7 @@ export const morePapers: Paper[] = [
           "Include 农历正月初一, 象征 (e.g. 年年高升 or 好运), and 明年我打算….",
         ],
         modelAnswer:
-          "我最喜欢的中国节日是春节，它在农历正月初一。去年春节，我和家人在牛车水吃了又香又甜的年糕，还看了漂亮的生肖花灯。我觉得春节比中秋节更热闹，因为年糕象征年年高升，红色象征好运。明年春节，我打算帮妈妈贴春联，还要去外婆家拜年！\n(Wǒ zuì xǐhuan de Zhōngguó jiérì shì Chūnjié, tā zài Nónglì Zhēngyuè chūyī. Qùnián Chūnjié, wǒ hé jiārén zài Niúchēshuǐ chīle yòu xiāng yòu tián de niángāo, hái kànle piàoliang de shēngxiào huādēng. Wǒ juéde Chūnjié bǐ Zhōngqiūjié gèng rènao, yīnwèi niángāo xiàngzhēng niánnián gāoshēng, hóngsè xiàngzhēng hǎoyùn. Míngnián Chūnjié, wǒ dǎsuàn bāng māma tiē chūnlián, hái yào qù wàipó jiā bàinián!)",
+          "我最喜欢的中国节日是春节，它在农历正月初一。去年春节，我和家人在牛车水吃了又香又甜的年糕。我觉得春节比中秋节更热闹，因为年糕象征年年高升。明年春节，我打算帮妈妈贴春联！\n(Wǒ zuì xǐhuan de Zhōngguó jiérì shì Chūnjié, tā zài Nónglì Zhēngyuè chūyī. Qùnián Chūnjié, wǒ hé jiārén zài Niúchēshuǐ chīle yòu xiāng yòu tián de niángāo. Wǒ juéde Chūnjié bǐ Zhōngqiūjié gèng rènao, yīnwèi niángāo xiàngzhēng niánnián gāoshēng. Míngnián Chūnjié, wǒ dǎsuàn bāng māma tiē chūnlián!)",
         markScheme: [
           {
             point: "Repairs BOTH grammar traps: 在牛车水 before verb AND 更热闹 / 热闹得多 without 很.",
@@ -645,7 +645,7 @@ export const morePapers: Paper[] = [
           "Double-check: no *初十五*, no *比…很*, Place BEFORE verb, and keep 了 (specific past) distinct from 过 (life experience).",
         ],
         modelAnswer:
-          "在新加坡，我最喜欢春节（农历正月初一）和中秋节（农历八月十五）。去年春节，我和家人在牛车水看了舞狮表演，还在外婆家吃了年夜饭、捞了鱼生。我以前也在滨海湾看过端午节的龙舟比赛，非常精彩！我觉得春节比中秋节更热闹，因为到处都有红色的花灯和鞭炮声；不过中秋节圆圆的月饼象征全家团圆，同样非常温馨。明年春节，我打算自己学写春联，也祝大家新年快乐，恭喜发财！\n(Zài Xīnjiāpō, wǒ zuì xǐhuan Chūnjié (Nónglì Zhēngyuè chūyī) hé Zhōngqiūjié (Nónglì Bāyuè shíwǔ). Qùnián Chūnjié, wǒ hé jiārén zài Niúchēshuǐ kànle wǔshī biǎoyǎn, hái zài wàipó jiā chīle niányèfàn, lāole yúshēng. Wǒ yǐqián yě zài Bīnhǎiwān kànguo Duānwǔjié de lóngzhōu bǐsài, fēicháng jīngcǎi! Wǒ juéde Chūnjié bǐ Zhōngqiūjié gèng rènao, yīnwèi dàochù dōu yǒu hóngsè de huādēng hé biānpào shēng; búguò Zhōngqiūjié yuányuán de yuèbǐng xiàngzhēng quánjiā tuányuán, tóngyàng fēicháng wēnxīn. Míngnián Chūnjié, wǒ dǎsuàn zìjǐ xué xiě chūnlián, yě zhù dàjiā Xīnnián kuàilè, Gōngxǐ fācái!)",
+          "在新加坡，我最喜欢春节（农历正月初一）和中秋节（农历八月十五）。去年春节，我和家人在牛车水看了舞狮表演。我以前也在滨海湾看过端午节的龙舟比赛。我觉得春节比中秋节更热闹，不过中秋节圆圆的月饼象征全家团圆。明年春节，我打算自己学写春联，也祝大家新年快乐，恭喜发财！\n(Zài Xīnjiāpō, wǒ zuì xǐhuan Chūnjié (Nónglì Zhēngyuè chūyī) hé Zhōngqiūjié (Nónglì Bāyuè shíwǔ). Qùnián Chūnjié, wǒ hé jiārén zài Niúchēshuǐ kànle wǔshī biǎoyǎn. Wǒ yǐqián yě zài Bīnhǎiwān kànguo Duānwǔjié de lóngzhōu bǐsài. Wǒ juéde Chūnjié bǐ Zhōngqiūjié gèng rènao, búguò Zhōngqiūjié yuányuán de yuèbǐng xiàngzhēng quánjiā tuányuán. Míngnián Chūnjié, wǒ dǎsuàn zìjǐ xué xiě chūnlián, yě zhù dàjiā Xīnnián kuàilè, Gōngxǐ fācái!)",
         markScheme: [
           {
             point: "Introduces two Chinese festivals with BOTH accurate lunar dates (正月初一 / 八月十五 / 五月初五 / 正月十五).",

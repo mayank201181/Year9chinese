@@ -245,10 +245,10 @@ export const morePapers: Paper[] = [
         guideRef: "visiting-relatives",
         marks: 4,
         question:
-          "Rewrite this faulty Year 9 passage in accurate Simplified Mandarin (with tone-marked Pinyin underneath), fixing **FOUR** distinct mistakes:\n*'我家有五个口人。我爸爸的妹妹是我的阿姨，她在上海住。每年暑假我们坐飞机去上海看见她。'*",
+          "Rewrite this faulty Year 9 passage in accurate Simplified Mandarin (with tone-marked Pinyin underneath), fixing **FOUR** distinct mistakes:\n*'我家有五个口人。我爸爸的妹妹是我的阿姨，她在住上海。每年暑假我们坐飞机去上海看见她。'*",
         hints: [
           "Mistake 1: Check the double classifier 五个口人. Mistake 2: Check father's sister (爸爸的妹妹).",
-          "Mistake 3: Check residence word order (在上海住). Mistake 4: Check the verb for warmly visiting a relative (看见).",
+          "Mistake 3: Check residence word order (在住上海). Mistake 4: Check the verb for warmly visiting a relative (看见).",
         ],
         modelAnswer:
           "Corrected Mandarin: 我家有五口人。我爸爸的妹妹是我的姑姑，她住在上海。每年暑假我们坐飞机去上海看望她。\nPinyin: Wǒ jiā yǒu wǔ kǒu rén. Wǒ bàba de mèimei shì wǒ de gūgu, tā zhù zài Shànghǎi. Měinián shǔjià wǒmen zuò fēijī qù Shànghǎi kànwàng tā.",
@@ -262,7 +262,7 @@ export const morePapers: Paper[] = [
             keywords: ["姑姑", "gūgu"],
           },
           {
-            point: "Fixes residence word order from 在上海住 to 住在上海 (zhù zài Shànghǎi)",
+            point: "Fixes residence word order from 在住上海 to 住在上海 (zhù zài Shànghǎi)",
             keywords: ["住在上海", "zhù zài shànghǎi"],
           },
           {
@@ -321,7 +321,7 @@ export const morePapers: Paper[] = [
           "Apply the paternal-brother rule (堂) vs father's-sister rule (表), and compare both cousins' ages (16 and 11) against 周浩's age (14).",
         ],
         modelAnswer:
-          "1. 周浩's paternal family surname is Zhōu (周); 林美 carries surname Lín because her mother 周芳 married Mr Lin and children traditionally inherit their husband's/father's surname.\n2. 周浩 calls 周强 (father's older brother) 伯伯 (bóbo) and 周芳 (father's sister) 姑姑 (gūgu).\n3. 周浩 calls 周杰 堂哥 (tánggē) — father's brother's son (same surname → 堂) and older than 14 (16 > 14 → 哥).\n4. 周浩 calls 林美 表妹 (biǎomèi) — father's sister's daughter (different surname → 表) and younger than 14 (11 < 14 → 妹).",
+          "1. 周浩's paternal family surname is Zhōu (周); 林美 carries surname Lín because her mother 周芳 married Mr Lin and children traditionally inherit their father's surname (周芳's husband's).\n2. 周浩 calls 周强 (father's older brother) 伯伯 (bóbo) and 周芳 (father's sister) 姑姑 (gūgu).\n3. 周浩 calls 周杰 堂哥 (tánggē) — father's brother's son (same surname → 堂) and older than 14 (16 > 14 → 哥).\n4. 周浩 calls 林美 表妹 (biǎomèi) — father's sister's daughter (different surname → 表) and younger than 14 (11 < 14 → 妹).",
         markScheme: [
           {
             point: "Identifies paternal surname Zhōu and explains 林美 takes her father's/husband's surname Lín",
@@ -507,7 +507,7 @@ export const morePapers: Paper[] = [
         guideRef: "visiting-relatives",
         marks: 4,
         question:
-          "Read the passage carefully and answer all four questions in English (citing the Mandarin title for part 1):\n**我叫苏晴，住在新加坡。我妈妈有一个哥哥和一个妹妹。哥哥住在悉尼，是一位很有经验的律师；妹妹住在香港，在一家餐厅当厨师。虽然他们离新加坡都很远，但是我们常常在网上聊天儿。去年冬天我们全家坐飞机去香港看望了妹妹一家，还和表弟一起去了公园。**\n(1) What Mandarin title should 苏晴 call her mother's brother, and what is his job? (2) Where does mother's sister work and what is her job? (3) How do they stay in touch despite living far away? (4) When did 苏晴's family travel to Hong Kong and which cousin went to the park with 苏晴?",
+          "Read the passage carefully and answer all four questions in English (citing the Mandarin title for part 1):\n**我叫苏晴，住在新加坡。我妈妈有一个哥哥和一个妹妹。哥哥住在悉尼，是一位很有经验的律师；妹妹住在香港，在一家餐厅当厨师。虽然他们离新加坡都很远，但是我们常常在网上聊天儿。去年冬天我们全家坐飞机去香港看望了阿姨一家，还和表弟一起去了公园。**\n(1) What Mandarin title should 苏晴 call her mother's brother, and what is his job? (2) Where does mother's sister work and what is her job? (3) How do they stay in touch despite living far away? (4) When did 苏晴's family travel to Hong Kong and which cousin went to the park with 苏晴?",
         hints: [
           "Remember that mother's older brother does NOT take 伯伯! Check 律师 (lawyer) and 厨师 (chef).",
           "Scan 常常在网上聊天儿 (how they stay in touch) and 去年冬天 / 表弟 (when and which cousin).",
@@ -654,7 +654,7 @@ export const morePapers: Paper[] = [
           "Include 虽然…但是… or 不但…而且… with 关系很好 / 相处得很好 / 互相照顾, then close with 打算 or 希望!",
         ],
         modelAnswer:
-          "去年春节，我们全家去外公外婆家参加了一次难忘的家庭聚会。我家有五口人，那天还来了舅舅、舅妈和两个表妹，舅舅是一位很有经验的医生。晚上大家一起吃了团圆饭，一边包饺子一边聊天儿，还拍了一张全家福，家里非常热闹！虽然大家平时都很忙，但是我们关系非常亲密，常常互相照顾。今年暑假我打算再去新加坡看望外婆，希望她身体健康！\nQùnián Chūnjié, wǒmen quánjiā qù wàigōng wàipó jiā cānjiā le yí cì nánwàng de jiātíng jùhuì. Wǒ jiā yǒu wǔ kǒu rén, nàtiān hái lái le jiùjiu, jiùmā hé liǎng gè biǎomèi, jiùjiu shì yí wèi hěn yǒu jīngyàn de yīshēng. Wǎnshang dàjiā yìqǐ chī le tuányuánfàn, yìbiān bāo jiǎozi yìbiān liáotiānr, hái pāi le yì zhāng quánjiāfú, jiālǐ fēicháng rènao! Suīrán dàjiā píngshí dōu hěn máng, dànshì wǒmen guānxi fēicháng qīnmì, chángcháng hùxiāng zhàogù. Jīnnián shǔjià wǒ dǎsuan zài qù Xīnjiāpō kànwàng wàipó, xīwàng tā shēntǐ jiànkāng!",
+          "去年春节，我们全家去外公外婆家参加了一次难忘的家庭聚会。我家有五口人，那天还来了舅舅、舅妈和两个表妹。晚上大家一起吃了团圆饭，一边包饺子一边聊天儿，家里非常热闹！虽然大家平时都很忙，但是我们关系非常亲密，常常互相照顾。今年暑假我打算再去新加坡看望外婆！\nQùnián Chūnjié, wǒmen quánjiā qù wàigōng wàipó jiā cānjiā le yí cì nánwàng de jiātíng jùhuì. Wǒ jiā yǒu wǔ kǒu rén, nàtiān hái lái le jiùjiu, jiùmā hé liǎng gè biǎomèi. Wǎnshang dàjiā yìqǐ chī le tuányuánfàn, yìbiān bāo jiǎozi yìbiān liáotiānr, jiālǐ fēicháng rènao! Suīrán dàjiā píngshí dōu hěn máng, dànshì wǒmen guānxi fēicháng qīnmì, chángcháng hùxiāng zhàogù. Jīnnián shǔjià wǒ dǎsuan zài qù Xīnjiāpō kànwàng wàipó!",
         markScheme: [
           {
             point: "Names the host and at least two exact paternal/maternal relative titles",

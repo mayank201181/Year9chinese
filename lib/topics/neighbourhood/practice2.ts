@@ -230,7 +230,7 @@ export const morePapers: Paper[] = [
           "Sentence (3) breaks Place → Direction → Verb order; Sentence (4) wrongly negates 比 with 不.",
         ],
         modelAnswer:
-          "1) 学校附近有一个大公园和一家银行。(Xuéxiào fùjìn yǒu yí gè dà gōngyuán hé yì jiā yínháng.) — Drop the leading 在 before an existence sentence and read 银行 as yínháng (not yínxíng). 2) 体育中心离我家很近，走路五分钟。(Tǐyù zhōngxīn lí wǒ jiā hěn jìn, zǒulù wǔ fēnzhōng.) — Replace 跟 with 离 (lí). 3) 从我家出来，在第一个红绿灯往左拐。(Cóng wǒ jiā chūlái, zài dì-yī gè hónglǜdēng wǎng zuǒ guǎi.) — Put the place 在第一个红绿灯 BEFORE the turn 往左拐. 4) 农村没有城市那么方便，但是风景很美。(Nóngcūn méiyǒu chéngshì nàme fāngbiàn, dànshì fēngjǐng hěn měi.) — Replace *比…不方便* with 没有…(那么)方便.",
+          "1) 学校附近有一个大公园和一家银行。(Xuéxiào fùjìn yǒu yí gè dà gōngyuán hé yì jiā yínháng.) — Drop the unnecessary leading 在 (standard pattern: Place + 有 + Object) and read 银行 as yínháng (not yínxíng). 2) 体育中心离我家很近，走路五分钟。(Tǐyù zhōngxīn lí wǒ jiā hěn jìn, zǒulù wǔ fēnzhōng.) — Replace 跟 with 离 (lí). 3) 从我家出来，在第一个红绿灯往左拐。(Cóng wǒ jiā chūlái, zài dì-yī gè hónglǜdēng wǎng zuǒ guǎi.) — Put the place 在第一个红绿灯 BEFORE the turn 往左拐. 4) 农村没有城市那么方便，但是风景很美。(Nóngcūn méiyǒu chéngshì nàme fāngbiàn, dànshì fēngjǐng hěn měi.) — Replace *比…不方便* with 没有…(那么)方便.",
         markScheme: [
           {
             point: "Corrects sentence (1) by dropping leading 在 and fixing the polyphone to yínháng",
@@ -295,7 +295,7 @@ export const morePapers: Paper[] = [
         guideRef: "comparing-neighbourhoods",
         marks: 5,
         question:
-          "Write an IGCSE 0547 blog post (85–105 characters in Simplified Chinese with tone-marked Pinyin) evaluating **countryside life vs city centre life**: mention two strengths of the city centre, two strengths of the countryside, one clear drawback of the countryside (e.g. transport or hospital access), and conclude with where you would prefer to live in the future and why.",
+          "Write an IGCSE 0547 blog post (130–150 characters in Simplified Chinese with tone-marked Pinyin) evaluating **countryside life vs city centre life**: mention two strengths of the city centre, two strengths of the countryside, one clear drawback of the countryside (e.g. transport or hospital access), and conclude with where you would prefer to live in the future and why.",
         hints: [
           "Open with city strengths using 比…得多 and 不但…而且… (方便, 交通发达, 热闹, 地铁站, 购物中心).",
           "Introduce countryside drawbacks with 不过 / 没有市中心那么方便 / 离医院比较远.",
@@ -625,7 +625,7 @@ export const morePapers: Paper[] = [
         guideRef: "comparing-neighbourhoods",
         marks: 5,
         question:
-          "Write a structured IGCSE 0547 speech (90–110 characters in Simplified Chinese with tone-marked Pinyin) titled **'My Ideal Neighbourhood'**: (1) describe your current neighbourhood amenities and school commute, (2) mention one thing you wish were better in your current area, (3) compare your ideal area with a crowded downtown using a comparative structure, (4) state two environmental or lifestyle features your ideal neighbourhood must have, and (5) finish with a clear personal conclusion.",
+          "Write a structured IGCSE 0547 speech (140–160 characters in Simplified Chinese with tone-marked Pinyin) titled **'My Ideal Neighbourhood'**: (1) describe your current neighbourhood amenities and school commute, (2) mention one thing you wish were better in your current area, (3) compare your ideal area with a crowded downtown using a comparative structure, (4) state two environmental or lifestyle features your ideal neighbourhood must have, and (5) finish with a clear personal conclusion.",
         hints: [
           "Current area: 我家附近有… + 我家离学校不远，坐公共汽车只要十五分钟 + 唯一不太方便的是…有点儿吵.",
           "Ideal comparison: 我理想的社区没有市中心那么吵，但是交通一样方便.",

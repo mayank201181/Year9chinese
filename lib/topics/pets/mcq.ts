@@ -357,7 +357,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "describing-pets",
-        question: "Why does *我的小狗又可爱又淘气* sound awkward to native speakers, and how should you fix it?",
+        question: "Why do teachers often advise against *我的小狗又可爱又淘气* in exam writing, and what is the safer rewrite?",
         options: [
           "Insert 是 before the first 又 so it becomes 是又可爱又淘气.",
           "Swap the two adjectives around to write 又淘气又可爱.",
@@ -367,10 +367,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Check the tone of 可爱 (positive) versus 淘气 (mildly negative).",
-          "又……又…… requires both adjectives to share the same positive or negative tone.",
+          "For exam writing, keep both adjectives in 又……又…… the same positive or negative tone.",
         ],
         explanation:
-          "**又……又……** only pairs adjectives with the same positive or negative tone. Because **可爱** (cute) is positive and **淘气** (naughty) is mildly negative, you should split them with contrast: **很可爱，可是有点儿淘气**. Swapping their order or inserting **是** / **很** does not fix the tone clash.",
+          "In exam writing, **又……又……** is safest with two adjectives of the same positive or negative tone (native speakers do say 又可爱又淘气 affectionately, but examiners reward the clearer contrast). Because **可爱** (cute) is positive and **淘气** (naughty) is mildly negative, you should split them with contrast: **很可爱，可是有点儿淘气**. Swapping their order or inserting **是** / **很** does not fix the tone clash.",
       },
     ],
   },
@@ -929,7 +929,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "reasons-for-against-pets",
-        question: "A student wants to say *\"Although Dad does not like dogs, he agreed to let me keep a rabbit.\"* Where must **虽然** sit?",
+        question: "A student wants to say *\"Although Dad does not like dogs, he agreed to let me keep a rabbit.\"* Which sentence is correct?",
         options: [
           "爸爸不喜欢狗虽然，但是他同意我养兔子。",
           "虽然爸爸不喜欢狗，但是他同意我养兔子。",
@@ -1109,7 +1109,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "reasons-for-against-pets",
-        question: "Two clauses have DIFFERENT subjects — Dad (**爸爸**) is allergic to cat fur, yet our family (**我们**) keeps five goldfish. Where MUST **虽然** sit?",
+        question: "Two clauses have DIFFERENT subjects — Dad (**爸爸**) is allergic to cat fur, yet our family (**我们**) keeps five goldfish. Which sentence places **虽然** correctly?",
         options: [
           "虽然爸爸对猫毛过敏，但是我们养了五条金鱼。",
           "爸爸对猫毛过敏虽然，但是我们养了五条金鱼。",
@@ -1118,11 +1118,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "When two clauses have different subjects, 虽然 must open the first clause before the first subject.",
+          "When two clauses have different subjects, 虽然 most naturally opens the first clause, before the first subject.",
           "但是 always opens the second contrasting clause.",
         ],
         explanation:
-          "When the two clauses have different subjects (**爸爸** vs **我们**), **虽然** must stand **before** the first subject: **虽然爸爸对猫毛过敏，但是我们养了五条金鱼。** Putting **虽然** after the predicate or inside the **但是** clause breaks Mandarin clause grammar.",
+          "When the two clauses have different subjects (**爸爸** vs **我们**), **虽然** most naturally stands **before** the first subject (爸爸虽然…… is also acceptable): **虽然爸爸对猫毛过敏，但是我们养了五条金鱼。** Putting **虽然** after the predicate or inside the **但是** clause breaks Mandarin clause grammar.",
       },
       {
         id: "pets-m3-q19",
@@ -1330,20 +1330,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "common-pets-measure-words",
-        question: "In everyday Beijing speech, people sometimes say **一条大狗** for a big lean dog like a greyhound, yet NEVER say *一条仓鼠*. Why?",
+        question: "In everyday Mandarin, people often say **一条狗** for a dog, yet NEVER say *一条仓鼠*. Why?",
         options: [
           "Because hamsters live in glass tanks instead of parks.",
           "Because 条 is only allowed for animals with dark fur.",
           "Because 仓鼠 cannot be preceded by any number word.",
-          "Because large lean dogs look long-bodied, whereas hamsters are compact.",
+          "Because dogs have a long body shape, whereas hamsters are small and compact.",
         ],
         answerIndex: 3,
         hints: [
           "Recall the visual shape rule behind 条 (tiáo) versus 只 (zhī).",
-          "Picture the silhouette of a tall wolfhound beside a tiny round hamster.",
+          "Picture the long body of a dog beside a tiny round hamster.",
         ],
         explanation:
-          "**条 (tiáo)** highlights a long, stretched silhouette — which speakers occasionally extend to large lean dogs (**一条大狗**), whereas a tiny round hamster (**仓鼠**) never looks long and strictly takes **只 (一只仓鼠)**.",
+          "**条 (tiáo)** highlights a long, stretched silhouette — which is why dogs commonly take **条** as well as **只** (**一条狗 / 一只狗**), whereas a tiny round hamster (**仓鼠**) never looks long and strictly takes **只 (一只仓鼠)**.",
       },
       {
         id: "pets-m4-q10",
@@ -2037,7 +2037,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "reasons-for-against-pets",
-        question: "What does the SPCA Singapore animal-welfare slogan **领养代替购买 (lǐngyǎng dàitì gòumǎi)** encourage families to do?",
+        question: "What does the animal-welfare slogan **领养代替购买 (lǐngyǎng dàitì gòumǎi)** encourage families to do?",
         options: [
           "adopt a pet instead of buying one",
           "train a puppy instead of bathing it",

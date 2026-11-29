@@ -136,7 +136,7 @@ export const morePapers: Paper[] = [
           "Combine 聪明 and 忠诚 with 又……又……; then place 有点儿 right BEFORE 淘气 and add 常常咬我的袜子.",
         ],
         modelAnswer:
-          "The frame 又……又…… (yòu…yòu…) requires two adjectives with matching tone polarity (both favourable or both unfavourable). Because 可爱 (cute) is positive while 淘气 (naughty) is mildly negative, pairing them in *又可爱又淘气* sounds unnatural.\n1) Positive pair: 我的小狗又聪明又忠诚。(Wǒ de xiǎogǒu yòu cōngmíng yòu zhōngchéng.)\n2) Mild quirk with concrete habit: 可是它有时候有点儿淘气，常常咬我的袜子。(Kěshì tā yǒushíhou yǒudiǎnr táoqì, chángcháng yǎo wǒ de wàzi.)",
+          "The frame 又……又…… (yòu…yòu…) requires two adjectives with matching tone polarity (both favourable or both unfavourable). Because 可爱 (cute) is positive while 淘气 (naughty) is mildly negative, pairing them in *又可爱又淘气* is weaker exam style, even though it is heard in casual speech.\n1) Positive pair: 我的小狗又聪明又忠诚。(Wǒ de xiǎogǒu yòu cōngmíng yòu zhōngchéng.)\n2) Mild quirk with concrete habit: 可是它有时候有点儿淘气，常常咬我的袜子。(Kěshì tā yǒushíhou yǒudiǎnr táoqì, chángcháng yǎo wǒ de wàzi.)",
         markScheme: [
           {
             point: "Explains that 又……又…… requires two adjectives with matching positive/negative tone",
@@ -425,11 +425,11 @@ export const morePapers: Paper[] = [
         question:
           "Explain the placement rule for Mandarin's concession connective (*'although'*) when two clauses have DIFFERENT subjects versus a SHARED subject, then translate BOTH sentences into Simplified Chinese with tone-marked Pinyin: (1) *'Although Mum is afraid of snakes, my older brother wants to keep a small lizard.'* (2) *'Although keeping a puppy is tiring, it brings our family a lot of joy.'*",
         hints: [
-          "When Clause 1 and Clause 2 have DIFFERENT subjects (妈妈 vs 哥哥), 虽然 MUST stand BEFORE the first subject.",
+          "When Clause 1 and Clause 2 have DIFFERENT subjects (妈妈 vs 哥哥), 虽然 most naturally stands BEFORE the first subject.",
           "When both clauses share the same topic/subject, 虽然 may sit either before or after it; lizard = 蜥蜴 (xīyì, classifier 只).",
         ],
         modelAnswer:
-          "When two clauses have different subjects, 虽然 (suīrán) MUST come BEFORE the first subject. When both clauses share the same subject, 虽然 can sit either before or right after the subject.\n(1) 虽然妈妈很害怕蛇，但是哥哥想养一只小蜥蜴。(Suīrán māma hěn hàipà shé, dànshì gēge xiǎng yǎng yì zhī xiǎo xīyì.)\n(2) 养小狗虽然很累，但是它给我们全家带来了很多快乐。(Yǎng xiǎogǒu suīrán hěn lèi, dànshì tā gěi wǒmen quánjiā dàilái le hěn duō kuàilè.)",
+          "When two clauses have different subjects, 虽然 (suīrán) most naturally comes BEFORE the first subject (placing it after the first subject is also acceptable). When both clauses share the same subject, 虽然 can sit either before or right after the subject.\n(1) 虽然妈妈很害怕蛇，但是哥哥想养一只小蜥蜴。(Suīrán māma hěn hàipà shé, dànshì gēge xiǎng yǎng yì zhī xiǎo xīyì.)\n(2) 养小狗虽然很累，但是它给我们全家带来了很多快乐。(Yǎng xiǎogǒu suīrán hěn lèi, dànshì tā gěi wǒmen quánjiā dàilái le hěn duō kuàilè.)",
         markScheme: [
           {
             point: "States clearly that with different subjects 虽然 sits before the first subject, whereas with a shared subject it can sit before or after",
@@ -601,7 +601,7 @@ export const morePapers: Paper[] = [
           "Commit to STPVO chores (e.g. 每天早上喂食, 每星期清理笼子/猫砂盆, 放学后在客厅陪它玩儿) and close with 希望你们同意我们从动物收容所领养一只温顺的小兔子/小猫！",
         ],
         modelAnswer:
-          "爸爸妈妈：虽然我知道照顾宠物很花时间，出门旅游也不太方便，但是我已经做好准备了。养一只小兔子不但能陪伴我、帮我放学后放松心情，而且能培养我的责任感。我答应每天早上七点在客厅给它喂食、换干净的水，每星期六清理一次笼子。另外，我们可以从动物收容所领养代替购买。希望你们同意我下个假期领养一只温顺的小兔子！(Bàba māma: Suīrán wǒ zhīdào zhàogù chǒngwù hěn huā shíjiān, chūmén lǚyóu yě bú tài fāngbiàn, dànshì wǒ yǐjīng zuòhǎo zhǔnbèi le. Yǎng yì zhī xiǎo tùzi búdàn néng péibàn wǒ, bāng wǒ fàngxué hòu fàngsōng xīnqíng, érqiě néng péiyǎng wǒ de zérèngǎn. Wǒ dāying měitiān zǎoshang qī diǎn zài kètīng gěi tā wèishí, huàn gānjìng de shuǐ, měi xīngqīliù qīnglǐ yí cì lóngzi. Lìngwài, wǒmen kěyǐ cóng dòngwù shōuróngsuǒ lǐngyǎng dàitì gòumǎi. Xīwàng nǐmen tóngyì wǒ xià ge jiàqī lǐngyǎng yì zhī wēnshùn de xiǎo tùzi!)",
+          "爸爸妈妈：虽然照顾宠物很花时间，出门旅游也不方便，但是我已经做好准备了。养小兔子不但能陪伴我，而且能培养我的责任感。我答应每天早上给它喂食，每星期六清理一次笼子。希望你们同意我下个假期从动物收容所领养一只小兔子！(Bàba māma: Suīrán zhàogù chǒngwù hěn huā shíjiān, chūmén lǚyóu yě bù fāngbiàn, dànshì wǒ yǐjīng zuòhǎo zhǔnbèi le. Yǎng xiǎo tùzi búdàn néng péibàn wǒ, érqiě néng péiyǎng wǒ de zérèngǎn. Wǒ dāying měitiān zǎoshang gěi tā wèishí, měi xīngqīliù qīnglǐ yí cì lóngzi. Xīwàng nǐmen tóngyì wǒ xià ge jiàqī cóng dòngwù shōuróngsuǒ lǐngyǎng yì zhī xiǎo tùzi!)",
         markScheme: [
           {
             point: "Acknowledges parents' worries (花时间 / 花钱 / 旅游不方便 / 忙) inside a paired 虽然……，但是…… concession",
@@ -641,7 +641,7 @@ export const morePapers: Paper[] = [
           "Split care chores cleanly: 我每天给小猫梳毛, 爸爸每两周给鱼缸换一次水; close with 家庭成员 and 你家养宠物吗？将来你想养什么宠物？",
         ],
         modelAnswer:
-          "你好！去年我家领养了一只胖乎乎的橘猫，叫橘子，还在客厅养了六条金鱼。橘子今年两岁，长着短短的尾巴，性格又温顺又可爱，可是有点儿懒，每天在沙发上睡十四个小时。放学以后，我在客厅给橘子梳毛、陪它玩儿；爸爸每两周给鱼缸换一次水。另外，我叔叔在农场养了一匹白马，我假期打算去看它。我觉得宠物不只是动物，还是我们的家庭成员。你家现在有宠物吗？将来你想养什么宠物？(Nǐ hǎo! Qùnián wǒ jiā lǐngyǎng le yì zhī pànghūhū de júmāo, jiào Júzi, hái zài kètīng yǎng le liù tiáo jīnyú. Júzi jīnnián liǎng suì, zhǎngzhe duǎnduǎn de wěiba, xìnggé yòu wēnshùn yòu kě'ài, kěshì yǒudiǎnr lǎn, měitiān zài shāfā shàng shuì shísì ge xiǎoshí. Fàngxué yǐhòu, wǒ zài kètīng gěi Júzi shū máo, péi tā wánr; bàba měi liǎng zhōu gěi yúgāng huàn yí cì shuǐ. Lìngwài, wǒ shūshu zài nóngchǎng yǎng le yì pǐ báimǎ, wǒ jiàqī dǎsuàn qù kàn tā. Wǒ juéde chǒngwù bù zhǐ shì dòngwù, hái shì wǒmen de jiātíng chéngyuán. Nǐ jiā xiànzài yǒu chǒngwù ma? Jiānglái nǐ xiǎng yǎng shénme chǒngwù?)",
+          "你好！去年我家领养了一只胖乎乎的橘猫，叫橘子，还买了六条金鱼。橘子又温顺又可爱，可是有点儿懒。放学以后，我在客厅给橘子梳毛；爸爸每两周给鱼缸换一次水。我叔叔在农场养了一匹白马。宠物每天陪伴我们，是我们的家庭成员。你家有宠物吗？将来你想养什么宠物？(Nǐ hǎo! Qùnián wǒ jiā lǐngyǎng le yì zhī pànghūhū de júmāo, jiào Júzi, hái mǎi le liù tiáo jīnyú. Júzi yòu wēnshùn yòu kě'ài, kěshì yǒudiǎnr lǎn. Fàngxué yǐhòu, wǒ zài kètīng gěi Júzi shū máo; bàba měi liǎng zhōu gěi yúgāng huàn yí cì shuǐ. Wǒ shūshu zài nóngchǎng yǎng le yì pǐ báimǎ. Chǒngwù měitiān péibàn wǒmen, shì wǒmen de jiātíng chéngyuán. Nǐ jiā yǒu chǒngwù ma? Jiānglái nǐ xiǎng yǎng shénme chǒngwù?)",
         markScheme: [
           {
             point: "Uses past timeframe (去年 + 了) and exact classifiers for both pets (一只橘猫 and 六条金鱼)",

@@ -413,7 +413,7 @@ export const practice: TopicPractice = {
           ],
           hints: [
             "空调 (air-conditioner) is an electrical machine, just like 电视 and 电脑.",
-            "Look at the classifier already used before 电视 in the same sentence!",
+            "It takes the same classifier as 电视 and 电脑, not the 张 used for 沙发.",
           ],
           solution: [
             "Air-conditioners take **台 (tái)**: **一台空调 (yì tái kōngtiáo)**.",

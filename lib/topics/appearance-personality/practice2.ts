@@ -313,7 +313,7 @@ export const morePapers: Paper[] = [
           "Double-check every single classifier (一件, 一条, 一套, 一副, 一顶, 一块) and make sure 是 never sits before an adjective!",
         ],
         modelAnswer:
-          "照片里站在中间的老人是我外公。他个子不高不矮，有点儿微胖，中等身材。外公留着短短的白头发和白胡子，长着大耳朵、小眼睛和一张慈祥的圆脸。他穿着一件深蓝色的外套和一条灰色裤子，手腕上还戴着一块银色手表，鼻梁上戴着一副老花眼镜。\nZhàopiàn lǐ zhàn zài zhōngjiān de lǎorén shì wǒ wàigōng. Tā gèzi bù gāo bù ǎi, yǒudiǎnr wēipàng, zhōngděng shēncái. Wàigōng liúzhe duǎnduǎn de bái tóufa hé bái húzi, zhǎngzhe dà ěrduo, xiǎo yǎnjing hé yì zhāng cíxiáng de yuánliǎn. Tā chuānzhe yí jiàn shēnlánsè de wàitào hé yì tiáo huīsè kùzi, shǒuwàn shàng hái dàizhe yí kuài yínsè shǒubiǎo, bíliáng shàng dàizhe yí fù lǎohuā yǎnjìng.",
+          "照片里站在中间的老人是我外公。他个子不高不矮，中等身材，留着短短的白头发，长着大耳朵和一张慈祥的圆脸。他穿着一件深蓝色的外套，手腕上戴着一块银色手表。\nZhàopiàn lǐ zhàn zài zhōngjiān de lǎorén shì wǒ wàigōng. Tā gèzi bù gāo bù ǎi, zhōngděng shēncái, liúzhe duǎnduǎn de bái tóufa, zhǎngzhe dà ěrduo hé yì zhāng cíxiáng de yuánliǎn. Tā chuānzhe yí jiàn shēnlánsè de wàitào, shǒuwàn shàng dàizhe yí kuài yínsè shǒubiǎo.",
         markScheme: [
           {
             point: "Uses polite stature/build phrasing without 是 (个子 / 中等身材 / 微胖 / 很高 / 很瘦)",

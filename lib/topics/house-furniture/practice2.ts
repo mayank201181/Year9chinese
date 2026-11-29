@@ -596,7 +596,7 @@ export const morePapers: Paper[] = [
           "Close with 我最喜欢…，因为… plus 又…又… and an activity.",
         ],
         modelAnswer:
-          "我家住在新加坡十楼的一套公寓里，爷爷奶奶住在一栋两层的别墅里。爷爷奶奶家的客厅比我家的宽敞得多，而且外面有一个大花园。虽然我们的公寓没有别墅那么大，但是非常现代和方便。我最喜欢爷爷奶奶的别墅，因为那里又安静又舒服，周末我可以在花园里看书。(Wǒ jiā zhù zài Xīnjiāpō shí lóu de yí tào gōngyù lǐ, yéye nǎinai zhù zài yí dòng liǎng céng de biéshù lǐ. Yéye nǎinai jiā de kètīng bǐ wǒ jiā de kuānchang de duō, érqiě wàimiàn yǒu yí gè dà huāyuán. Suīrán wǒmen de gōngyù méiyǒu biéshù nàme dà, dànshì fēicháng xiàndài hé fāngbiàn. Wǒ zuì xǐhuan yéye nǎinai de biéshù, yīnwèi nàlǐ yòu ānjìng yòu shūfu, zhōumò wǒ kěyǐ zài huāyuán lǐ kànshū.)",
+          "我家住在新加坡十楼的一套公寓里，爷爷奶奶住在一栋两层的别墅里。爷爷奶奶家的客厅比我家的宽敞得多。虽然我们的公寓没有别墅那么大，但是非常现代和方便。我最喜欢爷爷奶奶的别墅，因为那里又安静又舒服。(Wǒ jiā zhù zài Xīnjiāpō shí lóu de yí tào gōngyù lǐ, yéye nǎinai zhù zài yí dòng liǎng céng de biéshù lǐ. Yéye nǎinai jiā de kètīng bǐ wǒ jiā de kuānchang de duō. Suīrán wǒmen de gōngyù méiyǒu biéshù nàme dà, dànshì fēicháng xiàndài hé fāngbiàn. Wǒ zuì xǐhuan yéye nǎinai de biéshù, yīnwèi nàlǐ yòu ānjìng yòu shūfu.)",
         markScheme: [
           {
             point: "Names both residences with exact classifiers (一套公寓/组屋 and 一栋别墅)",
@@ -625,7 +625,7 @@ export const morePapers: Paper[] = [
         guideRef: "ideal-home-writing",
         marks: 5,
         question:
-          "Write a complete 90–110 character IGCSE 0547 blog post (Simplified Chinese + tone-marked Pinyin) titled 'My Current Bedroom and My Dream Home'. Cover ALL FIVE bullet points: (1) where you live and how many rooms your home has, (2) two bedroom furniture items with accurate classifiers and positions, (3) one comparison between your bedroom and another room, (4) why you like or dislike your current room using a paired connective, and (5) your future dream residence with at least two desired features.",
+          "Write a complete 140–160 character IGCSE 0547 blog post (Simplified Chinese + tone-marked Pinyin) titled 'My Current Bedroom and My Dream Home'. Cover ALL FIVE bullet points: (1) where you live and how many rooms your home has, (2) two bedroom furniture items with accurate classifiers and positions, (3) one comparison between your bedroom and another room, (4) why you like or dislike your current room using a paired connective, and (5) your future dream residence with at least two desired features.",
         hints: [
           "Follow the 4-pillar IGCSE blueprint: 房子和房间 → 家具和方位 → 比较房间 → 看法和将来.",
           "Double-check every grammar hotspot: 住在, 两 before classifiers, no leading 在 before 有, no 是 before 在, and no 很 after 比.",

@@ -306,7 +306,7 @@ export const morePapers: Paper[] = [
           "Praise with 现代, 宽敞, 明亮, or 先进, and keep 在 + Facility BEFORE every verb!",
         ],
         modelAnswer:
-          "欢迎来我们学校！我们的教室又宽敞又明亮，设备非常先进。校园中间有一个五十米长的游泳池，保健室在图书馆的楼下，如果上课时头疼可以去那里休息。午饭时间我们常在食堂吃午饭，下雨的时候就在体育馆打篮球。(Huānyíng lái wǒmen xuéxiào! Wǒmen de jiàoshì yòu kuānchang yòu míngliàng, shèbèi fēicháng xiānjìn. Xiàoyuán zhōngjiān yǒu yí ge wǔshí mǐ cháng de yóuyǒngchí, bǎojiànshì zài túshūguǎn de lóuxià, rúguǒ shàngkè shí tóuténg kěyǐ qù nàlǐ xiūxi. Wǔfàn shíjiān wǒmen cháng zài shítáng chī wǔfàn, xiàyǔ de shíhou jiù zài tǐyùguǎn dǎ lánqiú.)",
+          "欢迎来我们学校！我们的教室又宽敞又明亮，设备非常先进。校园中间有一个五十米长的游泳池，保健室在图书馆的楼下。午饭时间我们常在食堂吃午饭，下雨的时候就在体育馆打篮球。(Huānyíng lái wǒmen xuéxiào! Wǒmen de jiàoshì yòu kuānchang yòu míngliàng, shèbèi fēicháng xiānjìn. Xiàoyuán zhōngjiān yǒu yí ge wǔshí mǐ cháng de yóuyǒngchí, bǎojiànshì zài túshūguǎn de lóuxià. Wǔfàn shíjiān wǒmen cháng zài shítáng chī wǔfàn, xiàyǔ de shíhou jiù zài tǐyùguǎn dǎ lánqiú.)",
         markScheme: [
           {
             point: "Uses Place + 有 + Facility to highlight a standout venue (游泳池 / 图书馆 / 运动场)",

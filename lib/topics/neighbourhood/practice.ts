@@ -321,7 +321,7 @@ export const practice: TopicPractice = {
           ],
           hints: [
             "Use Place (我家附近) + 有 + Object (一家超市).",
-            "Never put 在 at the start of a 有 sentence.",
+            "No 在 is needed at the start: Place + 有 + Object.",
           ],
           solution: [
             "Place + 有 + Object = **我家附近有一家超市 (wǒ jiā fùjìn yǒu yì jiā chāoshì)**.",
@@ -926,7 +926,7 @@ export const practice: TopicPractice = {
           guideRef: "comparing-neighbourhoods",
           marks: 4,
           question:
-            "Write an IGCSE-style email paragraph (80–100 characters in Simplified Chinese + tone-marked Pinyin) introducing your Singapore neighbourhood: include local amenities, commute time to school, a comparison with downtown, and your overall opinion.",
+            "Write an IGCSE-style email paragraph (100–120 characters in Simplified Chinese + tone-marked Pinyin) introducing your Singapore neighbourhood: include local amenities, commute time to school, a comparison with downtown, and your overall opinion.",
           hints: [
             "Start with 我住在新加坡的… and list amenities with 我家附近有….",
             "Include 离学校 + 从我家到学校 + transport + minutes.",
@@ -1126,7 +1126,7 @@ export const practice: TopicPractice = {
       guideRef: "giving-directions",
       marks: 4,
       question:
-        "Proofread and rewrite this flawed student text in accurate Simplified Chinese (with tone-marked Pinyin), correcting all four errors: *附近我家有很多商店。学校跟我家很近，我每天坐自行车去学校。从我家出来以后，往左拐在第一个路口。郊区比市中心不热闹，但是很安静。*",
+        "Proofread and rewrite this flawed student text in accurate Simplified Chinese (with tone-marked Pinyin), correcting all five errors: *附近我家有很多商店。学校跟我家很近，我每天坐自行车去学校。从我家出来以后，往左拐在第一个路口。郊区比市中心不热闹，但是很安静。*",
       hints: [
         "Error 1: put 附近 AFTER 我家 (我家附近有…), never before!",
         "Error 2: swap 跟 for 离 (距离), and swap 坐 for 骑 before 自行车.",
@@ -1163,7 +1163,7 @@ export const practice: TopicPractice = {
       guideRef: "comparing-neighbourhoods",
       marks: 4,
       question:
-        "Write an IGCSE 0547 Role-Play / Blog paragraph (90–110 characters in Simplified Chinese + tone-marked Pinyin) inviting an exchange student to visit your area: explain how far you live from the nearest MRT station, give 2 clear walking directions from that station to your home, describe nearby amenities, and justify why you love living there compared with downtown.",
+        "Write an IGCSE 0547 Role-Play / Blog paragraph (125–145 characters in Simplified Chinese + tone-marked Pinyin) inviting an exchange student to visit your area: explain how far you live from the nearest MRT station, give 2 clear walking directions from that station to your home, describe nearby amenities, and justify why you love living there compared with downtown.",
       hints: [
         "Include distance with 离 + 从地铁站到我家走路只要…分钟.",
         "Give clear P-D-V directions: 一直往前走, 在第一个路口往左/右拐, 就在你的左边/右边.",

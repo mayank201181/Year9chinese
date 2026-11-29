@@ -20,7 +20,7 @@ export const mcqPapers: Paper[] = [
           "Whole subjects/courses take the 'doorway' classifier.",
         ],
         explanation:
-          "Whole school subjects and courses take **门 (mén)**: **十门科目** (*ten subjects*). **节 (jié)** is for individual timetable periods (**六节课**), while **只** and **条** are for animals.",
+          "Whole school subjects and courses take **门 (mén)**: **十门科目** (*ten subjects*). **节 (jié)** is for individual timetable periods (**六节课**), while **只** is used for many animals and **条** for long, thin things.",
       },
       {
         id: "school-subjects-facilities-m1-q02",
@@ -668,7 +668,7 @@ export const mcqPapers: Paper[] = [
           "They are all outdoor fields used for athletics and football.",
           "They are all large communal halls for assemblies and lunch.",
           "They are all swimming and water-sport venues on campus.",
-          "They are all specialist indoor rooms for a dedicated activity.",
+          "They are all indoor rooms, each used for a particular purpose.",
         ],
         answerIndex: 3,
         hints: [
@@ -676,7 +676,7 @@ export const mcqPapers: Paper[] = [
           "教室 (classroom), 电脑室 (ICT suite), and 音乐室 (music room) are all rooms inside a building.",
         ],
         explanation:
-          "The suffix **室 (shì)** always signals a **specialist indoor room** (**教室**, **电脑室**, **艺术室**, **音乐室**). Confusing **室** with **场** (open outdoor field) or **堂** (big communal hall like **食堂** and **礼堂**) causes learners to misdecode unseen facility names.",
+          "The suffix **室 (shì)** signals an **indoor room** used for a particular purpose (**教室**, **电脑室**, **艺术室**, **音乐室**). Confusing **室** with **场** (open outdoor field) or **堂** (big communal hall like **食堂** and **礼堂**) causes learners to misdecode unseen facility names.",
       },
       {
         id: "school-subjects-facilities-m2-q17",
@@ -854,7 +854,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Existence pattern: Place + 有 + Thing (图书馆里有很多中文书).",
-          "Ongoing action in a place: Subject + 正在 + 在 Place + Verb (同学正在图书馆里看书).",
+          "Ongoing action in a place: Subject + 正在 + Place + Verb (同学正在图书馆里看书 — 正在 already contains 在).",
         ],
         explanation:
           "**图书馆里有很多中文书** uses **Place + 有 + Thing** for existence, and **我的同学正在图书馆里看书** places **在图书馆里** before **看书**.",
@@ -979,11 +979,11 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "challenge",
         guideRef: "comparing-subjects-teachers",
-        question: "Read: **在唐林读书虽然作业不少，但是因为设施很先进、老师又友善又耐心，所以我非常喜欢我的学校生活。** Which reason is NOT given for loving Tanglin school life?",
+        question: "Read: **在唐林读书虽然作业不少，但是因为设施很先进、老师又友善又耐心，所以我非常喜欢我的学校生活。** Which statement does NOT match the passage?",
         options: [
           "The campus facilities are very advanced.",
           "The teachers are both friendly and patient.",
-          "The school environment is positive despite homework.",
+          "The writer has quite a lot of homework.",
           "There is zero homework given on any weekday.",
         ],
         answerIndex: 3,
@@ -1238,7 +1238,7 @@ export const mcqPapers: Paper[] = [
           "Uniform is 校服, school bus is 校车, and grades are 成绩.",
         ],
         explanation:
-          "**课程表 (kèchéngbiǎo)** literally means *course chart* — a **class timetable / schedule** (also shortened to **课表**). Learners sometimes mistake **表** for a wrist watch or report card (**成绩**), overlooking **课程** (*curriculum/courses*).",
+          "**课程表 (kèchéngbiǎo)** literally means *course chart* — a **class timetable / schedule** (also shortened to **课表**). Learners sometimes mistake **表** for a wrist watch or a report card (**成绩单**), overlooking **课程** (*curriculum/courses*).",
       },
       {
         id: "school-subjects-facilities-m4-q05",
@@ -1350,7 +1350,7 @@ export const mcqPapers: Paper[] = [
           "我每天晚上花一个小时做作业。",
           "我每天晚上做一个小时花作业。",
           "我每天晚上花一点钟做作业。",
-          "我每天晚上做作业花一个小时。",
+          "我每天晚上花做作业一个小时。",
         ],
         answerIndex: 0,
         hints: [
@@ -1358,7 +1358,7 @@ export const mcqPapers: Paper[] = [
           "Duration 'one hour' is 一个小时 (NOT 一点钟, which means 1 o'clock!).",
         ],
         explanation:
-          "**我每天晚上花一个小时做作业** follows **Subject + Time + 花 + Duration + 做作业**. Two classic traps are confusing duration **一个小时** (*one hour*) with clock time **一点钟** (*1 o'clock*), or putting **花一个小时** after **做作业**.",
+          "**我每天晚上花一个小时做作业** follows **Subject + Time + 花 + Duration + 做作业**. Two classic traps are confusing duration **一个小时** (*one hour*) with clock time **一点钟** (*1 o'clock*), or splitting **花** from its duration (*花做作业一个小时*).",
       },
       {
         id: "school-subjects-facilities-m4-q11",
@@ -1941,10 +1941,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Clause 1 (existence): Place (电脑室里) + 有 + Quantity+Noun (三十台电脑).",
-          "Clause 2 (action in a place): Subject + 正在 + 在 Place (在电脑室里) + Verb (上课).",
+          "Clause 2 (action in a place): Subject + 正在 + Place (电脑室里) + Verb (上课).",
         ],
         explanation:
-          "**电脑室里有三十台电脑，九年级的学生正在电脑室里上课** pairs **Place + 有 + Object** with **Subject + 正在 + 在 Place + Verb**. Common student traps are reversing **有** and **在** (*电脑室在三十台电脑*) or trailing **在电脑室里** after **上课**.",
+          "**电脑室里有三十台电脑，九年级的学生正在电脑室里上课** pairs **Place + 有 + Object** with **Subject + 正在 + Place + Verb** (正在 already contains 在). Common student traps are reversing **有** and **在** (*电脑室在三十台电脑*) or trailing **在电脑室里** after **上课**.",
       },
       {
         id: "school-subjects-facilities-m5-q20",

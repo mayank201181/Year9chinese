@@ -556,7 +556,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "comparing-people",
           question: "Fill in the single character meaning **'even more'** allowed BEFORE an adjective after **比**: **姐姐很聪明，但是妹妹比姐姐___聪明！**",
-          answer: { type: "text", accept: ["更", "gèng"], display: "更 (gèng)" },
+          answer: { type: "text", accept: ["更", "gèng", "还", "hái"], display: "更 (gèng)" },
           traps: [
             { spec: { type: "text", accept: ["很", "hěn"] }, feedback: "**很** is BANNED after **比**! To say 'even more', use **更 (gèng)**." },
             { spec: { type: "text", accept: ["非常", "fēicháng"] }, feedback: "**非常** is BANNED after **比**! To say 'even more', use **更 (gèng)**." },
@@ -648,7 +648,7 @@ export const practice: TopicPractice = {
             "Use 又…又… (e.g. 又幽默又耐心) plus 比 + Adj + 五厘米/得多 and 没有 or 跟…一样.",
           ],
           modelAnswer:
-            "我最好的朋友叫陈浩，他个子很高，留着短短的黑头发，长着一双大眼睛。他平时穿着整洁的校服，还戴着一副黑框眼镜和一块手表。陈浩的性格又幽默又认真，从来不粗心。他比我高六厘米，打篮球也比我厉害得多。虽然我没有他那么外向，但是我跟他一样喜欢看科幻小说！\nWǒ zuì hǎo de péngyou jiào Chén Hào, tā gèzi hěn gāo, liúzhe duǎnduǎn de hēi tóufa, zhǎngzhe yì shuāng dà yǎnjing. Tā píngshí chuānzhe zhěngjié de xiàofú, hái dàizhe yí fù hēikuàng yǎnjìng hé yí kuài shǒubiǎo. Chén Hào de xìnggé yòu yōumò yòu rènzhēn, cónglái bù cūxīn. Tā bǐ wǒ gāo liù límǐ, dǎ lánqiú yě bǐ wǒ lìhai de duō. Suīrán wǒ méiyǒu tā nàme wàixiàng, dànshì wǒ gēn tā yíyàng xǐhuan kàn kēhuàn xiǎoshuō!",
+            "我最好的朋友叫陈浩，他个子很高，留着短短的黑头发，长着一双大眼睛。他平时穿着整洁的校服，还戴着一副黑框眼镜和一块手表。陈浩的性格又幽默又认真，从来不粗心。他比我高六厘米。虽然我没有他那么外向，但是我跟他一样喜欢看科幻小说！\nWǒ zuì hǎo de péngyou jiào Chén Hào, tā gèzi hěn gāo, liúzhe duǎnduǎn de hēi tóufa, zhǎngzhe yì shuāng dà yǎnjing. Tā píngshí chuānzhe zhěngjié de xiàofú, hái dàizhe yí fù hēikuàng yǎnjìng hé yí kuài shǒubiǎo. Chén Hào de xìnggé yòu yōumò yòu rènzhēn, cónglái bù cūxīn. Tā bǐ wǒ gāo liù límǐ. Suīrán wǒ méiyǒu tā nàme wàixiàng, dànshì wǒ gēn tā yíyàng xǐhuan kàn kēhuàn xiǎoshuō!",
           markScheme: [
             { point: "Describes hair/features with 留着 or 长着", keywords: ["留着", "长着", "liúzhe", "zhǎngzhe"] },
             { point: "Distinguishes 穿着 (clothes/uniform/shoes) and 戴着 (glasses/watch/hat/scarf)", keywords: ["穿着", "戴着", "chuānzhe", "dàizhe"] },
@@ -817,7 +817,7 @@ export const practice: TopicPractice = {
         "Include 比 + Adj + 得多 / 五厘米 / 更 + Adj AND 跟/和…(不)一样.",
       ],
       modelAnswer:
-        "我的爸爸和妈妈外貌和性格都很不一样。爸爸个子很高，留着短发，平时穿着深色衬衫，戴着一块银色手表；妈妈中等身材，留着长长的黑直发，戴着一副漂亮的眼镜。虽然爸爸有时候有点儿严格，但是他非常幽默；妈妈又温柔又有耐心。爸爸比妈妈高十厘米，不过妈妈做饭比爸爸好吃得多！他们俩跟我一样喜欢周末去公园散步。\nWǒ de bàba hé māma wàimào hé xìnggé dōu hěn bù yíyàng. Bàba gèzi hěn gāo, liúzhe duǎnfà, píngshí chuānzhe shēnsè chènshān, dàizhe yí kuài yínsè shǒubiǎo; māma zhōngděng shēncái, liúzhe chángchang de hēi zhífà, dàizhe yí fù piàoliang de yǎnjìng. Suīrán bàba yǒushíhou yǒudiǎnr yángé, dànshì tā fēicháng yōumò; māma yòu wēnróu yòu yǒu nàixīn. Bàba bǐ māma gāo shí límǐ, búguò māma zuòfàn bǐ bàba hǎochī de duō! Tāmen liǎ gēn wǒ yíyàng xǐhuan zhōumò qù gōngyuán sànbù.",
+        "我的爸爸和妈妈外貌和性格都很不一样。爸爸个子很高，留着短发，平时穿着深色衬衫，戴着一块银色手表；妈妈中等身材，留着长长的黑直发，戴着一副漂亮的眼镜。虽然爸爸有时候有点儿严格，但是他非常幽默；妈妈又温柔又有耐心。爸爸比妈妈高十厘米，不过妈妈做的饭比爸爸做的好吃得多！他们俩跟我一样喜欢周末去公园散步。\nWǒ de bàba hé māma wàimào hé xìnggé dōu hěn bù yíyàng. Bàba gèzi hěn gāo, liúzhe duǎnfà, píngshí chuānzhe shēnsè chènshān, dàizhe yí kuài yínsè shǒubiǎo; māma zhōngděng shēncái, liúzhe chángchang de hēi zhífà, dàizhe yí fù piàoliang de yǎnjìng. Suīrán bàba yǒushíhou yǒudiǎnr yángé, dànshì tā fēicháng yōumò; māma yòu wēnróu yòu yǒu nàixīn. Bàba bǐ māma gāo shí límǐ, búguò māma zuò de fàn bǐ bàba zuò de hǎochī de duō! Tāmen liǎ gēn wǒ yíyàng xǐhuan zhōumò qù gōngyuán sànbù.",
       markScheme: [
         { point: "Describes stature/hair/features naturally (个子/身材 + 留着/长着)", keywords: ["留着", "长着", "个子", "中等身材"] },
         { point: "Uses both 穿着 (clothes) and 戴着 (accessories)", keywords: ["穿着", "戴着", "chuānzhe", "dàizhe"] },

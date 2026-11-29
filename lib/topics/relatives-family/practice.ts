@@ -8,7 +8,7 @@ export const practice: TopicPractice = {
       difficulty: "warmup",
       guideRef: "paternal-maternal-grandparents",
       question: "How do you say **father's older brother** in Mandarin? (Type Simplified Hanzi or tone-marked Pinyin.)",
-      answer: { type: "text", accept: ["伯伯", "bóbo"], display: "伯伯 (bóbo)" },
+      answer: { type: "text", accept: ["伯伯", "bóbo", "伯父", "bófù", "大伯", "dàbó"], display: "伯伯 (bóbo)" },
       traps: [
         { spec: { type: "text", accept: ["叔叔", "shūshu"] }, feedback: "**叔叔 (shūshu)** is father's YOUNGER brother — for father's OLDER brother, use **伯伯 (bóbo)**." },
         { spec: { type: "text", accept: ["舅舅", "jiùjiu"] }, feedback: "**舅舅 (jiùjiu)** is mother's brother, not father's brother!" },
@@ -133,7 +133,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "visiting-relatives",
       question: "Fill in the two-character respectful verb meaning 'to visit (an elder/relative)': **每年春节我们都去上海___外婆。**",
-      answer: { type: "text", accept: ["看望", "kànwàng"], display: "看望 (kànwàng)" },
+      answer: { type: "text", accept: ["看望", "kànwàng", "探望", "tànwàng"], display: "看望 (kànwàng)" },
       traps: [
         { spec: { type: "text", accept: ["看见", "kànjiàn"] }, feedback: "**看见 (kànjiàn)** means 'to spot/see', not 'to pay a caring visit'." },
       ],
@@ -154,7 +154,7 @@ export const practice: TopicPractice = {
       question: "Which sentence correctly translates *'My paternal aunt lives in London'*?",
       options: [
         "我的阿姨住在伦敦。",
-        "我的姑姑在伦敦住。",
+        "我的姑姑在住伦敦。",
         "我的姑姑住在伦敦。",
         "我的舅妈住在伦敦。",
       ],
@@ -362,14 +362,14 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "visiting-relatives",
-          question: "Rewrite this faulty sentence in correct Mandarin word order: **我姑姑在伦敦住。**",
+          question: "Rewrite this faulty sentence in correct Mandarin word order: **我姑姑在住伦敦。**",
           answer: { type: "text", accept: ["我姑姑住在伦敦", "我的姑姑住在伦敦", "wǒ gūgu zhù zài Lúndūn", "wǒ de gūgu zhù zài Lúndūn"], display: "我姑姑住在伦敦 (Wǒ gūgu zhù zài Lúndūn)" },
           hints: [
             "Remember the special word-order rule for 住 (to live).",
             "Does 在 + Place come BEFORE 住 or AFTER 住?",
           ],
           solution: [
-            "1. Residence uses **住在 + Place** (not 在 + Place + 住).",
+            "1. Residence uses **住在 + Place** (not 在住 + Place).",
             "2. Correct sentence: **我姑姑住在伦敦。** (*Wǒ gūgu zhù zài Lúndūn.*)",
           ],
         },
@@ -648,16 +648,16 @@ export const practice: TopicPractice = {
           guideRef: "family-celebrations-writing",
           marks: 4,
           question:
-            "Spot and fix FOUR errors in this Year 9 draft, writing the corrected Simplified Mandarin (with Pinyin): *'我妈妈的哥哥是我的伯伯。他在香港住，是二个孩子的爸爸。虽然他很忙，他常常看望我们。'*",
+            "Spot and fix FOUR errors in this Year 9 draft, writing the corrected Simplified Mandarin (with Pinyin): *'我妈妈的哥哥是我的伯伯。他在住香港，是二个孩子的爸爸。虽然他很忙，他常常看望我们。'*",
           hints: [
             "Error 1: Mother's older brother is NOT 伯伯!",
-            "Error 2: Word order of 在香港住; Error 3: 二个; Error 4: Missing paired connective with 虽然.",
+            "Error 2: Word order of 在住香港; Error 3: 二个; Error 4: Missing paired connective with 虽然.",
           ],
           modelAnswer:
             "Corrected Mandarin: 我妈妈的哥哥是我的舅舅。他住在香港，是两个孩子的爸爸。虽然他很忙，但是他常常看望我们。\nPinyin: Wǒ māma de gēge shì wǒ de jiùjiu. Tā zhù zài Xiānggǎng, shì liǎng gè háizi de bàba. Suīrán tā hěn máng, dànshì tā chángcháng kànwàng wǒmen.",
           markScheme: [
             { point: "Changes 伯伯 to 舅舅 (jiùjiu — mother's brother)", keywords: ["舅舅", "jiùjiu"] },
-            { point: "Fixes 在香港住 to 住在香港", keywords: ["住在香港", "zhù zài xiānggǎng"] },
+            { point: "Fixes 在住香港 to 住在香港", keywords: ["住在香港", "zhù zài xiānggǎng"] },
             { point: "Fixes 二个 to 两个 (liǎng gè)", keywords: ["两个", "liǎng gè"] },
             { point: "Adds 但是 (or 可是) after 虽然 clause", keywords: ["但是", "dànshì", "可是", "kěshì"] },
           ],
@@ -676,7 +676,7 @@ export const practice: TopicPractice = {
             "Add a past sentence with 去年…了 and a future sentence with 今年/下个月…打算…看望.",
           ],
           modelAnswer:
-            "在所有亲戚中，我最喜欢我的外婆。她今年六十九岁，住在新加坡，以前是一位老师，现在已经退休了。虽然她年纪大了，但是很幽默，我们关系非常好，常常一起聊天儿。去年春节，我们全家去外婆家吃了团圆饭，还拍了一张全家福，非常热闹！下个周末我打算再去看望她。\nZài suǒyǒu qīnqi zhōng, wǒ zuì xǐhuan wǒ de wàipó. Tā jīnnián liùshíjiǔ suì, zhù zài Xīnjiāpō, yǐqián shì yí wèi lǎoshī, xiànzài yǐjīng tuìxiū le. Suīrán tā niánjì dà le, dànshì hěn yōumò, wǒmen guānxi fēicháng hǎo, chángcháng yìqǐ liáotiānr. Qùnián Chūnjié, wǒmen quánjiā qù wàipó jiā chī le tuányuánfàn, hái pāi le yì zhāng quánjiāfú, fēicháng rènao! Xià gè zhōumò wǒ dǎsuan zài qù kànwàng tā.",
+            "在所有亲戚中，我最喜欢我的外婆。她今年六十九岁，住在新加坡，以前是一位老师，现在已经退休了。虽然她年纪大了，但是很幽默，我们关系非常好。去年春节，我们全家去外婆家吃了团圆饭，还拍了一张全家福，非常热闹！下个周末我打算再去看望她。\nZài suǒyǒu qīnqi zhōng, wǒ zuì xǐhuan wǒ de wàipó. Tā jīnnián liùshíjiǔ suì, zhù zài Xīnjiāpō, yǐqián shì yí wèi lǎoshī, xiànzài yǐjīng tuìxiū le. Suīrán tā niánjì dà le, dànshì hěn yōumò, wǒmen guānxi fēicháng hǎo. Qùnián Chūnjié, wǒmen quánjiā qù wàipó jiā chī le tuányuánfàn, hái pāi le yì zhāng quánjiāfú, fēicháng rènao! Xià gè zhōumò wǒ dǎsuan zài qù kànwàng tā.",
           markScheme: [
             { point: "Uses an exact paternal/maternal relative title (e.g. 外婆/舅舅/姑姑/爷爷/堂姐/表哥)", keywords: ["外婆", "外公", "爷爷", "奶奶", "舅舅", "姑姑", "阿姨", "伯伯", "叔叔", "堂哥", "堂姐", "表哥", "表姐"] },
             { point: "Gives residence (住在) and job with 位 or retirement (退休)", keywords: ["住在", "一位", "退休"] },
