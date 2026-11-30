@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "Look closely at **眼镜** (*yǎnjìng* — glasses) vs **眼睛** (*yǎnjing* — eyes): the radical **目** inside **睛** literally depicts a real human eye, whereas the metal radical **钅** inside **镜** refers to polished bronze mirrors and spectacle lenses!",
     "In Mandarin, **穿 (chuān)** means 'to pass through' — that is why clothes with sleeves or trouser legs (and shoes your feet slip into) take **穿**, while accessories resting on top of your head, nose, neck, or wrist take **戴 (dài)**.",
     "The single character **长** plays TWO starring roles in appearance descriptions: **cháng** (2nd tone = long, **长头发**) and **zhǎng** (3rd tone = to grow / be born with, **长着大眼睛**) — you can even hear both back-to-back in **长着长长的头发**!",
-    "Chinese **比 (bǐ)** comes from an ancient oracle-bone drawing of **two people standing side by side** comparing their heights — literally a visual height-chart frozen into a character!",
+    "Chinese **比 (bǐ)** comes from an ancient oracle-bone drawing of **two people standing side by side** — its first meaning was 'next to / close together', and standing next to someone is exactly how you compare heights!",
   ],
   activities: [
     {
@@ -90,6 +90,6 @@ export const extras: TopicExtras = {
   history: {
     title: "How One Writer Invented 幽默 (yōumò) & How 比 Grew From Two Standing People",
     story:
-      "Language evolves right alongside culture. In **1924**, the renowned bilingual Chinese scholar **Lin Yutang (林语堂)** wanted a vivid Mandarin word for the English concept of *humour* — gentle, clever wit rather than slapstick joking (**滑稽 huájī**). Writing in the Beijing newspaper *Morning Post*, he coined **幽默 (yōumò)**, matching the English sound while fusing two classical characters from the ancient *Songs of Chu*: **幽 (yōu — subtle, deep)** and **默 (mò — quiet, thoughtful)**. The word caught on across China and Singapore almost overnight, and today every Year 9 student uses **幽默** to describe a favourite teacher or uncle! Meanwhile, the comparison word **比 (bǐ)** goes back more than **3,000 years** to Shang Dynasty oracle bones, where scribes carved **two identical human figures standing side by side** — literally showing two people lining up shoulder-to-shoulder to see who is taller (**比高矮**)!",
+      "Language evolves right alongside culture. In **1924**, the renowned bilingual Chinese scholar **Lin Yutang (林语堂)** wanted a vivid Mandarin word for the English concept of *humour* — gentle, clever wit rather than slapstick joking (**滑稽 huájī**). Writing in the Beijing newspaper *Morning Post*, he coined **幽默 (yōumò)**, matching the English sound while fusing two classical characters from the ancient *Songs of Chu*: **幽 (yōu — subtle, deep)** and **默 (mò — quiet, thoughtful)**. The word caught on across China and Singapore almost overnight, and today every Year 9 student uses **幽默** to describe a favourite teacher or uncle! Meanwhile, the comparison word **比 (bǐ)** goes back more than **3,000 years** to Shang Dynasty oracle bones, where scribes carved **two identical human figures standing side by side** — originally meaning 'side by side / close together', which is exactly how two people line up to see who is taller (**比高矮**)!",
   },
 };

@@ -75,9 +75,9 @@ const FESTIVALS: FestivalFact[] = [
     food: "月饼",
     foodPinyin: "yuèbǐng",
     foodEn: "mooncakes",
-    custom: "赏月",
-    customPinyin: "shǎngyuè",
-    customEn: "admire the full moon",
+    custom: "提灯笼",
+    customPinyin: "tí dēnglóng",
+    customEn: "carry lanterns",
     verb: "提",
     verbPinyin: "tí",
     obj: "灯笼",
@@ -738,7 +738,7 @@ export const drills: Drill[] = [
       const timeOpt = rng.pick([
         { cn: `去年${f.festival}`, py: `Qùnián ${f.festPinyin}`, verbTail: `吃了${f.food}`, verbTailPy: `chīle ${f.foodPinyin}` },
         { cn: `今年${f.festival}`, py: `Jīnnián ${f.festPinyin}`, verbTail: `吃了${f.food}`, verbTailPy: `chīle ${f.foodPinyin}` },
-        { cn: `明年${f.festival}`, py: `Míngnián ${f.festPinyin}`, verbTail: `打算吃${f.food}`, verbTailPy: `dǎsuàn chī ${f.foodPinyin}` },
+        { cn: `每年${f.festival}`, py: `Měinián ${f.festPinyin}`, verbTail: `都吃${f.food}`, verbTailPy: `dōu chī ${f.foodPinyin}` },
       ]);
       const chunks = rng.shuffle([timeOpt.cn, subj.cn, place.cn, timeOpt.verbTail]);
       const ans1 = `${timeOpt.cn}${subj.cn}${place.cn}${timeOpt.verbTail}`;

@@ -194,7 +194,7 @@ const OPINION_CONNECTIVES: ConnectiveCase[] = [
   { sentence: "虽然看兽医很花钱，___小狗给我们带来了快乐。", en: "Although seeing the vet costs a lot, the puppy brings us joy.", ans: ["但是", "可是", "dànshì", "kěshì"], display: "但是 (dànshì)", why: "虽然 pairs with 但是 or 可是." },
   { sentence: "虽然小猫有点儿淘气，___全家都很喜欢它。", en: "Although the kitten is a bit naughty, the whole family loves it.", ans: ["但是", "可是", "dànshì", "kěshì"], display: "但是 (dànshì)", why: "虽然 pairs with 但是 or 可是." },
   { sentence: "虽然我现在没有宠物，___将来想领养一只小狗。", en: "Although I don't have a pet now, in the future I want to adopt a puppy.", ans: ["但是", "可是", "dànshì", "kěshì"], display: "但是 (dànshì)", why: "虽然 pairs with 但是 or 可是." },
-  { sentence: "养宠物不但能陪伴老人，___能培养孩子的责任感。", en: "Keeping a pet can not only keep elderly people company, but also develop children's responsibility.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 (not only) always pairs with 而且 (but also)." },
+  { sentence: "养宠物不但能陪伴老人，___能培养孩子的责任感。", en: "Keeping a pet can not only keep elderly people company, but also develop children's responsibility.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 (not only) pairs with 而且 (but also); 不但…还… is also correct." },
   { sentence: "我的小狗不但很聪明，___对大家都很友好。", en: "My puppy is not only clever, but also friendly to everyone.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 pairs with 而且." },
   { sentence: "遛狗不但能让我多做运动，___能帮我放松心情。", en: "Walking the dog not only lets me exercise more, but also helps me relax.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 pairs with 而且." },
   { sentence: "金鱼不但很漂亮，___非常安静。", en: "Goldfish are not only pretty, but also very quiet.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 pairs with 而且." },
@@ -206,7 +206,7 @@ const OPINION_CONNECTIVES: ConnectiveCase[] = [
   { sentence: "小兔子___毛很柔软，而且性格非常温顺。", en: "The little rabbit not only has soft fur, but also has a very gentle character.", ans: ["不但", "búdàn", "bùdàn"], display: "不但 (búdàn)", why: "而且 pairs with 不但 (not only)." },
   { sentence: "爸爸___猫毛过敏，所以家里不能养猫。", en: "Dad is allergic to cat fur, so we can't keep a cat at home.", ans: ["对", "duì"], display: "对 (duì)", why: "The allergy pattern always uses 对 (duì): 对……过敏." },
   { sentence: "弟弟___狗毛过敏，所以我们养了乌龟。", en: "My younger brother is allergic to dog fur, so we keep a turtle.", ans: ["对", "duì"], display: "对 (duì)", why: "Use 对 (duì) before the allergen in 对……过敏." },
-  { sentence: "表姐___鸟毛过敏，所以不能养鹦鹉。", en: "My cousin is allergic to bird feathers, so she cannot keep a parrot.", ans: ["对", "duì"], display: "对 (duì)", why: "Use 对 (duì) before the allergen in 对……过敏." },
+  { sentence: "表姐___羽毛过敏，所以不能养鹦鹉。", en: "My cousin is allergic to bird feathers, so she cannot keep a parrot.", ans: ["对", "duì"], display: "对 (duì)", why: "Use 对 (duì) before the allergen in 对……过敏." },
   { sentence: "这只温顺的小狗___陌生人也很友好。", en: "This gentle puppy is also very friendly towards strangers.", ans: ["对", "duì"], display: "对 (duì)", why: "对 + person + 友好 means 'friendly towards …'." },
   { sentence: "你___青少年养宠物有什么看法？", en: "What is your view on teenagers keeping pets?", ans: ["对", "duì"], display: "对 (duì)", why: "对 + topic + 有什么看法 means 'what opinion do you have on …'." },
   { sentence: "___小狗生病了，我们就带它去看兽医。", en: "If the puppy gets sick, we take it to see the vet.", ans: ["如果", "要是", "rúguǒ", "yàoshi"], display: "如果 (rúguǒ)", why: "如果……就…… expresses a condition ('if …, then …')." },
@@ -503,14 +503,14 @@ export const drills: Drill[] = [
           {
             blank: `${subj.hanzi}${time.hanzi}___公园遛狗。`,
             en: `${subj.hanzi} walks the dog in the park (${time.en})`,
-            ans: ["在", "zài"],
+            ans: ["在", "zài", "去", "qù"],
             disp: "在 (zài)",
-            why: "STPVO puts 在 + Place before the action: 在公园遛狗.",
+            why: "STPVO puts 在 + Place before the action: 在公园遛狗 (去公园遛狗 is also correct).",
           },
           {
             blank: `${subj.hanzi}${time.hanzi}___小狗吃狗粮。`,
             en: `${subj.hanzi} feeds the puppy dog food (${time.en})`,
-            ans: ["喂", "wèi"],
+            ans: ["喂", "wèi", "给", "gěi"],
             disp: "喂 (wèi)",
             why: "喂 (wèi) means 'to feed'.",
           },
@@ -601,7 +601,7 @@ export const drills: Drill[] = [
         { h: "猫毛", p: "māomáo", en: "cat fur", pet: "猫", petP: "māo", petEn: "a cat" },
         { h: "狗毛", p: "gǒumáo", en: "dog fur", pet: "狗", petP: "gǒu", petEn: "a dog" },
         { h: "兔毛", p: "tùmáo", en: "rabbit fur", pet: "兔子", petP: "tùzi", petEn: "a rabbit" },
-        { h: "鸟毛", p: "niǎomáo", en: "bird feathers", pet: "鸟", petP: "niǎo", petEn: "a bird" },
+        { h: "羽毛", p: "yǔmáo", en: "bird feathers", pet: "鸟", petP: "niǎo", petEn: "a bird" },
       ]);
       if (rng.bool(0.55)) {
         const ansH = `${person.h}对${allergen.h}过敏`;

@@ -52,7 +52,7 @@ export const guide: TopicGuide = {
         "Memorise the three Science branches inside **科学**: **生物 (Biology)**, **化学 (Chemistry)**, **物理 (Physics)**.",
         "Say **音乐 (yīnyuè)** — 4th tone *yuè*, NEVER *yīnlè*!",
         "State opinions cleanly with **我觉得 + Subject + 很/非常 + Adj** — NEVER insert **是** before an adjective.",
-        "Give a concrete reason with **因为**: **我觉得中文虽然难，但是很有用**.",
+        "Give a concrete reason with **因为**: **我喜欢中文，因为中文虽然难，但是很有用**.",
       ],
       strategies: [
         "**Subject + Reason Pair**: Never write *我喜欢科学* on its own. Always bolt on a specific activity reason: **我最喜欢科学，因为可以在实验室做实验。**",
@@ -495,7 +495,7 @@ Always put **在 + Facility** BEFORE the verb — NEVER at the end!
       {
         title: "Singapore CCAs (课外活动)",
         detail:
-          "Co-Curricular Activities (**课外活动 kèwài huódòng**) are a signature part of school life across Singapore. Naming specific clubs like **游泳俱乐部**, **羽毛球**, or **音乐团** makes your Mandarin speaking answers stand out.",
+          "Co-Curricular Activities (**课外活动 kèwài huódòng**) are a signature part of school life across Singapore. Naming specific clubs like **游泳俱乐部**, **羽毛球**, or **乐团** makes your Mandarin speaking answers stand out.",
         emoji: "🏸",
       },
       {

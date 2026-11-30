@@ -33,7 +33,7 @@ const HOBBY_VERBS = [
   { verb: "弹", py: "tán", obj: "吉他", objPy: "jítā", en: "play the guitar", wrong: "拉", why: "Plucked strings (guitar) take 弹 (tán); 拉 is for bowed instruments!" },
   { verb: "拉", py: "lā", obj: "小提琴", objPy: "xiǎotíqín", en: "play the violin", wrong: "弹", why: "Bowed instruments (violin) take 拉 (lā), not 弹!" },
   { verb: "看", py: "kàn", obj: "中文书", objPy: "Zhōngwén shū", en: "read Chinese books", wrong: "玩", why: "Reading books takes 看 (kàn)!" },
-  { verb: "做", py: "zuò", obj: "作业", objPy: "zuòyè", en: "do homework", wrong: "写", why: "The standard IGCSE collocation here is 做作业 (zuò zuòyè)." },
+  { verb: "做", py: "zuò", obj: "作业", objPy: "zuòyè", en: "do homework", wrong: "玩", why: "Homework is done, not played: 做作业 (zuò zuòyè). 写作业 (xiě zuòyè) is also correct." },
 ];
 
 const STPVO_SCENES = [
@@ -61,7 +61,7 @@ const EXP_VERBS = [
 ];
 
 const PETS_AND_CLOTHES = [
-  { noun: "小狗", py: "xiǎogǒu", en: "puppy", mw: "只", mwPy: "zhī", wrongMw: "条", kind: "pet" as const },
+  { noun: "小狗", py: "xiǎogǒu", en: "puppy", mw: "只", mwPy: "zhī", wrongMw: "匹", kind: "pet" as const },
   { noun: "小猫", py: "xiǎomāo", en: "kitten", mw: "只", mwPy: "zhī", wrongMw: "个", kind: "pet" as const },
   { noun: "兔子", py: "tùzi", en: "rabbit", mw: "只", mwPy: "zhī", wrongMw: "匹", kind: "pet" as const },
   { noun: "仓鼠", py: "cāngshǔ", en: "hamster", mw: "只", mwPy: "zhī", wrongMw: "条", kind: "pet" as const },
@@ -356,11 +356,11 @@ export const drills: Drill[] = [
         }
         if (aspect === 2) {
           return {
-            prompt: `Choose the right marker (\`了\`, \`过\`, \`正在\`, or \`打算\`): \`现在${subj.cn}___${scene.place}${scene.verb}${scene.obj}呢！\` (ongoing right now)`,
+            prompt: `Choose the right marker (\`了\`, \`过\`, \`正在\`, or \`打算\`): \`现在${subj.cn}___${scene.verb}${scene.obj}呢！\` (ongoing right now)`,
             answer: { type: "text", accept: ["正在", "zhèngzài", "正", "在"], display: "正在 (zhèngzài)" },
             traps: [{ spec: { type: "text", accept: ["打算", "dǎsuàn"] }, feedback: "现在 + …呢 signals an action happening RIGHT NOW — use 正在!" }],
             hint: "Pairs with 现在 and sentence-final 呢 for '-ing'.",
-            solution: [`现在${subj.cn}正在${scene.place}${scene.verb}${scene.obj}呢！(正在…呢 = right now.)`],
+            solution: [`现在${subj.cn}正在${scene.verb}${scene.obj}呢！(正在…呢 = right now.)`],
           };
         }
         return {
@@ -574,8 +574,8 @@ export const drills: Drill[] = [
         };
       }
       const crossPairs = [
-        { open: "虽然", wrong: "所以", fix: "但是", fixPy: "dànshì", c1: "汉字有点儿难", c2: "很有意思" },
-        { open: "因为", wrong: "但是", fix: "所以", fixPy: "suǒyǐ", c1: "中文很有用", c2: "每天认真学" },
+        { open: "虽然", wrong: "所以", fix: "但是", fixPy: "dànshì", c1: "觉得汉字有点儿难", c2: "觉得很有意思" },
+        { open: "因为", wrong: "但是", fix: "所以", fixPy: "suǒyǐ", c1: "觉得中文很有用", c2: "每天认真学" },
         { open: "不但", wrong: "所以", fix: "而且", fixPy: "érqiě", c1: "很聪明", c2: "非常友好" },
         { open: "如果", wrong: "所以", fix: "就", fixPy: "jiù", c1: "周末不下雨", c2: "去公园跑步" },
       ];

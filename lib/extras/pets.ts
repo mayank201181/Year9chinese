@@ -10,7 +10,7 @@ export const extras: TopicExtras = {
     "The word **宠物 (chǒngwù)** combines **宠 (chǒng — to dote on / cherish)** and **物 (wù — creature/thing)**. Notice the roof radical **宀** on top of **宠**, with **龙 (lóng — dragon)** underneath — literally treasuring a tiny *'dragon under your roof'*!",
     "Dogs (**狗 gǒu**), cats (**猫 māo**), and foxes (**狐狸 húli**) all share the animal radical **犭** (*quǎnzìpáng* — derived from the ancient pictograph for dog, 犬) on the left side.",
     "In Chinese culture, goldfish (**金鱼 jīnyú**) symbolise good luck and prosperity because **鱼 (yú — fish)** sounds identical to **余 (yú — surplus)** in the New Year blessing **年年有余 (niánnián yǒu yú)**.",
-    "In Singapore, **SPCA** and community groups popularised the four-character phrase **领养代替购买 (lǐngyǎng dàitì gòumǎi — adopt instead of buy)** — a brilliant high-band phrase for IGCSE speaking exams!",
+    "In Singapore, **SPCA** and community groups popularised the six-character slogan **领养代替购买 (lǐngyǎng dàitì gòumǎi — adopt instead of buy)** — a brilliant high-band phrase for IGCSE speaking exams!",
   ],
   activities: [
     {
@@ -56,6 +56,6 @@ export const extras: TopicExtras = {
   history: {
     title: "From Song Dynasty Ponds to Imperial Sleeves: China's Ancient Love of Pets",
     story:
-      "Over a thousand years ago during the **Tang (唐朝 Tángcháo)** and **Song (宋朝 Sòngcháo)** dynasties, Chinese pond keepers noticed a rare genetic mutation in wild silver carp that gave individual fish a shimmering orange-gold colour. Instead of eating them, Buddhist monks and garden owners placed these golden fish into peaceful temple pools and porcelain bowls — creating the world's very first **金鱼 (jīnyú — goldfish)**! By the **Ming** and **Qing** dynasties, royal courts also cherished tiny, fluffy **京巴犬 (Jīngbāquǎn — Pekingese dogs)**, nicknamed *\"sleeve dogs\"* because nobles literally carried them tucked inside their wide silk sleeves. Today, whether a Tanglin family keeps **五条金鱼** in a Singapore condo or walks **一只小狗** along East Coast Park, they are continuing a thousand-year-old tradition of cherishing **宠物** as true **家庭成员**.",
+      "Over a thousand years ago during the **Tang (唐朝 Tángcháo)** and **Song (宋朝 Sòngcháo)** dynasties, Chinese pond keepers noticed a rare genetic mutation in wild crucian carp that gave individual fish a shimmering orange-gold colour. Instead of eating them, Buddhist monks and garden owners placed these golden fish into peaceful temple pools and porcelain bowls — creating the world's very first **金鱼 (jīnyú — goldfish)**! By the **Ming** and **Qing** dynasties, royal courts also cherished tiny, fluffy **京巴犬 (Jīngbāquǎn — Pekingese dogs)**, nicknamed *\"sleeve dogs\"* because nobles literally carried them tucked inside their wide silk sleeves. Today, whether a Tanglin family keeps **五条金鱼** in a Singapore condo or walks **一只小狗** along East Coast Park, they are continuing a thousand-year-old tradition of cherishing **宠物** as true **家庭成员**.",
   },
 };

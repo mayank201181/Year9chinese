@@ -183,7 +183,7 @@ When a verb has an object (\`弹钢琴\`, \`看书\`, \`做作业\`), copy the v
   <circle cx="404" cy="145" r="5" fill="var(--ink-2)" />
   <circle cx="488" cy="145" r="5" fill="var(--bad)" />
   <rect x="20" y="172" width="520" height="64" rx="9" fill="var(--brand-soft)" stroke="var(--brand)" />
-  <text x="280" y="192" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">3. DURATION VERB-COPY (动词重叠表示时长)</text>
+  <text x="280" y="192" text-anchor="middle" font-size="12" font-weight="800" fill="var(--brand)">3. DURATION VERB-COPY (重动句表示时长)</text>
   <text x="280" y="212" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">我 弹(V) 钢琴(O) 弹(V) 了 一个小时(Duration)。</text>
   <text x="280" y="229" text-anchor="middle" font-size="11" fill="var(--ink-2)">Never write *我弹钢琴一个小时* — copy the verb (or write 弹了一个小时的钢琴)!</text>
 </svg>`,

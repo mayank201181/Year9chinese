@@ -203,7 +203,7 @@ const COMPARE_BLANKS = [
   { s: "这个学期我的中文成绩提高___很快。", en: "This term my Chinese grades improved very quickly.", ans: ["得", "de"], disp: "得 (de)", why: "Verb (提高) + 得 + 很快 evaluates how fast the improvement happened." },
   { s: "虽然物理有点儿难，___我非常喜欢做实验。", en: "Although Physics is a bit hard, I love doing experiments.", ans: ["但是", "可是", "dànshì", "kěshì"], disp: "但是 (dànshì)", why: "虽然 (although) pairs with 但是 or 可是." },
   { s: "虽然数学老师很严格，___他帮我提高了成绩。", en: "Although the Maths teacher is strict, he helped raise my grades.", ans: ["但是", "可是", "dànshì", "kěshì"], disp: "但是 (dànshì)", why: "虽然 pairs with 但是 / 可是." },
-  { s: "我们的校园不但很大，___设施十分现代。", en: "Our campus is not only big, but its facilities are also very modern.", ans: ["而且", "érqiě"], disp: "而且 (érqiě)", why: "不但 (not only) always pairs with 而且 (but also)." },
+  { s: "我们的校园不但很大，___设施十分现代。", en: "Our campus is not only big, but its facilities are also very modern.", ans: ["而且", "érqiě"], disp: "而且 (érqiě)", why: "不但 (not only) pairs with 而且 (but also)." },
   { s: "除了中文以外，我___学习西班牙文。", en: "Besides Chinese, I also study Spanish.", ans: ["还", "也", "hái", "yě"], disp: "还 (hái)", why: "除了……以外 pairs with 还 / 也 ('also / in addition')." },
   { s: "___地理以外，我还打算选修计算机。", en: "Besides Geography, I also plan to choose Computer Science.", ans: ["除了", "chúle"], disp: "除了 (chúle)", why: "除了……以外，……还…… means 'besides …, also …'." },
   { s: "体育课___数学课轻松得多。", en: "PE class is much more relaxing than Maths class.", ans: ["比", "bǐ"], disp: "比 (bǐ)", why: "A 比 B + Adj + 得多 compares two school subjects." },

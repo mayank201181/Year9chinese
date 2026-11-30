@@ -628,7 +628,7 @@ export const paper: ExamPaper = {
         "Formula: `Subject + Time + Verb + Object + Verb + Duration`.",
       ],
       explanation:
-        "In Mandarin, a verb cannot take both a direct object and a duration phrase at the same time, so you copy the verb (`弹钢琴弹一个小时` — tán gāngqín tán yí gè xiǎoshí). Putting the duration before the verb or at the end without repeating `弹` is ungrammatical.",
+        "In Mandarin, a duration phrase cannot simply follow Verb + Object (`弹钢琴一个小时` is wrong), so in this structure you copy the verb (`弹钢琴弹一个小时` — tán gāngqín tán yí gè xiǎoshí). Putting the duration before the verb or at the end without repeating `弹` is ungrammatical (the other correct pattern puts the duration between verb and object: `弹一个小时钢琴`).",
     },
     {
       id: "exam-2-q20",

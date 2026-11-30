@@ -6,8 +6,8 @@ export const extras: TopicExtras = {
     "**家 (jiā — home/family)** combines the roof radical **宀** on top with **豕 (shǐ — pig)** underneath. In ancient agricultural China, keeping livestock under your roof meant stability, wealth, and a settled family home!",
     "The room classifier **间 (jiān)** depicts the **sun (日)** shining through a **doorway (门)** — literally the space lit between two pillars of a room.",
     "Traditional Beijing **四合院 (sìhéyuàn — courtyard houses)** follow **坐北朝南 (zuò běi cháo nán)**: the main hall sits on the north side facing south so winter sunlight floods the living area while freezing north winds are blocked by a solid back wall.",
-    "Singapore's **组屋 (zǔwū — HDB flats)** are famous globally for vertical neighbourhoods: over 80% of residents live in high-rise flats with shared gardens, void decks, and balconies (**阳台 yángtái**).",
-    "In Chinese, **东西 (dōngxī)** with a neutral second syllable (**dōngxi**) means 'thing/object', literally combining **east (东)** and **west (西)** — because ancient Tang Dynasty Chang'an had its two great shopping markets on the East and West sides of the city!",
+    "Singapore's **组屋 (zǔwū — HDB flats)** are famous globally for vertical neighbourhoods: close to 80% of residents live in high-rise HDB flats with shared gardens, void decks, and balconies (**阳台 yángtái**).",
+    "In Chinese, **东西 (dōngxī)** with a neutral second syllable (**dōngxi**) means 'thing/object', literally combining **east (东)** and **west (西)** — one popular explanation is that ancient Tang Dynasty Chang'an had its two great shopping markets on the East and West sides of the city!",
   ],
   activities: [
     {
@@ -28,7 +28,7 @@ export const extras: TopicExtras = {
       emoji: "🏷️",
       materials: ["Sticky notes", "Marker pen"],
       steps: [
-        "Write 12 Mandarin furniture labels on sticky notes, putting the measure word in bold red: **一张**床, **一张**书桌, **一把**椅子, **一台**电脑, **一台**空调, **一盏**台灯, **一个**衣柜, **一个**书架, **一面**镜子, **一张**沙发.",
+        "Write 10 Mandarin furniture labels on sticky notes, putting the measure word in bold red: **一张**床, **一张**书桌, **一把**椅子, **一台**电脑, **一台**空调, **一盏**台灯, **一个**衣柜, **一个**书架, **一面**镜子, **一张**沙发.",
         "Stick each note onto the real item at home (ask your family first!).",
         "Every time you enter a room this week, say ONE full sentence aloud using a position word: e.g. **书桌上面有一盏台灯，椅子在书桌前面。**",
       ],

@@ -647,7 +647,7 @@ export const vocab: VocabGroup[] = [
         english: "lantern riddle",
         pos: "noun",
         example: {
-          hanzi: "这些汉字灯谜虽然有点难，但是很有趣。",
+          hanzi: "这些汉字灯谜虽然有点儿难，但是很有趣。",
           pinyin: "Zhèxiē Hànzì dēngmí suīrán yǒudiǎnr nán, dànshì hěn yǒuqù.",
           en: "Although these Chinese-character riddles are a bit tricky, they are great fun.",
         },

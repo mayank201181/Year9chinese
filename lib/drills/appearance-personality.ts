@@ -427,8 +427,8 @@ export const drills: Drill[] = [
           };
         }
         return {
-          prompt: `Fill in the ONLY adverb meaning **'even more'** allowed directly BEFORE the adjective after **比**: **${pB}很${trait}，但是${pA}比${pB}___${trait}！**`,
-          answer: { type: "text", accept: ["更", "gèng"], display: "更 (gèng)" },
+          prompt: `Fill in the adverb meaning **'even more'** allowed directly BEFORE the adjective after **比**: **${pB}很${trait}，但是${pA}比${pB}___${trait}！**`,
+          answer: { type: "text", accept: ["更", "gèng", "还", "hái"], display: "更 (gèng)" },
           traps: [
             { spec: { type: "text", accept: ["很", "hěn", "非常", "fēicháng"] }, feedback: "**很** and **非常** are strictly banned after **比**! Use **更 (gèng)** for 'even more'." },
           ],

@@ -164,7 +164,7 @@ Notice how Mandarin orders locations from **largest container to smallest**:
 | **台 (tái)** | Electrical appliances | 一台电脑 (diànnǎo — computer), 一台电视 (diànshì — TV), 一台空调 (kōngtiáo — air-con) |
 | **盏 (zhǎn)** | Lamps & lights | 一盏台灯 (táidēng — desk lamp; 个 also accepted in casual speech) |
 | **个 (gè)** | Boxy storage / general | 一个书架 (shūjià — bookshelf), 一个衣柜 (yīguì — wardrobe), 一个沙发 (also common!) |
-| **面 (miàn)** | Flat vertical panes | 一面镜子 (jìngzi — mirror), 一扇窗户 (yí shàn chuānghu — window) |
+| **面 (miàn) / 扇 (shàn)** | Flat vertical panes (面 for mirrors, 扇 for windows and doors) | 一面镜子 (jìngzi — mirror), 一扇窗户 (yí shàn chuānghu — window) |
 
 ### Describing Room Size, Light & Colours: **又…又… (yòu… yòu…)**
 To praise (or complain about) a room using **two adjectives at once**, use the high-band pattern **又 + Adj₁ + 又 + Adj₂** ("both … and …"):
@@ -437,7 +437,7 @@ IGCSE writing loves a **future time frame**:
 - **将来我想住在一栋靠海的别墅里，因为我希望有一个大花园和一个游泳池。**
   *(Jiānglái wǒ xiǎng zhù zài yí dòng kào hǎi de biéshù lǐ, yīnwèi wǒ xīwàng yǒu yí gè dà huāyuán hé yí gè yóuyǒngchí. — In the future I want to live in a seaside villa, because I hope to have a big garden and a swimming pool.)*
 
-### 4. Model 80-Character Paragraph Structure
+### 4. Model Paragraph Structure (about 120 characters)
 > 我家住在新加坡的一套公寓里，在十楼。家里有一间客厅、一间厨房、两间卫生间和三间卧室。我的卧室虽然没有客厅那么大，但是比弟弟的明亮得多。床的旁边有一张书桌，书桌上面有一台电脑和一盏台灯。我最喜欢我的卧室，因为那里又安静又舒服，我可以安心做作业。将来我想住在一栋有大花园的别墅里。`,
       diagram: `<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four-step IGCSE home essay blueprint: Home Type, Room Positions, Comparison, and Opinion with Future Wish">
   <rect x="0" y="0" width="560" height="250" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>

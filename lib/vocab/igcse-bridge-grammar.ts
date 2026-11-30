@@ -819,7 +819,7 @@ export const vocab: VocabGroup[] = [
         example: {
           hanzi: "下个星期我们班要去新加坡美术馆参观。",
           pinyin: "Xià gè xīngqī wǒmen bān yào qù Xīnjiāpō Měishùguǎn cānguān.",
-          en: "Next week our class is visiting the National Gallery Singapore.",
+          en: "Next week our class is visiting the Singapore Art Museum.",
         },
       },
       {

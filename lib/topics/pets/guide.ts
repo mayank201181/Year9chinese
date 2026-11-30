@@ -488,7 +488,7 @@ To say someone is allergic to something, NEVER translate *\"to\"* as 到 or 给.
       {
         title: "HDB & Condo Pet Rules in Singapore",
         detail:
-          "In Singapore HDB flats, residents may keep one approved small dog breed (like a Maltese or Toy Poodle) or up to two cats under NParks' Cat Management Framework, which is why **因为公寓空间小，所以我们养了小猫或金鱼** is a super authentic speaking point for Tanglin students!",
+          "In Singapore HDB flats, residents may keep one approved small dog breed (like a Maltese or Toy Poodle) and up to two cats under NParks' Cat Management Framework, which is why **因为公寓空间小，所以我们养了小猫或金鱼** is a super authentic speaking point for Tanglin students!",
         emoji: "🇸🇬",
       },
       {

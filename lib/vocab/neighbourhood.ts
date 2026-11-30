@@ -790,7 +790,7 @@ export const vocab: VocabGroup[] = [
         pos: "noun",
         example: {
           hanzi: "郊区没有市中心热闹，但是更安静。",
-          pinyin: "Jiāoqū méiyǒu shìzhōngxīn rènào, dànshì gèng ānjìng.",
+          pinyin: "Jiāoqū méiyǒu shìzhōngxīn rènao, dànshì gèng ānjìng.",
           en: "The suburbs are not as lively as the city centre, but quieter.",
         },
       },
@@ -840,12 +840,12 @@ export const vocab: VocabGroup[] = [
       },
       {
         hanzi: "热闹",
-        pinyin: "rènào",
+        pinyin: "rènao",
         english: "lively / bustling",
         pos: "adj",
         example: {
           hanzi: "周末的乌节路非常热闹。",
-          pinyin: "Zhōumò de Wūjiélù fēicháng rènào.",
+          pinyin: "Zhōumò de Wūjiélù fēicháng rènao.",
           en: "Orchard Road is very lively at weekends.",
         },
       },
@@ -933,7 +933,7 @@ export const vocab: VocabGroup[] = [
         pos: "adv",
         example: {
           hanzi: "虽然市中心很热闹，但是我更喜欢住在郊区。",
-          pinyin: "Suīrán shìzhōngxīn hěn rènào, dànshì wǒ gèng xǐhuan zhù zài jiāoqū.",
+          pinyin: "Suīrán shìzhōngxīn hěn rènao, dànshì wǒ gèng xǐhuan zhù zài jiāoqū.",
           en: "Although downtown is lively, I prefer living in the suburbs.",
         },
       },

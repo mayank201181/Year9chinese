@@ -504,7 +504,7 @@ export const drills: Drill[] = [
       const rPy = SINGLE_REL_PY[singleRel];
       const cPy = CITY_PY[city];
       return {
-        prompt: `Fix the faulty word order into natural Mandarin: **${name}的${singleRel}在${city}住。**`,
+        prompt: `Rewrite using the standard **住在 + Place** pattern (在…住 is also heard, but 住在 is the form to learn): **${name}的${singleRel}在${city}住。**`,
         answer: {
           type: "text",
           accept: [
@@ -570,7 +570,7 @@ export const drills: Drill[] = [
         const pairMode = rng.int(0, 3);
         if (pairMode === 0) {
           return {
-            prompt: `Complete the paired connective: **虽然${name}的${rel}住在${city}很远，___他们每周都视频聊天儿。**`,
+            prompt: `Complete the paired connective: **虽然${name}的${rel}住在很远的${city}，___他们每周都视频聊天儿。**`,
             answer: { type: "text", accept: ["但是", "dànshì", "可是", "kěshì"], display: "但是 (dànshì)" },
             traps: [{ spec: { type: "text", accept: ["所以", "suǒyǐ"] }, feedback: "**所以** pairs with **因为**, whereas **虽然** pairs with **但是**!" }],
             hint: "虽然 (although) ALWAYS pairs with 'yet/but' in Mandarin.",

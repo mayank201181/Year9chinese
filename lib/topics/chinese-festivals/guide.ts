@@ -289,10 +289,10 @@ Watch the **exact verbs** for both festivals:
             "Answer in Simplified Chinese: '中国人为什么要庆祝端午节？' (Why do Chinese people celebrate Dragon Boat Festival?)",
           steps: [
             "Open with `为了` (wèile — in order to) + `纪念` (jìniàn — commemorate) + `屈原` (Qū Yuán).",
-            "Add the two signature customs: `所以人们在农历五月初五划龙舟、吃粽子。`",
+            "Add the two signature customs: `人们在农历五月初五划龙舟、吃粽子。`",
           ],
           answer:
-            "为了纪念爱国诗人屈原，所以人们在农历五月初五划龙舟、吃粽子。(Wèile jìniàn àiguó shīrén Qū Yuán, suǒyǐ rénmen zài Nónglì Wǔyuè chūwǔ huá lóngzhōu, chī zòngzi.)",
+            "为了纪念爱国诗人屈原，人们在农历五月初五划龙舟、吃粽子。(Wèile jìniàn àiguó shīrén Qū Yuán, rénmen zài Nónglì Wǔyuè chūwǔ huá lóngzhōu, chī zòngzi.)",
           yourTurn: {
             question:
               "What is the Chinese name for the triangular bamboo-wrapped sticky rice dumplings eaten at Dragon Boat Festival? (Type Simplified Hanzi or tone-marked Pinyin.)",
@@ -325,7 +325,7 @@ Watch the **exact verbs** for both festivals:
         problem:
           "Compare two Year 9 paragraphs about Spring Festival in Singapore:\n- **Draft A**: `我喜欢春节。春节很好玩。我吃饺子。`\n- **Draft B**: `去年春节，我和家人一起去牛车水看花灯，还吃了又香又甜的年糕。我觉得春节比中秋节更热闹，因为它象征好运和新的开始。明年我打算去外婆家拜年！`\nWhat four IGCSE ingredients turn Draft A into Draft B?",
         idea:
-          "Draft B uses: (1) **specific past narration** with `去年` + `了` (`去了`, `吃了`), (2) **Singapore cultural detail** (`牛车水` Chinatown), (3) **comparison + symbolism** (`比…更热闹` + `因为…象征好运`), and (4) **a future plan** (`明年我打算…`). That hits all top-band IGCSE 0547 criteria!",
+          "Draft B uses: (1) **specific past narration** with `去年` + `了` (`吃了`), (2) **Singapore cultural detail** (`牛车水` Chinatown), (3) **comparison + symbolism** (`比…更热闹` + `因为…象征好运`), and (4) **a future plan** (`明年我打算…`). That hits all top-band IGCSE 0547 criteria!",
       },
       body: `In Year 9 assessments and IGCSE 0547 essays, you rarely just list facts about a festival — you narrate **how you and your family celebrated** (past), **what you think it means** (present opinion & comparison), and **what you plan to do next year** (future).
 

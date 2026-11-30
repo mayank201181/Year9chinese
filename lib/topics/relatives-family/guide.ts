@@ -102,7 +102,7 @@ When speaking to non-relatives of your parents' generation (for example, a frien
         "Father's brothers split by age: older brother = **伯伯 (bóbo)**, younger brother = **叔叔 (shūshu)**.",
         "Father's sister = **姑姑 (gūgu)**; mother's sister = **阿姨 (āyí)**.",
         "Mother's brother = **舅舅 (jiùjiu)** regardless of whether he is older or younger than Mum.",
-        "Reduplicated family terms normally weaken the second syllable to neutral tone (e.g. *yéye, nǎinai, shūshu, gūgu, jiùjiu*), except **阿姨 (*āyí*)** which keeps full tones.",
+        "Reduplicated family terms normally weaken the second syllable to neutral tone (e.g. *yéye, nǎinai, shūshu, gūgu, jiùjiu*), whereas the non-reduplicated **阿姨 (*āyí*)** keeps both full tones.",
       ],
       strategies: [
         "**Two-Step Lineage Check**: Before choosing any uncle/aunt word, ask (1) Dad's side or Mum's side? (2) If Dad's brother, older or younger than Dad?",
@@ -308,8 +308,8 @@ In Mandarin, **Time** comes before **Place**, and **Place** usually comes before
   <text x="494" y="83" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">看望外婆</text>
   <text x="494" y="97" text-anchor="middle" font-size="9.5" fill="var(--ink-2)">kànwàng wàipó</text>
   <rect x="18" y="122" width="524" height="44" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
-  <text x="280" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Residence Exception: 住 (live) + 在 + Place (NEVER 在+Place+住!)</text>
-  <text x="280" y="158" text-anchor="middle" font-size="11.5" fill="var(--good)">✓ 我舅舅住在新加坡 (Wǒ jiùjiu zhù zài Xīnjiāpō)   ✗ 我舅舅在新加坡住 (unnatural)</text>
+  <text x="280" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Residence Pattern: 住 (live) + 在 + Place (the standard exam pattern)</text>
+  <text x="280" y="158" text-anchor="middle" font-size="11.5" fill="var(--good)">✓ 我舅舅住在新加坡 (Wǒ jiùjiu zhù zài Xīnjiāpō)   (在新加坡住 is also possible)</text>
   <rect x="18" y="176" width="524" height="42" rx="8" fill="var(--surface-2)" stroke="var(--line)"/>
   <text x="280" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Co-residence: A 和 B 住在一起 (live together)</text>
   <text x="280" y="210" text-anchor="middle" font-size="11" fill="var(--ink-2)">爷爷奶奶和叔叔住在一起 (Yéye nǎinai hé shūshu zhù zài yìqǐ)</text>
@@ -319,7 +319,7 @@ In Mandarin, **Time** comes before **Place**, and **Place** usually comes before
         "In Mandarin, action chains follow strict **chronological iconicity**: first *when* (每年春节), then *how you travel* (坐飞机), then *where you go* (去北京), and finally *what you do upon arriving* (看望外婆). Meanwhile, **住在** locks the resultative location directly after **住** because staying/residing ends up *at* that place.",
       keyPoints: [
         "Use **看望 (kànwàng)** for warmly visiting elders/relatives, **拜访 (bàifǎng)** for formal visits, and **拜年 (bàinián)** for Chinese New Year visits.",
-        "Always say **住在 + Place** (**我姑姑住在伦敦**), NOT ~~在伦敦住~~.",
+        "Prefer **住在 + Place** (**我姑姑住在伦敦**) to state where someone lives; **在伦敦住** is also grammatical but less usual in a simple statement.",
         "Say **A 和 B 住在一起** to mean A and B live together.",
         "In a sentence with a trip and a purpose, follow chronological order: **Time + Transport + 去 + Place + 看望 + Relative**.",
         "Use **已经退休了 (yǐjīng tuìxiū le)** to say a grandparent has already retired, and **是一位 + Job** to state a relative's profession respectfully.",
@@ -351,10 +351,10 @@ In Mandarin, **Time** comes before **Place**, and **Place** usually comes before
         {
           title: "Fixing Word Order with 住在",
           problem:
-            "Spot and correct the TWO errors in this student sentence: **我的阿姨在伦敦住，她是二个孩子的妈妈，也是一个老师。**",
+            "Improve this student sentence in TWO places (one word-order upgrade, one real error): **我的阿姨在伦敦住，她是二个孩子的妈妈，也是一个老师。**",
           steps: [
-            "1. Error 1: **在伦敦住** → should be **住在伦敦** (location follows **住在**).",
-            "2. Error 2: **二个孩子** → should be **两个孩子** (always use **两**, never **二**, before a measure word).",
+            "1. Upgrade: **在伦敦住** → **住在伦敦** (the standard pattern for stating where someone lives; **在伦敦住** is not wrong, but **住在** is the form to use in exam writing).",
+            "2. Error: **二个孩子** → should be **两个孩子** (always use **两**, never **二**, before a measure word).",
             "3. Bonus upgrade: swap **一个老师** to **一位老师** for polite register.",
           ],
           answer: "**我的阿姨住在伦敦，她是两个孩子的妈妈，也是一位老师。**",
@@ -505,8 +505,8 @@ When asked to write about **我最喜欢的亲戚** (*My Favourite Relative*) or
         right: "**堂 (táng)** is ONLY for **father's brothers'** (**伯伯/叔叔**) children! **姑姑**'s children take her husband's surname, so they are **表 (biǎo)** (**表哥/表妹**).",
       },
       {
-        wrong: "Writing **我舅舅在新加坡住** or **我有二个表妹**.",
-        right: "Write **我舅舅住在新加坡** (location follows **住在**) and **我有两个表妹** (always use **两** before a measure word).",
+        wrong: "Writing **我有二个表妹** or **我有二位舅舅**.",
+        right: "Write **我有两个表妹** and **我有两位舅舅** (always use **两** before a measure word).",
       },
       {
         wrong: "Writing **虽然爷爷年纪大了，他很活跃** without **但是** (copying English 'Although..., ...').",
