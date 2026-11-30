@@ -445,7 +445,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Writing *妈妈虽然害怕蛇，但是哥哥……* with different subjects, or omitting 但是 in the second clause.",
+          "Omitting 但是 in the second clause, or cross-wiring 虽然 with 所以 (*虽然……所以……*).",
       },
       {
         id: "pets-p4-q05",
@@ -492,7 +492,7 @@ export const morePapers: Paper[] = [
           "Close with 我更喜欢养……，因为…….",
         ],
         modelAnswer:
-          "小狗比金鱼活泼得多，能陪我一起玩儿。不过，金鱼比小狗安静，而且也比养狗省事得多。养小狗虽然很有趣，但是买狗粮和看兽医很花钱，出门旅游也不方便。因为我住在公寓里，所以我更喜欢养几条金鱼。(Xiǎogǒu bǐ jīnyú huópō de duō, néng péi wǒ yìqǐ wánr. Búguò, jīnyú bǐ xiǎogǒu ānjìng, érqiě yě bǐ yǎng gǒu shěngshì de duō. Yǎng xiǎogǒu suīrán hěn yǒuqù, dànshì mǎi gǒuliáng hé kàn shòuyī hěn huā qián, chūmén lǚyóu yě bù fāngbiàn. Yīnwèi wǒ zhù zài gōngyù lǐ, suǒyǐ wǒ gèng xǐhuan yǎng jǐ tiáo jīnyú.)",
+          "小狗比金鱼活泼得多，能陪我一起玩儿。不过，金鱼比小狗安静，而且养金鱼也比养狗省事得多。养小狗虽然很有趣，但是买狗粮和看兽医很花钱，出门旅游也不方便。因为我住在公寓里，所以我更喜欢养几条金鱼。(Xiǎogǒu bǐ jīnyú huópō de duō, néng péi wǒ yìqǐ wánr. Búguò, jīnyú bǐ xiǎogǒu ānjìng, érqiě yǎng jīnyú yě bǐ yǎng gǒu shěngshì de duō. Yǎng xiǎogǒu suīrán hěn yǒuqù, dànshì mǎi gǒuliáng hé kàn shòuyī hěn huā qián, chūmén lǚyóu yě bù fāngbiàn. Yīnwèi wǒ zhù zài gōngyù lǐ, suǒyǐ wǒ gèng xǐhuan yǎng jǐ tiáo jīnyú.)",
         markScheme: [
           {
             point: "Compares liveliness accurately with 比……活泼得多 (no 很 before 活泼)",
@@ -528,7 +528,7 @@ export const morePapers: Paper[] = [
           "Suggest 一只安静的小猫 / 一只仓鼠 / 几条金鱼, and finish with 负责任 and 牵引绳.",
         ],
         modelAnswer:
-          "因为你家住在小公寓里，没有足够的空间，而且爸爸妈妈工作很忙，没时间照顾大狗，所以我建议你不要养大狗。另外，最好从动物收容所领养代替购买。你可以先领养一只安静的小猫或者养几条金鱼。如果以后养狗，做一个负责任的主人，每天都要认真照顾它，出门遛狗的时候也必须用牵引绳。(Yīnwèi nǐ jiā zhù zài xiǎo gōngyù lǐ, méiyǒu zúgòu de kōngjiān, érqiě bàba māma gōngzuò hěn máng, méi shíjiān zhàogù dàgǒu, suǒyǐ wǒ jiànyì nǐ búyào yǎng dàgǒu. Lìngwài, zuìhǎo cóng dòngwù shōuróngsuǒ lǐngyǎng dàitì gòumǎi. Nǐ kěyǐ xiān lǐngyǎng yì zhī ānjìng de xiǎomāo huòzhě yǎng jǐ tiáo jīnyú. Rúguǒ yǐhòu yǎng gǒu, zuò yí ge fù zérèn de zhǔrén, měitiān dōu yào rènzhēn zhàogù tā, chūmén liù gǒu de shíhou yě bìxū yòng qiānyǐnshéng.)",
+          "因为你家住在小公寓里，没有足够的空间，而且爸爸妈妈工作很忙，没时间照顾大狗，所以我建议你不要养大狗。另外，最好从动物收容所领养，不要购买。你可以先领养一只安静的小猫或者养几条金鱼。如果以后养狗，做一个负责任的主人，每天都要认真照顾它，出门遛狗的时候也必须用牵引绳。(Yīnwèi nǐ jiā zhù zài xiǎo gōngyù lǐ, méiyǒu zúgòu de kōngjiān, érqiě bàba māma gōngzuò hěn máng, méi shíjiān zhàogù dàgǒu, suǒyǐ wǒ jiànyì nǐ búyào yǎng dàgǒu. Lìngwài, zuìhǎo cóng dòngwù shōuróngsuǒ lǐngyǎng, búyào gòumǎi. Nǐ kěyǐ xiān lǐngyǎng yì zhī ānjìng de xiǎomāo huòzhě yǎng jǐ tiáo jīnyú. Rúguǒ yǐhòu yǎng gǒu, zuò yí ge fù zérèn de zhǔrén, měitiān dōu yào rènzhēn zhàogù tā, chūmén liù gǒu de shíhou yě bìxū yòng qiānyǐnshéng.)",
         markScheme: [
           {
             point: "Links limited space and lack of time using 因为……，所以……",

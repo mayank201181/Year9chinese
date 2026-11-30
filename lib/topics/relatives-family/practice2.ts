@@ -271,7 +271,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Leaving **五个口人** with two stacked classifiers or leaving **在上海住** before the verb instead of using **住在 + Place**.",
+          "Leaving **五个口人** with two stacked classifiers or leaving the scrambled **在住上海** instead of correcting it to **住在上海**.",
       },
       {
         id: "relatives-family-p3-q09",
@@ -603,7 +603,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Writing **在香港住** instead of **住在香港**, mixing up **伯伯** and **叔叔**, or leaving out **打算** in the future-time closing sentence.",
+          "Writing the scrambled **在住香港** instead of **住在香港**, mixing up **伯伯** and **叔叔**, or leaving out **打算** in the future-time closing sentence.",
       },
       {
         id: "relatives-family-p4-q09",
