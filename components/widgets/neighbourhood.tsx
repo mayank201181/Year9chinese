@@ -310,8 +310,8 @@ function CityVsSuburbsComparator() {
 
   const essayHz = `${conveniencePhraseHz}，但是郊区没有市中心那么热闹。另一方面，${quietPhraseHz}，而且空气更清新。虽然各有优点，但是我更喜欢住在${preferSuburb ? "郊区" : "市中心"}，因为${preferSuburb ? "那里环境安静、空气新鲜" : "那里交通方便、商店很多"}。`;
   const essayPy = preferSuburb
-    ? "Suīrán shìzhōngxīn bǐ jiāoqū fāngbiàn, dànshì jiāoqū méiyǒu shìzhōngxīn nàme rènào, érqiě gèng ānjìng. Wǒ gèng xǐhuan zhù zài jiāoqū, yīnwèi nàlǐ huánjìng ānjìng, kōngqì xīnxiān."
-    : "Suīrán jiāoqū gèng ānjìng, dànshì shìzhōngxīn bǐ jiāoqū fāngbiàn de duō, yě gèng rènào. Wǒ gèng xǐhuan zhù zài shìzhōngxīn, yīnwèi nàlǐ jiāotōng fāngbiàn, shāngdiàn hěn duō.";
+    ? "Suīrán shìzhōngxīn bǐ jiāoqū fāngbiàn, dànshì jiāoqū méiyǒu shìzhōngxīn nàme rènao, érqiě gèng ānjìng. Wǒ gèng xǐhuan zhù zài jiāoqū, yīnwèi nàlǐ huánjìng ānjìng, kōngqì xīnxiān."
+    : "Suīrán jiāoqū gèng ānjìng, dànshì shìzhōngxīn bǐ jiāoqū fāngbiàn de duō, yě gèng rènao. Wǒ gèng xǐhuan zhù zài shìzhōngxīn, yīnwèi nàlǐ jiāotōng fāngbiàn, shāngdiàn hěn duō.";
 
   return (
     <WidgetFrame

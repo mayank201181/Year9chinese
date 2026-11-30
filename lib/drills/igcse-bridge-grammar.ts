@@ -603,7 +603,7 @@ export const drills: Drill[] = [
         prompt: `Repair the cross-wired connective error by typing ONLY the correct replacement for \`${cp.wrong}\`: \`${bodyClause}\``,
         answer: {
           type: "text",
-          accept: cp.fix === "但是" ? ["但是", "dànshì", "可是", "kěshì"] : [cp.fix, cp.fixPy],
+          accept: cp.fix === "但是" ? ["但是", "dànshì", "可是", "kěshì"] : cp.fix === "而且" ? ["而且", "érqiě", "还", "hái", "也", "yě"] : [cp.fix, cp.fixPy],
           display: `${cp.fix} (${cp.fixPy})`,
         },
         traps: [{ spec: { type: "text", accept: [cp.wrong] }, feedback: `${cp.wrong} is the cross-wired error! What pairs with ${cp.open}?` }],
