@@ -14,8 +14,8 @@ interface PetAnimal {
 }
 
 const ANIMALS: PetAnimal[] = [
-  { hanzi: "小狗", pinyin: "xiǎogǒu", enSingle: "puppy", enPlural: "puppies", mw: "只", mwPinyin: "zhī", rule: "dogs take 只 (zhī)" },
-  { hanzi: "狗", pinyin: "gǒu", enSingle: "dog", enPlural: "dogs", mw: "只", mwPinyin: "zhī", rule: "dogs take 只 (zhī)" },
+  { hanzi: "小狗", pinyin: "xiǎogǒu", enSingle: "puppy", enPlural: "puppies", mw: "只", mwPinyin: "zhī", rule: "dogs take 只 (zhī); 条 (tiáo) is also correct for dogs" },
+  { hanzi: "狗", pinyin: "gǒu", enSingle: "dog", enPlural: "dogs", mw: "只", mwPinyin: "zhī", rule: "dogs take 只 (zhī); 条 (tiáo) is also correct for dogs" },
   { hanzi: "小猫", pinyin: "xiǎomāo", enSingle: "kitten", enPlural: "kittens", mw: "只", mwPinyin: "zhī", rule: "cats take 只 (zhī)" },
   { hanzi: "猫", pinyin: "māo", enSingle: "cat", enPlural: "cats", mw: "只", mwPinyin: "zhī", rule: "cats take 只 (zhī)" },
   { hanzi: "兔子", pinyin: "tùzi", enSingle: "rabbit", enPlural: "rabbits", mw: "只", mwPinyin: "zhī", rule: "rabbits take 只 (zhī)" },
@@ -194,11 +194,11 @@ const OPINION_CONNECTIVES: ConnectiveCase[] = [
   { sentence: "虽然看兽医很花钱，___小狗给我们带来了快乐。", en: "Although seeing the vet costs a lot, the puppy brings us joy.", ans: ["但是", "可是", "dànshì", "kěshì"], display: "但是 (dànshì)", why: "虽然 pairs with 但是 or 可是." },
   { sentence: "虽然小猫有点儿淘气，___全家都很喜欢它。", en: "Although the kitten is a bit naughty, the whole family loves it.", ans: ["但是", "可是", "dànshì", "kěshì"], display: "但是 (dànshì)", why: "虽然 pairs with 但是 or 可是." },
   { sentence: "虽然我现在没有宠物，___将来想领养一只小狗。", en: "Although I don't have a pet now, in the future I want to adopt a puppy.", ans: ["但是", "可是", "dànshì", "kěshì"], display: "但是 (dànshì)", why: "虽然 pairs with 但是 or 可是." },
-  { sentence: "养宠物不但能陪伴老人，___能培养孩子的责任感。", en: "Keeping a pet can not only keep elderly people company, but also develop children's responsibility.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 (not only) pairs with 而且 (but also); 不但…还… is also correct." },
-  { sentence: "我的小狗不但很聪明，___对大家都很友好。", en: "My puppy is not only clever, but also friendly to everyone.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 pairs with 而且." },
-  { sentence: "遛狗不但能让我多做运动，___能帮我放松心情。", en: "Walking the dog not only lets me exercise more, but also helps me relax.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 pairs with 而且." },
-  { sentence: "金鱼不但很漂亮，___非常安静。", en: "Goldfish are not only pretty, but also very quiet.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 pairs with 而且." },
-  { sentence: "领养小狗不但能帮助动物，___很有意义。", en: "Adopting a puppy not only helps animals, but is also very meaningful.", ans: ["而且", "érqiě"], display: "而且 (érqiě)", why: "不但 pairs with 而且." },
+  { sentence: "养宠物不但能陪伴老人，___能培养孩子的责任感。", en: "Keeping a pet can not only keep elderly people company, but also develop children's responsibility.", ans: ["而且", "érqiě", "还", "hái"], display: "而且 (érqiě)", why: "不但 (not only) pairs with 而且 (but also); 不但…还… is also correct." },
+  { sentence: "我的小狗不但很聪明，___对大家都很友好。", en: "My puppy is not only clever, but also friendly to everyone.", ans: ["而且", "érqiě", "还", "hái"], display: "而且 (érqiě)", why: "不但 pairs with 而且 (不但…还… is also correct)." },
+  { sentence: "遛狗不但能让我多做运动，___能帮我放松心情。", en: "Walking the dog not only lets me exercise more, but also helps me relax.", ans: ["而且", "érqiě", "还", "hái"], display: "而且 (érqiě)", why: "不但 pairs with 而且 (不但…还… is also correct)." },
+  { sentence: "金鱼不但很漂亮，___非常安静。", en: "Goldfish are not only pretty, but also very quiet.", ans: ["而且", "érqiě", "还", "hái"], display: "而且 (érqiě)", why: "不但 pairs with 而且 (不但…还… is also correct)." },
+  { sentence: "领养小狗不但能帮助动物，___很有意义。", en: "Adopting a puppy not only helps animals, but is also very meaningful.", ans: ["而且", "érqiě", "还", "hái"], display: "而且 (érqiě)", why: "不但 pairs with 而且 (不但…还… is also correct)." },
   { sentence: "___妹妹对猫毛过敏，所以我家只养了金鱼。", en: "Because my younger sister is allergic to cat fur, my family only keeps goldfish.", ans: ["因为", "yīnwèi"], display: "因为 (yīnwèi)", why: "所以 in the second clause pairs with 因为 (because) in the first." },
   { sentence: "___公寓空间不够大，所以我们没有养大狗。", en: "Because our flat isn't spacious enough, we don't keep a big dog.", ans: ["因为", "yīnwèi"], display: "因为 (yīnwèi)", why: "所以 signals a cause clause starting with 因为." },
   { sentence: "___养猫很花时间，但是它每天都能陪伴我。", en: "Although keeping a cat takes time, it keeps me company every day.", ans: ["虽然", "suīrán"], display: "虽然 (suīrán)", why: "但是 in the second clause pairs with 虽然 (although) in the first." },
@@ -247,6 +247,8 @@ export const drills: Drill[] = [
     generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       const a = rng.pick(ANIMALS);
       const owner = rng.pick(OWNERS);
+      // 条 (tiáo) is an equally standard classifier for dogs, so it is accepted alongside 只.
+      const isDog = a.hanzi === "狗" || a.hanzi === "小狗";
       if (tier === 1) {
         const n = rng.pick([1, 2, 3, 4, 5, 6]);
         const cH = countHanzi(n);
@@ -260,7 +262,7 @@ export const drills: Drill[] = [
           prompt: `Fill in the exact animal measure word: **${owner.hanzi}有${cH}___${a.hanzi}** (${owner.en} has ${animalCountEn(n, a)}).`,
           answer: {
             type: "text",
-            accept: [a.mw, a.mwPinyin],
+            accept: isDog ? [a.mw, a.mwPinyin, "条", "tiáo"] : [a.mw, a.mwPinyin],
             display: `${a.mw} (${a.mwPinyin})`,
           },
           traps,
@@ -294,7 +296,9 @@ export const drills: Drill[] = [
           prompt: `Translate **${animalCountEn(n, a)}** into Simplified Mandarin (number + exact measure word + noun).`,
           answer: {
             type: "text",
-            accept: [phraseH, phraseP, phraseP.replace(/\s+/g, "")],
+            accept: isDog
+              ? [phraseH, phraseP, phraseP.replace(/\s+/g, ""), `${cH}条${a.hanzi}`, `${cP} tiáo ${a.pinyin}`, `${cP}tiáo${a.pinyin}`]
+              : [phraseH, phraseP, phraseP.replace(/\s+/g, "")],
             display: `${phraseH} (${phraseP})`,
           },
           traps,
@@ -317,7 +321,16 @@ export const drills: Drill[] = [
         prompt: `Translate into Simplified Mandarin (check 二 vs 两 and the exact classifier): **${owner.en} ${verb.en} ${animalCountEn(n, a)}** (use **${owner.hanzi}** and **${verb.h}**).`,
         answer: {
           type: "text",
-          accept: [fullH, fullP, fullP.toLowerCase()],
+          accept: isDog
+            ? [
+                fullH,
+                fullP,
+                fullP.toLowerCase(),
+                `${owner.hanzi}${verb.h}${cH}条${a.hanzi}`,
+                `${owner.pinyin} ${verb.p} ${cP} tiáo ${a.pinyin}`,
+                `${owner.pinyin} ${verb.p} ${cP} tiáo ${a.pinyin}`.toLowerCase(),
+              ]
+            : [fullH, fullP, fullP.toLowerCase()],
           display: `${fullH} (${fullP})`,
         },
         hint: `Only standalone 2 uses 两; 12/20/22 keep 二. Classifier for ${a.hanzi}: ${a.mw} (${a.mwPinyin}).`,

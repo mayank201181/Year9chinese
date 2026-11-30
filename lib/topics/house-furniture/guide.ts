@@ -415,7 +415,7 @@ Think of **有** and **在** as mirror images of each other:
           "Compare two Year 9 students' attempts to say 'My bedroom is bigger than my younger brother's':\n- **Student 1:** *我的卧室比弟弟的很更大。*\n- **Student 2:** **我的卧室比弟弟的大得多。** (Wǒ de wòshì bǐ dìdi de dà de duō.)\n\nSpot the **two** grammar errors in Student 1's sentence, and work out how Student 2 made the comparison stronger ('much bigger')!",
         idea: "In a **比 (bǐ)** comparison, you **NEVER** put **很 (hěn)** or **非常** before the adjective! Instead, put a degree complement **AFTER** the adjective: **大一点儿** (a little bigger) or **大得多** (much bigger). Also notice **弟弟的** cleverly omits the repeated noun 卧室 ('my brother's [one]')!",
       },
-      body: `To score top marks on an IGCSE-style 80-character paragraph about your home or dream bedroom (理想的房子 lǐxiǎng de fángzi), combine four ingredients: **layout + furniture/positions + comparison + justified opinion**.
+      body: `To score top marks on an IGCSE-style paragraph of about 120 characters about your home or dream bedroom (理想的房子 lǐxiǎng de fángzi), combine four ingredients: **layout + furniture/positions + comparison + justified opinion**.
 
 ### 1. Comparing Rooms with **比 (bǐ)** & **没有 (méiyǒu)**
 - **A 比 B + Adjective** ("A is more [adj] than B"):

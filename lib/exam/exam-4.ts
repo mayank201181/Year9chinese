@@ -610,7 +610,7 @@ export const paper: ExamPaper = {
         "Complete the negative comparison meaning *'The suburbs are not as convenient as the city centre'*:\n\n**「郊区___市中心方便。」**\n\nType the two-character Mandarin comparison word (Simplified Hanzi or tone-marked Pinyin).",
       answer: {
         type: "text",
-        accept: ["没有", "méiyǒu"],
+        accept: ["没有", "没", "méiyǒu", "méi"],
         display: "没有 (méiyǒu)",
       },
       traps: [

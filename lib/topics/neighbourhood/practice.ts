@@ -198,7 +198,7 @@ export const practice: TopicPractice = {
       traps: [
         {
           spec: { type: "text", accept: ["热闹", "rènào", "rènao"] },
-          feedback: "热闹 (rènào) means lively/bustling — quiet is 安静 (ānjìng).",
+          feedback: "热闹 (rènao) means lively/bustling — quiet is 安静 (ānjìng).",
         },
       ],
       hints: [
@@ -575,7 +575,7 @@ export const practice: TopicPractice = {
             "Close with 我更喜欢住在…，因为….",
           ],
           modelAnswer:
-            "市中心比郊区方便得多，交通发达，也很热闹，不过周末有点儿吵。郊区没有市中心热闹，但是环境更安静，空气也更新鲜。虽然我喜欢去市中心逛街，但是我更喜欢住在郊区，因为那里安全又舒服。(Shìzhōngxīn bǐ jiāoqū fāngbiàn de duō, jiāotōng fādá, yě hěn rènào, búguò zhōumò yǒudiǎnr chǎo. Jiāoqū méiyǒu shìzhōngxīn rènào, dànshì huánjìng gèng ānjìng, kōngqì yě gèng xīnxiān. Suīrán wǒ xǐhuan qù shìzhōngxīn guàngjiē, dànshì wǒ gèng xǐhuan zhù zài jiāoqū, yīnwèi nàlǐ ānquán yòu shūfu.)",
+            "市中心比郊区方便得多，交通发达，也很热闹，不过周末有点儿吵。郊区没有市中心热闹，但是环境更安静，空气也更新鲜。虽然我喜欢去市中心逛街，但是我更喜欢住在郊区，因为那里安全又舒服。(Shìzhōngxīn bǐ jiāoqū fāngbiàn de duō, jiāotōng fādá, yě hěn rènao, búguò zhōumò yǒudiǎnr chǎo. Jiāoqū méiyǒu shìzhōngxīn rènao, dànshì huánjìng gèng ānjìng, kōngqì yě gèng xīnxiān. Suīrán wǒ xǐhuan qù shìzhōngxīn guàngjiē, dànshì wǒ gèng xǐhuan zhù zài jiāoqū, yīnwèi nàlǐ ānquán yòu shūfu.)",
           markScheme: [
             {
               point: "Uses a valid comparative structure (比…得多 / 没有…热闹)",
@@ -934,7 +934,7 @@ export const practice: TopicPractice = {
             "Conclude with 虽然…但是… or 不但…而且… expressing your opinion.",
           ],
           modelAnswer:
-            "我住在新加坡西边的一个社区。我家附近有一家超市、一个图书馆和一个地铁站，生活非常方便。我家离学校不远，每天从我家到学校坐公共汽车只要十五分钟。这里虽然没有市中心那么热闹，但是环境更安静，空气也更干净。我不但喜欢这里的绿化，而且觉得邻居们都非常友好。(Wǒ zhù zài Xīnjiāpō xībiān de yí gè shèqū. Wǒ jiā fùjìn yǒu yì jiā chāoshì, yí gè túshūguǎn hé yí gè dìtiězhàn, shēnghuó fēicháng fāngbiàn. Wǒ jiā lí xuéxiào bù yuǎn, měitiān cóng wǒ jiā dào xuéxiào zuò gōnggòng qìchē zhǐ yào shíwǔ fēnzhōng. Zhèlǐ suīrán méiyǒu shìzhōngxīn nàme rènào, dànshì huánjìng gèng ānjìng, kōngqì yě gèng gānjìng. Wǒ búdàn xǐhuan zhèlǐ de lǜhuà, érqiě juéde línjūmen dōu fēicháng yǒuhǎo.)",
+            "我住在新加坡西边的一个社区。我家附近有一家超市、一个图书馆和一个地铁站，生活非常方便。我家离学校不远，每天从我家到学校坐公共汽车只要十五分钟。这里虽然没有市中心那么热闹，但是环境更安静，空气也更干净。我不但喜欢这里的绿化，而且觉得邻居们都非常友好。(Wǒ zhù zài Xīnjiāpō xībiān de yí gè shèqū. Wǒ jiā fùjìn yǒu yì jiā chāoshì, yí gè túshūguǎn hé yí gè dìtiězhàn, shēnghuó fēicháng fāngbiàn. Wǒ jiā lí xuéxiào bù yuǎn, měitiān cóng wǒ jiā dào xuéxiào zuò gōnggòng qìchē zhǐ yào shíwǔ fēnzhōng. Zhèlǐ suīrán méiyǒu shìzhōngxīn nàme rènao, dànshì huánjìng gèng ānjìng, kōngqì yě gèng gānjìng. Wǒ búdàn xǐhuan zhèlǐ de lǜhuà, érqiě juéde línjūmen dōu fēicháng yǒuhǎo.)",
           markScheme: [
             {
               point: "Introduces neighbourhood amenities with 附近有",
@@ -1051,12 +1051,12 @@ export const practice: TopicPractice = {
         accept: [
           "郊区没有市中心热闹",
           "郊区没有市中心那么热闹",
-          "jiāoqū méiyǒu shìzhōngxīn rènào",
-          "jiāoqū méiyǒu shìzhōngxīn nàme rènào",
+          "jiāoqū méiyǒu shìzhōngxīn rènao",
+          "jiāoqū méiyǒu shìzhōngxīn nàme rènao",
           "jiāoqū méiyǒu shìzhōngxīn rènao",
           "jiāoqū méiyǒu shìzhōngxīn nàme rènao",
         ],
-        display: "郊区没有市中心那么热闹 (jiāoqū méiyǒu shìzhōngxīn nàme rènào)",
+        display: "郊区没有市中心那么热闹 (jiāoqū méiyǒu shìzhōngxīn nàme rènao)",
       },
       traps: [
         {
@@ -1069,7 +1069,7 @@ export const practice: TopicPractice = {
         "Follow `郊区 + 没有 + 市中心 + (那么) + 热闹`.",
       ],
       solution: [
-        "Use `A 没有 B (那么) + Adj`: **郊区没有市中心那么热闹 (jiāoqū méiyǒu shìzhōngxīn nàme rènào)**.",
+        "Use `A 没有 B (那么) + Adj`: **郊区没有市中心那么热闹 (jiāoqū méiyǒu shìzhōngxīn nàme rènao)**.",
       ],
     },
     {
@@ -1134,7 +1134,7 @@ export const practice: TopicPractice = {
         "Error 4: swap 比…不热闹 for 没有…热闹.",
       ],
       modelAnswer:
-        "我家附近有很多商店。学校离我家很近，我每天骑自行车去学校。从我家出来以后，在第一个路口往左拐。郊区没有市中心热闹，但是很安静。(Wǒ jiā fùjìn yǒu hěn duō shāngdiàn. Xuéxiào lí wǒ jiā hěn jìn, wǒ měitiān qí zìxíngchē qù xuéxiào. Cóng wǒ jiā chūlái yǐhòu, zài dì-yī gè lùkǒu wǎng zuǒ guǎi. Jiāoqū méiyǒu shìzhōngxīn rènào, dànshì hěn ānjìng.)",
+        "我家附近有很多商店。学校离我家很近，我每天骑自行车去学校。从我家出来以后，在第一个路口往左拐。郊区没有市中心热闹，但是很安静。(Wǒ jiā fùjìn yǒu hěn duō shāngdiàn. Xuéxiào lí wǒ jiā hěn jìn, wǒ měitiān qí zìxíngchē qù xuéxiào. Cóng wǒ jiā chūlái yǐhòu, zài dì-yī gè lùkǒu wǎng zuǒ guǎi. Jiāoqū méiyǒu shìzhōngxīn rènao, dànshì hěn ānjìng.)",
       markScheme: [
         {
           point: "Places 附近 after 我家 (我家附近有很多商店)",
@@ -1171,7 +1171,7 @@ export const practice: TopicPractice = {
         "Close with a justified opinion (不但…而且… / 虽然…但是…).",
       ],
       modelAnswer:
-        "欢迎来我家玩儿！我家离地铁站非常近，从地铁站到我家走路只要六分钟。你从A出口出来，先一直往前走，过马路以后在第一个红绿灯往左拐，我们公寓就在你的右边，公园的对面。我家附近不但有一家大超市和一家好吃的餐厅，而且还有一个图书馆。这里虽然没有市中心那么热闹，但是环境更安静、空气更新鲜，所以我非常喜欢住在这里！(Huānyíng lái wǒ jiā wánr! Wǒ jiā lí dìtiězhàn fēicháng jìn, cóng dìtiězhàn dào wǒ jiā zǒulù zhǐ yào liù fēnzhōng. Nǐ cóng A chūkǒu chūlái, xiān yìzhí wǎng qián zǒu, guò mǎlù yǐhòu zài dì-yī gè hónglǜdēng wǎng zuǒ guǎi, wǒmen gōngyù jiù zài nǐ de yòubiān, gōngyuán de duìmiàn. Wǒ jiā fùjìn búdàn yǒu yì jiā dà chāoshì hé yì jiā hǎochī de cāntīng, érqiě hái yǒu yí gè túshūguǎn. Zhèlǐ suīrán méiyǒu shìzhōngxīn nàme rènào, dànshì huánjìng gèng ānjìng, kōngqì gèng xīnxiān, suǒyǐ wǒ fēicháng xǐhuan zhù zài zhèlǐ!)",
+        "欢迎来我家玩儿！我家离地铁站非常近，从地铁站到我家走路只要六分钟。你从A出口出来，先一直往前走，过马路以后在第一个红绿灯往左拐，我们公寓就在你的右边，公园的对面。我家附近不但有一家大超市和一家好吃的餐厅，而且还有一个图书馆。这里虽然没有市中心那么热闹，但是环境更安静、空气更新鲜，所以我非常喜欢住在这里！(Huānyíng lái wǒ jiā wánr! Wǒ jiā lí dìtiězhàn fēicháng jìn, cóng dìtiězhàn dào wǒ jiā zǒulù zhǐ yào liù fēnzhōng. Nǐ cóng A chūkǒu chūlái, xiān yìzhí wǎng qián zǒu, guò mǎlù yǐhòu zài dì-yī gè hónglǜdēng wǎng zuǒ guǎi, wǒmen gōngyù jiù zài nǐ de yòubiān, gōngyuán de duìmiàn. Wǒ jiā fùjìn búdàn yǒu yì jiā dà chāoshì hé yì jiā hǎochī de cāntīng, érqiě hái yǒu yí gè túshūguǎn. Zhèlǐ suīrán méiyǒu shìzhōngxīn nàme rènao, dànshì huánjìng gèng ānjìng, kōngqì gèng xīnxiān, suǒyǐ wǒ fēicháng xǐhuan zhù zài zhèlǐ!)",
       markScheme: [
         {
           point: "States distance from MRT with 离 and walking duration with 从…到…",

@@ -136,7 +136,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "comparing-people",
       question: "Fill in the single negative comparison word meaning **'not as ... as'**: **我___哥哥那么高。**",
-      answer: { type: "text", accept: ["没有", "méiyǒu"], display: "没有 (méiyǒu)" },
+      answer: { type: "text", accept: ["没有", "没", "méiyǒu", "méi"], display: "没有 (méiyǒu)" },
       traps: [
         { spec: { type: "text", accept: ["比", "bǐ"] }, feedback: "**比** says A is MORE than B; 'not as ... as' uses **没有 (méiyǒu)**!" },
       ],

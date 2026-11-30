@@ -32,6 +32,9 @@ interface WearItem {
   verbPy: "chuān" | "dài";
   mw: string;
   mwPy: string;
+  // A second classifier that is equally standard for this item (accepted, not displayed).
+  altMw?: string;
+  altMwPy?: string;
 }
 
 const WEAR_ITEMS: WearItem[] = [
@@ -42,7 +45,7 @@ const WEAR_ITEMS: WearItem[] = [
   { cn: "牛仔裤", py: "niúzǎikù", en: "jeans", verb: "穿", verbPy: "chuān", mw: "条", mwPy: "tiáo" },
   { cn: "裤子", py: "kùzi", en: "trousers", verb: "穿", verbPy: "chuān", mw: "条", mwPy: "tiáo" },
   { cn: "裙子", py: "qúnzi", en: "skirt", verb: "穿", verbPy: "chuān", mw: "条", mwPy: "tiáo" },
-  { cn: "连衣裙", py: "liányīqún", en: "dress", verb: "穿", verbPy: "chuān", mw: "条", mwPy: "tiáo" },
+  { cn: "连衣裙", py: "liányīqún", en: "dress", verb: "穿", verbPy: "chuān", mw: "条", mwPy: "tiáo", altMw: "件", altMwPy: "jiàn" },
   { cn: "运动鞋", py: "yùndòngxié", en: "trainers", verb: "穿", verbPy: "chuān", mw: "双", mwPy: "shuāng" },
   { cn: "皮鞋", py: "píxié", en: "leather shoes", verb: "穿", verbPy: "chuān", mw: "双", mwPy: "shuāng" },
   { cn: "袜子", py: "wàzi", en: "socks", verb: "穿", verbPy: "chuān", mw: "双", mwPy: "shuāng" },
@@ -50,7 +53,7 @@ const WEAR_ITEMS: WearItem[] = [
   { cn: "太阳镜", py: "tàiyángjìng", en: "sunglasses", verb: "戴", verbPy: "dài", mw: "副", mwPy: "fù" },
   { cn: "帽子", py: "màozi", en: "hat", verb: "戴", verbPy: "dài", mw: "顶", mwPy: "dǐng" },
   { cn: "围巾", py: "wéijīn", en: "scarf", verb: "戴", verbPy: "dài", mw: "条", mwPy: "tiáo" },
-  { cn: "手表", py: "shǒubiǎo", en: "wristwatch", verb: "戴", verbPy: "dài", mw: "块", mwPy: "kuài" },
+  { cn: "手表", py: "shǒubiǎo", en: "wristwatch", verb: "戴", verbPy: "dài", mw: "块", mwPy: "kuài", altMw: "只", altMwPy: "zhī" },
 ];
 
 const HAIR_AND_FEATURES: { phrase: string; en: string; verb: "留着" | "长着"; py: "liúzhe" | "zhǎngzhe"; note: string }[] = [
@@ -106,8 +109,10 @@ export const drills: Drill[] = [
     guideRef: "wearing-clothes-glasses",
     generate(rng: Rng, tier: 1 | 2 | 3) {
       const person = rng.pick(PEOPLE);
-      const colour = rng.pick(COLOURS);
+      const pickedColour = rng.pick(COLOURS);
       const item = rng.pick(WEAR_ITEMS);
+      // 戴绿帽子 is an idiom for being cheated on, so a hat is never green here.
+      const colour = item.cn === "帽子" && pickedColour === "绿色" ? "蓝色" : pickedColour;
       const wrongVerb = item.verb === "穿" ? "戴" : "穿";
       const wrongVerbPy = item.verb === "穿" ? "dài" : "chuān";
 
@@ -134,7 +139,7 @@ export const drills: Drill[] = [
       if (tier === 2) {
         return {
           prompt: `Fill in the exact clothing/accessory measure word: **${person}${item.verb}着一___${colour}的${item.cn}（${item.en}）。**`,
-          answer: { type: "text", accept: [item.mw, item.mwPy], display: `${item.mw} (${item.mwPy})` },
+          answer: { type: "text", accept: item.altMw && item.altMwPy ? [item.mw, item.mwPy, item.altMw, item.altMwPy] : [item.mw, item.mwPy], display: `${item.mw} (${item.mwPy})` },
           hint: "Pick from 件 (tops), 条 (trousers/skirts/scarves), 双 (shoes/socks), 副 (glasses), 顶 (hats), 块 (watches).",
           solution: [`**${item.cn}** takes classifier **${item.mw} (${item.mwPy})**: **一${item.mw}${colour}的${item.cn}**。`],
         };
@@ -146,7 +151,21 @@ export const drills: Drill[] = [
       const fullPy = `${item.verbPy}zhe ${yiTone} ${item.mwPy}`;
       return {
         prompt: `Write **verb + 着 + 一 + exact classifier** (4 characters) to complete: **${person}今天____${colour}的${item.cn}（${item.en}）。**`,
-        answer: { type: "text", accept: [fullHz, fullPy, `${item.verbPy}zhe yī ${item.mwPy}`], display: `${fullHz} (${fullPy})` },
+        answer: {
+          type: "text",
+          accept:
+            item.altMw && item.altMwPy
+              ? [
+                  fullHz,
+                  fullPy,
+                  `${item.verbPy}zhe yī ${item.mwPy}`,
+                  `${item.verb}着一${item.altMw}`,
+                  `${item.verbPy}zhe ${item.altMwPy === "jiàn" ? "yí" : "yì"} ${item.altMwPy}`,
+                  `${item.verbPy}zhe yī ${item.altMwPy}`,
+                ]
+              : [fullHz, fullPy, `${item.verbPy}zhe yī ${item.mwPy}`],
+          display: `${fullHz} (${fullPy})`,
+        },
         traps: [
           {
             spec: { type: "text", accept: [`${wrongVerb}着一${item.mw}`] },
@@ -229,20 +248,23 @@ export const drills: Drill[] = [
           { cn: "开朗", py: "kāilǎng", en: "outgoing" },
         ]);
         const pPy = PEOPLE_PY[person];
+        // 我 only goes before kinship terms (我哥哥), never before a named person (林老师, 陈浩).
+        const owner = person === "林老师" || person === "陈浩" ? "" : "我";
+        const ownerPy = owner ? "wǒ " : "";
         return {
-          prompt: `Fix the English-interference error by replacing **是** with **很**: **我${person}是${adj.cn}。**`,
+          prompt: `Fix the English-interference error by replacing **是** with **很**: **${owner}${person}是${adj.cn}。**`,
           answer: {
             type: "text",
             accept: [
-              `我${person}很${adj.cn}`,
+              `${owner}${person}很${adj.cn}`,
               `${person}很${adj.cn}`,
-              `wǒ ${pPy} hěn ${adj.py}`,
+              `${ownerPy}${pPy} hěn ${adj.py}`,
               `${pPy} hěn ${adj.py}`,
             ],
-            display: `我${person}很${adj.cn}`,
+            display: `${owner}${person}很${adj.cn}`,
           },
           hint: "Never put 是 before a bare adjective — swap 是 for 很!",
-          solution: [`Replace **是** with **很**: **我${person}很${adj.cn}** (*wǒ ${pPy} hěn ${adj.py}* — ${adj.en}).`],
+          solution: [`Replace **是** with **很**: **${owner}${person}很${adj.cn}** (*${ownerPy}${pPy} hěn ${adj.py}* — ${adj.en}).`],
         };
       }
       const isBornVerb = rng.bool();
@@ -366,7 +388,7 @@ export const drills: Drill[] = [
         if (rel === 1) {
           return {
             prompt: `**${pA}** is **${hA} cm** and **${pB}** is **${hB} cm**. Fill in **比**, **没有**, or **一样**: **${pA}___${pB}高。**`,
-            answer: { type: "text", accept: ["没有", "méiyǒu"], display: "没有 (méiyǒu)" },
+            answer: { type: "text", accept: ["没有", "没", "méiyǒu", "méi"], display: "没有 (méiyǒu)" },
             traps: [{ spec: { type: "text", accept: ["比", "bǐ"] }, feedback: `${pA} (${hA} cm) is SHORTER than ${pB} (${hB} cm), so use **没有 (méiyǒu)** ('not as tall as'), not **比**!` }],
             hint: `Compare ${hA} cm vs ${hB} cm: ${pA} < ${pB} ('not as tall as').`,
             solution: [`${hA} < ${hB} → **${pA}没有${pB}高** (${pA} is not as tall as ${pB}).`],

@@ -198,7 +198,7 @@ export const morePapers: Paper[] = [
           "Sentence 2: 郊区没有市中心 + 热闹 / 方便，但是 + 更安静 / 空气也更新鲜.",
         ],
         modelAnswer:
-          "1) 市中心比郊区方便得多，因为有很多地铁站和超市。(Shìzhōngxīn bǐ jiāoqū fāngbiàn de duō, yīnwèi yǒu hěn duō dìtiězhàn hé chāoshì.) 2) 郊区没有市中心热闹，但是环境更安静，空气也更新鲜。(Jiāoqū méiyǒu shìzhōngxīn rènào, dànshì huánjìng gèng ānjìng, kōngqì yě gèng xīnxiān.)",
+          "1) 市中心比郊区方便得多，因为有很多地铁站和超市。(Shìzhōngxīn bǐ jiāoqū fāngbiàn de duō, yīnwèi yǒu hěn duō dìtiězhàn hé chāoshì.) 2) 郊区没有市中心热闹，但是环境更安静，空气也更新鲜。(Jiāoqū méiyǒu shìzhōngxīn rènao, dànshì huánjìng gèng ānjìng, kōngqì yě gèng xīnxiān.)",
         markScheme: [
           {
             point: "Uses A 比 B + Adj + 得多 / 一点儿 accurately without inserting 很 (e.g. 市中心比郊区方便得多)",
@@ -302,7 +302,7 @@ export const morePapers: Paper[] = [
           "Highlight countryside strengths (自然风景美, 空气新鲜, 环境安静) and finish with 虽然…但是将来我更想住在…，因为….",
         ],
         modelAnswer:
-          "市中心比农村方便得多，不但交通发达、地铁站和购物中心很多，而且非常热闹，买东西和看电影都很容易。不过，市中心常常堵车，晚上也有点儿吵。农村没有市中心那么方便，离医院也比较远，但是那里自然风景很美，空气比城市新鲜得多，环境也非常安静。虽然我喜欢周末去市中心逛街，但是将来我更想住在郊区或者农村附近，因为环境干净又舒服。(Shìzhōngxīn bǐ nóngcūn fāngbiàn de duō, búdàn jiāotōng fādá, dìtiězhàn hé gòuwù zhōngxīn hěn duō, érqiě fēicháng rènào, mǎi dōngxi hé kàn diànyǐng dōu hěn róngyì. Búguò, shìzhōngxīn chángcháng dǔchē, wǎnshang yě yǒudiǎnr chǎo. Nóngcūn méiyǒu shìzhōngxīn nàme fāngbiàn, lí yīyuàn yě bǐjiào yuǎn, dànshì nàlǐ zìrán fēngjǐng hěn měi, kōngqì bǐ chéngshì xīnxiān de duō, huánjìng yě fēicháng ānjìng. Suīrán wǒ xǐhuan zhōumò qù shìzhōngxīn guàngjiē, dànshì jiānglái wǒ gèng xiǎng zhù zài jiāoqū huòzhě nóngcūn fùjìn, yīnwèi huánjìng gānjìng yòu shūfu.)",
+          "市中心比农村方便得多，不但交通发达、地铁站和购物中心很多，而且非常热闹，买东西和看电影都很容易。不过，市中心常常堵车，晚上也有点儿吵。农村没有市中心那么方便，离医院也比较远，但是那里自然风景很美，空气比城市新鲜得多，环境也非常安静。虽然我喜欢周末去市中心逛街，但是将来我更想住在郊区或者农村附近，因为环境干净又舒服。(Shìzhōngxīn bǐ nóngcūn fāngbiàn de duō, búdàn jiāotōng fādá, dìtiězhàn hé gòuwù zhōngxīn hěn duō, érqiě fēicháng rènao, mǎi dōngxi hé kàn diànyǐng dōu hěn róngyì. Búguò, shìzhōngxīn chángcháng dǔchē, wǎnshang yě yǒudiǎnr chǎo. Nóngcūn méiyǒu shìzhōngxīn nàme fāngbiàn, lí yīyuàn yě bǐjiào yuǎn, dànshì nàlǐ zìrán fēngjǐng hěn měi, kōngqì bǐ chéngshì xīnxiān de duō, huánjìng yě fēicháng ānjìng. Suīrán wǒ xǐhuan zhōumò qù shìzhōngxīn guàngjiē, dànshì jiānglái wǒ gèng xiǎng zhù zài jiāoqū huòzhě nóngcūn fùjìn, yīnwèi huánjìng gānjìng yòu shūfu.)",
         markScheme: [
           {
             point: "Presents two city centre strengths using comparative or paired structures (方便得多 / 热闹 / 交通)",
@@ -528,14 +528,14 @@ export const morePapers: Paper[] = [
           "For Sentence 2, pair 马路旁边 (beside the main road) with 有点儿 (a bit).",
         ],
         modelAnswer:
-          "热闹 (rènào) carries a positive, warm attitude meaning lively, vibrant, or bustling, whereas 吵 (chǎo) is negative and means unpleasantly noisy. Sentence 1: 春节的时候市中心非常热闹，我特别喜欢去那里逛街。(Chūnjié de shíhou shìzhōngxīn fēicháng rènào, wǒ tèbié xǐhuan qù nàlǐ guàngjiē.) Sentence 2: 我家在马路旁边，晚上有点儿吵。(Wǒ jiā zài mǎlù pángbiān, wǎnshang yǒudiǎnr chǎo.)",
+          "热闹 (rènao) carries a positive, warm attitude meaning lively, vibrant, or bustling, whereas 吵 (chǎo) is negative and means unpleasantly noisy. Sentence 1: 春节的时候市中心非常热闹，我特别喜欢去那里逛街。(Chūnjié de shíhou shìzhōngxīn fēicháng rènao, wǒ tèbié xǐhuan qù nàlǐ guàngjiē.) Sentence 2: 我家在马路旁边，晚上有点儿吵。(Wǒ jiā zài mǎlù pángbiān, wǎnshang yǒudiǎnr chǎo.)",
         markScheme: [
           {
             point: "Clearly distinguishes positive/vibrant tone of 热闹 from negative/unpleasantly noisy tone of 吵",
             keywords: ["positive", "negative", "vibrant", "unpleasantly", "annoying"],
           },
           {
-            point: "Writes an accurate praising sentence using 非常热闹 / 很热闹 (rènào)",
+            point: "Writes an accurate praising sentence using 非常热闹 / 很热闹 (rènao)",
             keywords: ["非常热闹", "很热闹", "rènào", "rènao"],
           },
           {

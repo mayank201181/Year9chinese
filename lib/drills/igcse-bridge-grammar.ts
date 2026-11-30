@@ -226,7 +226,7 @@ export const drills: Drill[] = [
           const homeSubj = rng.pick(FAMILY_HOME_SUBJECTS);
           const p = rng.pick(petItems);
           return {
-            prompt: `Write **"two ${p.en}s"** in Mandarin using the \`两\` rule and exact classifier (as in \`${homeSubj.cn}家养了___\`).`,
+            prompt: `Write **"two ${p.en === "puppy" ? "puppies" : p.en === "goldfish" ? "goldfish" : `${p.en}s`}"** in Mandarin using the \`两\` rule and exact classifier (as in \`${homeSubj.cn}家养了___\`).`,
             answer: {
               type: "text",
               accept: [`两${p.mw}${p.noun}`, `liǎng ${p.mwPy} ${p.py}`],
@@ -436,40 +436,53 @@ export const drills: Drill[] = [
         { t: "明天下午", tPy: "míngtiān xiàwǔ", v: `打算${scene.verb}${scene.obj}`, vPy: `dǎsuàn ${scene.verbPy} ${scene.objPy}` },
         { t: "下个星期六", tPy: "xià gè xīngqīliù", v: `打算${scene.verb}${scene.obj}`, vPy: `dǎsuàn ${scene.verbPy} ${scene.objPy}` },
       ]);
-      const pieces = rng.shuffle([subj.cn, timeFrame.t, scene.place, timeFrame.v]);
+      const isFuture = timeFrame.v.startsWith("打算");
+      const pieces = rng.shuffle(
+        isFuture
+          ? [subj.cn, timeFrame.t, "打算", scene.place, `${scene.verb}${scene.obj}`]
+          : [subj.cn, timeFrame.t, scene.place, timeFrame.v],
+      );
       const stpvo = `${subj.cn}${timeFrame.t}${scene.place}${timeFrame.v}`;
       const tspvo = `${timeFrame.t}${subj.cn}${scene.place}${timeFrame.v}`;
       const tspvoComma = `${timeFrame.t}，${subj.cn}${scene.place}${timeFrame.v}`;
-      const isFuture = timeFrame.v.startsWith("打算");
       const futureAlt1 = isFuture ? `${subj.cn}${timeFrame.t}打算${scene.place}${scene.verb}${scene.obj}` : stpvo;
       const futureAlt2 = isFuture ? `${timeFrame.t}，${subj.cn}打算${scene.place}${scene.verb}${scene.obj}` : tspvoComma;
       const futureAlt3 = isFuture ? `${timeFrame.t}${subj.cn}打算${scene.place}${scene.verb}${scene.obj}` : tspvo;
       return {
-        prompt: `STPVO Word-Order Builder — arrange these 4 chunks into natural Mandarin: \`${pieces.join(" / ")}\``,
+        prompt: `STPVO Word-Order Builder — arrange these ${pieces.length} chunks into natural Mandarin: \`${pieces.join(" / ")}\``,
         answer: {
           type: "text",
-          accept: [
-            stpvo,
-            `${stpvo}。`,
-            tspvo,
-            `${tspvo}。`,
-            tspvoComma,
-            `${tspvoComma}。`,
-            futureAlt1,
-            `${futureAlt1}。`,
-            futureAlt2,
-            `${futureAlt2}。`,
-            futureAlt3,
-            `${futureAlt3}。`,
-            `${subj.py} ${timeFrame.tPy} ${scene.placePy} ${timeFrame.vPy}`,
-            `${timeFrame.tPy} ${subj.py} ${scene.placePy} ${timeFrame.vPy}`,
-          ],
-          display: `${stpvo}。`,
+          accept: isFuture
+            ? [
+                futureAlt1,
+                `${futureAlt1}。`,
+                futureAlt2,
+                `${futureAlt2}。`,
+                futureAlt3,
+                `${futureAlt3}。`, `${subj.cn}打算${timeFrame.t}${scene.place}${scene.verb}${scene.obj}`, `${subj.cn}打算${timeFrame.t}${scene.place}${scene.verb}${scene.obj}。`, `${subj.py} dǎsuàn ${timeFrame.tPy} ${scene.placePy} ${scene.verbPy} ${scene.objPy}`,
+                `${subj.py} ${timeFrame.tPy} dǎsuàn ${scene.placePy} ${scene.verbPy} ${scene.objPy}`,
+                `${timeFrame.tPy} ${subj.py} dǎsuàn ${scene.placePy} ${scene.verbPy} ${scene.objPy}`,
+              ]
+            : [
+                stpvo,
+                `${stpvo}。`,
+                tspvo,
+                `${tspvo}。`,
+                tspvoComma,
+                `${tspvoComma}。`,
+                `${subj.py} ${timeFrame.tPy} ${scene.placePy} ${timeFrame.vPy}`,
+                `${timeFrame.tPy} ${subj.py} ${scene.placePy} ${timeFrame.vPy}`,
+              ],
+          display: `${futureAlt1}。`,
         },
-        hint: `Apply STPVO (or TSPVO): Time (${timeFrame.t}) & Place (${scene.place}) MUST both come before the verb!`,
+        hint: isFuture
+          ? `Apply STPVO (or TSPVO): Time (${timeFrame.t}) & Place (${scene.place}) MUST both come before the main verb, and 打算 goes before the place phrase!`
+          : `Apply STPVO (or TSPVO): Time (${timeFrame.t}) & Place (${scene.place}) MUST both come before the verb!`,
         solution: [
-          `S: ${subj.cn} | T: ${timeFrame.t} | P: ${scene.place} | V+O: ${timeFrame.v}.`,
-          `Natural STPVO: ${stpvo}。(TSPVO: ${tspvoComma}。is also accepted!)`,
+          isFuture
+            ? `S: ${subj.cn} | T: ${timeFrame.t} | 打算 | P: ${scene.place} | V+O: ${scene.verb}${scene.obj}.`
+            : `S: ${subj.cn} | T: ${timeFrame.t} | P: ${scene.place} | V+O: ${timeFrame.v}.`,
+          `Natural STPVO: ${futureAlt1}。(TSPVO: ${futureAlt2}。is also accepted!)`,
         ],
       };
     },
@@ -583,7 +596,9 @@ export const drills: Drill[] = [
       const bodyClause =
         cp.open === "如果"
           ? `如果${cp.c1}，${subj.cn}${cp.wrong}${cp.c2}。`
-          : `${cp.open}${subj.cn}${cp.c1}，${cp.wrong}${cp.c2}。`;
+          : cp.open === "不但"
+            ? `${subj.cn}不但${cp.c1}，${cp.wrong}${cp.c2}。`
+            : `${cp.open}${subj.cn}${cp.c1}，${cp.wrong}${cp.c2}。`;
       return {
         prompt: `Repair the cross-wired connective error by typing ONLY the correct replacement for \`${cp.wrong}\`: \`${bodyClause}\``,
         answer: {
@@ -622,7 +637,7 @@ export const drills: Drill[] = [
             prompt: `Fill the exact hobby verb for **${hv.en}**: \`周末${subj.cn}经常___${hv.obj}。\``,
             answer: {
               type: "text",
-              accept: [hv.verb, hv.py],
+              accept: hv.obj === "作业" ? [hv.verb, hv.py, "写", "xiě"] : [hv.verb, hv.py],
               display: `${hv.verb} (${hv.py})`,
             },
             traps: [{ spec: { type: "text", accept: [hv.wrong] }, feedback: hv.why }],

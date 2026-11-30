@@ -403,7 +403,7 @@ Use **先…，然后…，再…** (first…, then…, next…) and **红绿灯
       heading: "City vs Suburbs & Neighbourhood Opinions",
       discovery: {
         problem:
-          "Read this balanced Year 9 opinion comparing two living areas:\n**郊区没有市中心热闹，但是空气更新鲜，环境也更安静。** *(Jiāoqū méiyǒu shìzhōngxīn rènào, dànshì kōngqì gèng xīnxiān, huánjìng yě gèng ānjìng.)*\n\nLook at how the speaker avoided saying *郊区比市中心不热闹* (which is WRONG in Mandarin!). What structure did they use for 'not as lively as', and what word did they place before **新鲜** and **安静** to mean 'even fresher / even quieter'?",
+          "Read this balanced Year 9 opinion comparing two living areas:\n**郊区没有市中心热闹，但是空气更新鲜，环境也更安静。** *(Jiāoqū méiyǒu shìzhōngxīn rènao, dànshì kōngqì gèng xīnxiān, huánjìng yě gèng ānjìng.)*\n\nLook at how the speaker avoided saying *郊区比市中心不热闹* (which is WRONG in Mandarin!). What structure did they use for 'not as lively as', and what word did they place before **新鲜** and **安静** to mean 'even fresher / even quieter'?",
         idea: "Never negate a **比** sentence by putting 不 before the adjective! Use **A 没有 B (那么) + Adj** (**郊区没有市中心热闹** = the suburbs are not as lively as the city centre). And use **更 (gèng — even more)** directly before an adjective to express a clear upgrade: **更安静 (gèng ānjìng — quieter / even quieter)**, **更方便 (gèng fāngbiàn — more convenient)**!",
       },
       body: `Comparing living in the **city centre (市中心 shìzhōngxīn)** versus the **suburbs (郊区 jiāoqū)** or **countryside (农村 nóngcūn)** is a classic IGCSE 0547 discussion topic — and ideal for showing off high-band Mandarin connectives!
@@ -416,7 +416,7 @@ Use **先…，然后…，再…** (first…, then…, next…) and **红绿灯
 | 农村 | nóngcūn | countryside / village | 自然风景美, 空气好, 交通不太方便 |
 | 方便 | fāngbiàn | convenient | 坐地铁很方便 (very convenient by MRT) |
 | 安静 | ānjìng | quiet / peaceful | 环境很安静 (quiet environment) |
-| 热闹 | rènào | lively / bustling | 市中心非常热闹 (bustling downtown) |
+| 热闹 | rènao | lively / bustling | 市中心非常热闹 (bustling downtown) |
 | 吵 | chǎo | noisy | 马路旁边有点儿吵 (a bit noisy by the road) |
 | 环境 | huánjìng | environment / surroundings | 环境很好 / 环境很干净 |
 | 交通 | jiāotōng | transport / traffic | 交通很方便 (convenient transport) |
@@ -428,7 +428,7 @@ Use **先…，然后…，再…** (first…, then…, next…) and **红绿灯
      *(Shìzhōngxīn bǐ jiāoqū fāngbiàn de duō, yīnwèi yǒu hěn duō dìtiězhàn, chāoshì hé gòuwù zhōngxīn.)*
 2. **Suburbs Advantage (没有…，但是更…):**
    - **郊区没有市中心热闹，但是更安静，空气也更新鲜。**
-     *(Jiāoqū méiyǒu shìzhōngxīn rènào, dànshì gèng ānjìng, kōngqì yě gèng xīnxiān.)*
+     *(Jiāoqū méiyǒu shìzhōngxīn rènao, dànshì gèng ānjìng, kōngqì yě gèng xīnxiān.)*
 3. **Balanced Personal Choice (虽然…，但是…):**
    - **虽然市中心有点儿吵，房子也比较贵，但是我更喜欢住在市中心，因为去学校和逛街都很方便。**
      *(Suīrán shìzhōngxīn yǒudiǎnr chǎo, fángzi yě bǐjiào guì, dànshì wǒ gèng xǐhuan zhù zài shìzhōngxīn, yīnwèi qù xuéxiào hé guàngjiē dōu hěn fāngbiàn.)*
@@ -475,12 +475,12 @@ Use **先…，然后…，再…** (first…, then…, next…) and **红绿灯
           problem:
             "Translate into natural Simplified Chinese (with tone-marked Pinyin): 'The suburbs are not as lively as the city centre, but they are quieter and the environment is very good.'",
           steps: [
-            "Clause 1 ('not as lively as'): `A 没有 B + Adj` → **郊区没有市中心热闹** (Jiāoqū méiyǒu shìzhōngxīn rènào).",
+            "Clause 1 ('not as lively as'): `A 没有 B + Adj` → **郊区没有市中心热闹** (Jiāoqū méiyǒu shìzhōngxīn rènao).",
             "Clause 2 ('but quieter'): **但是更安静** (dànshì gèng ānjìng).",
             "Clause 3 ('and the environment is very good'): **环境也很好** (huánjìng yě hěn hǎo).",
           ],
           answer:
-            "郊区没有市中心热闹，但是更安静，环境也很好。(Jiāoqū méiyǒu shìzhōngxīn rènào, dànshì gèng ānjìng, huánjìng yě hěn hǎo.)",
+            "郊区没有市中心热闹，但是更安静，环境也很好。(Jiāoqū méiyǒu shìzhōngxīn rènao, dànshì gèng ānjìng, huánjìng yě hěn hǎo.)",
           yourTurn: {
             question:
               "Write the Mandarin word for **suburbs** in Simplified Chinese or tone-marked Pinyin.",
@@ -510,15 +510,15 @@ Use **先…，然后…，再…** (first…, then…, next…) and **红绿灯
             answer: {
               type: "text",
               accept: ["热闹", "rènào", "rènao"],
-              display: "热闹 (rènào)",
+              display: "热闹 (rènao)",
             },
             solution:
-              "**热闹 (rènào / rènao)** means lively or bustling (e.g. 市中心非常热闹).",
+              "**热闹 (rènao; also heard as rènào)** means lively or bustling (e.g. 市中心非常热闹).",
           },
         },
       ],
       thinkDeeper:
-        "In Chinese, **热闹 (rènào)** is usually a **positive** word (vibrant, buzzing, festive!), whereas **吵 (chǎo — noisy)** is **negative**. When describing Orchard Road or Chinatown during Chinese New Year, why does choosing **热闹** instead of **吵** completely change the attitude of your sentence?",
+        "In Chinese, **热闹 (rènao)** is usually a **positive** word (vibrant, buzzing, festive!), whereas **吵 (chǎo — noisy)** is **negative**. When describing Orchard Road or Chinatown during Chinese New Year, why does choosing **热闹** instead of **吵** completely change the attitude of your sentence?",
     },
   ],
   learn: {
@@ -539,7 +539,7 @@ Use **先…，然后…，再…** (first…, then…, next…) and **红绿灯
       { front: "往左拐 / 往右拐", back: "turn left (wǎng zuǒ guǎi) / turn right (wǎng yòu guǎi)" },
       { front: "过马路 / 在第一个路口", back: "cross the road (guò mǎlù) / at the first intersection (zài dì-yī gè lùkǒu)" },
       { front: "市中心 / 郊区", back: "city centre (shìzhōngxīn) / suburbs (jiāoqū)" },
-      { front: "方便 / 安静 / 热闹", back: "convenient (fāngbiàn) / quiet (ānjìng) / lively (rènào)" },
+      { front: "方便 / 安静 / 热闹", back: "convenient (fāngbiàn) / quiet (ānjìng) / lively (rènao)" },
       { front: "环境很好 (huánjìng hěn hǎo)", back: "the environment / surroundings are very good" },
     ],
     mustKnow: [

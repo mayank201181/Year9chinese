@@ -76,7 +76,7 @@ const AREA_VOCAB = [
   { hanzi: "农村", pinyin: "nóngcūn", en: "countryside / village", alt: [] as string[] },
   { hanzi: "方便", pinyin: "fāngbiàn", en: "convenient", alt: [] as string[] },
   { hanzi: "安静", pinyin: "ānjìng", en: "quiet / peaceful", alt: [] as string[] },
-  { hanzi: "热闹", pinyin: "rènào", en: "lively / bustling", alt: ["rènao"] },
+  { hanzi: "热闹", pinyin: "rènao", en: "lively / bustling", alt: ["rènào"] },
   { hanzi: "吵", pinyin: "chǎo", en: "noisy", alt: [] as string[] },
   { hanzi: "环境", pinyin: "huánjìng", en: "environment / surroundings", alt: [] as string[] },
   { hanzi: "交通", pinyin: "jiāotōng", en: "transport / traffic", alt: [] as string[] },
@@ -99,7 +99,7 @@ const AREA_PAIRS = [
 const AREA_ADJS = [
   { hz: "方便", py: "fāngbiàn", en: "convenient", comp: "more convenient", altPy: [] as string[] },
   { hz: "安静", py: "ānjìng", en: "quiet", comp: "quieter", altPy: [] as string[] },
-  { hz: "热闹", py: "rènào", en: "lively", comp: "livelier", altPy: ["rènao"] },
+  { hz: "热闹", py: "rènao", en: "lively", comp: "livelier", altPy: ["rènào"] },
   { hz: "干净", py: "gānjìng", en: "clean", comp: "cleaner", altPy: [] as string[] },
   { hz: "安全", py: "ānquán", en: "safe", comp: "safer", altPy: [] as string[] },
   { hz: "远", py: "yuǎn", en: "far", comp: "farther", altPy: [] as string[] },
@@ -115,8 +115,11 @@ export const drills: Drill[] = [
     guideRef: "local-facilities",
     generate(rng, tier) {
       if (tier === 1) {
-        const place = rng.pick(PLACES);
+        let place = rng.pick(PLACES);
         const anchor = rng.pick(ANCHORS);
+        while (place.hanzi === anchor.hanzi) {
+          place = rng.pick(PLACES);
+        }
         if (rng.bool()) {
           return {
             prompt: `Near ${anchor.en} (${anchor.hanzi}附近), how do you say **${place.en}** in Simplified Chinese or tone-marked Pinyin?`,
@@ -146,8 +149,11 @@ export const drills: Drill[] = [
       }
 
       if (tier === 2) {
-        const place = rng.pick(PLACES);
+        let place = rng.pick(PLACES);
         const anchor = rng.pick(ANCHORS);
+        while (place.hanzi === anchor.hanzi) {
+          place = rng.pick(PLACES);
+        }
         return {
           prompt: `In ${anchor.en} (${anchor.hanzi}附近), which neighbourhood facility do you visit to **${place.action}**? Answer in Simplified Chinese or tone-marked Pinyin.`,
           answer: {
@@ -164,7 +170,10 @@ export const drills: Drill[] = [
 
       // Tier 3: Translate "Near [anchor] there is a [place]"
       const anchor = rng.pick(ANCHORS);
-      const place = rng.pick(PLACES.slice(0, 12));
+      let place = rng.pick(PLACES.slice(0, 12));
+      while (place.hanzi === anchor.hanzi) {
+        place = rng.pick(PLACES.slice(0, 12));
+      }
       const hz1 = `${anchor.hanzi}附近有一${place.mw}${place.hanzi}`;
       const py1 = `${anchor.pinyin} fùjìn yǒu yī ${place.mwPy} ${place.pinyin}`;
       const acc = [hz1, py1];
@@ -204,7 +213,10 @@ export const drills: Drill[] = [
       if (tier === 1) {
         if (rng.bool()) {
           const anchor = rng.pick(ANCHORS);
-          const place = rng.pick(PLACES.slice(0, 10));
+          let place = rng.pick(PLACES.slice(0, 10));
+          while (place.hanzi === anchor.hanzi) {
+            place = rng.pick(PLACES.slice(0, 10));
+          }
           const st = rng.pick(DIST_STATES);
           return {
             prompt: `Fill in the single Mandarin distance preposition: **${anchor.hanzi}___${place.hanzi}${st.hanzi}。**`,
@@ -253,7 +265,10 @@ export const drills: Drill[] = [
 
       if (tier === 2) {
         const anchor = rng.pick(ANCHORS);
-        const place = rng.pick(PLACES.slice(0, 10));
+        let place = rng.pick(PLACES.slice(0, 10));
+        while (place.hanzi === anchor.hanzi) {
+          place = rng.pick(PLACES.slice(0, 10));
+        }
         const st = rng.pick(DIST_STATES);
         const hz = `${anchor.hanzi}离${place.hanzi}${st.hanzi}`;
         const py = `${anchor.pinyin} lí ${place.pinyin} ${st.pinyin}`;

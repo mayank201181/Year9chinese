@@ -218,6 +218,16 @@ const MID_AUTUMN_ITEMS = [
   { cn: "传说", py: "chuánshuō", en: "legend", verb: "听", cue: "traditional folk story like 嫦娥奔月" },
 ];
 
+// Other verbs that are equally correct for a collocation, keyed by phrase.
+// gloss: also right when the English gloss is shown (tier 1); fix: also right when repairing a wrong verb with no gloss (tier 3).
+const ALT_VERBS: Record<string, { gloss: string[]; fix: string[] }> = {
+  看花灯: { gloss: ["赏", "shǎng"], fix: ["赏", "shǎng"] },
+  吃粽子: { gloss: [], fix: ["包", "bāo"] },
+  包粽子: { gloss: [], fix: ["吃", "chī"] },
+  吃汤圆: { gloss: [], fix: ["煮", "zhǔ"] },
+  吃元宵: { gloss: [], fix: ["煮", "zhǔ"] },
+};
+
 const DB_LANTERN_COLLOCATIONS = [
   { fest: "端午节", festEn: "Dragon Boat Festival", date: "五月初五", datePy: "Wǔyuè chūwǔ", verb: "划", verbPy: "huá", obj: "龙舟", objPy: "lóngzhōu", phrase: "划龙舟", phrasePy: "huá lóngzhōu", en: "row dragon boats", wrongVerb: "画", wrongHint: "画 (huà) means 'draw' — rowing uses 划 (huá)!" },
   { fest: "端午节", festEn: "Dragon Boat Festival", date: "五月初五", datePy: "Wǔyuè chūwǔ", verb: "吃", verbPy: "chī", obj: "粽子", objPy: "zòngzi", phrase: "吃粽子", phrasePy: "chī zòngzi", en: "eat sticky rice dumplings", wrongVerb: "喝", wrongHint: "粽子 is solid food wrapped in bamboo leaves — use 吃!" },
@@ -516,7 +526,7 @@ export const drills: Drill[] = [
             prompt: `Fill the exact verb for **${c.fest}** (${c.festEn}): \`___${c.obj}\` (${c.en}).`,
             answer: {
               type: "text",
-              accept: [c.verb, c.verbPy],
+              accept: [c.verb, c.verbPy, ...(ALT_VERBS[c.phrase]?.gloss ?? [])],
               display: `${c.verb} (${c.verbPy})`,
             },
             traps: [
@@ -595,7 +605,7 @@ export const drills: Drill[] = [
           prompt: `Spot and fix the WRONG verb in this ${c.festEn} sentence (type ONLY the correct replacement verb): \`去年${c.fest}，${subj.cn}${place.cn}${c.wrongVerb}${c.obj}。\``,
           answer: {
             type: "text",
-            accept: [c.verb, c.verbPy],
+            accept: [c.verb, c.verbPy, ...(ALT_VERBS[c.phrase]?.fix ?? [])],
             display: `${c.verb} (${c.verbPy})`,
           },
           traps: [
@@ -661,7 +671,7 @@ export const drills: Drill[] = [
             prompt: `Fix the illegal adverb after \`比\` (type ONE replacement character): \`${subj.cn}觉得${f.festival}比${otherFest.festival}很热闹。\``,
             answer: {
               type: "text",
-              accept: ["更", "gèng"],
+              accept: ["更", "gèng", "还", "hái"],
               display: "更 (gèng)",
             },
             traps: [{ spec: { type: "text", accept: ["很", "hěn"] }, feedback: "Never put 很 after 比! Replace 很 with 更 (gèng)." }],
@@ -713,7 +723,7 @@ export const drills: Drill[] = [
             prompt: `Complete the 'not as … as' comparison: \`${subj.cn}觉得${f.festival}___${otherFest.festival}那么热闹。\``,
             answer: {
               type: "text",
-              accept: ["没有", "méiyǒu"],
+              accept: ["没有", "没", "méiyǒu", "méi"],
               display: "没有 (méiyǒu)",
             },
             traps: [{ spec: { type: "text", accept: ["不比", "bùbǐ"] }, feedback: "The standard Year 9 'not as … as' pattern with 那么 is A 没有 B 那么 + adj!" }],

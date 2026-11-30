@@ -53,7 +53,7 @@ export const mcqPapers: Paper[] = [
         question: "Choose the correct sentence for 'My family lives in a detached house (villa).'",
         options: [
           "我家住别墅里。",
-          "我家在别墅住。",
+          "我家别墅里住在。",
           "我家住在别墅里。",
           "我家是住别墅里。",
         ],

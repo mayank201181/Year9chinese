@@ -576,7 +576,7 @@ export const paper: ExamPaper = {
       answerIndex: 0,
       hints: [
         "`A 没有 B (那么) + adj` means 'A is not as [adj] as B'.",
-        "Check `热闹` (rènào — lively/bustling), `更清新` (fresher), and `安静` (ānjìng — quiet).",
+        "Check `热闹` (rènao — lively/bustling), `更清新` (fresher), and `安静` (ānjìng — quiet).",
       ],
       explanation:
         "`郊区没有市中心那么热闹` means the suburbs (`郊区`) are not as lively (`热闹`) as the city centre (`市中心`). `但是空气更清新，生活也很安静` adds that the air is fresher and life is quiet.",

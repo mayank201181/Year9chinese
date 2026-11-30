@@ -83,7 +83,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "comparing-neighbourhoods",
         heading: "City vs Suburbs & Neighbourhood Opinions",
-        covers: "市中心 (shìzhōngxīn) vs 郊区 (jiāoqū); 方便 (fāngbiàn), 安静 (ānjìng), 热闹 (rènào), 环境很好; comparing areas with 比 and 没有 (郊区没有市中心热闹，但是更安静).",
+        covers: "市中心 (shìzhōngxīn) vs 郊区 (jiāoqū); 方便 (fāngbiàn), 安静 (ānjìng), 热闹 (rènao), 环境很好; comparing areas with 比 and 没有 (郊区没有市中心热闹，但是更安静).",
       },
     ],
   },

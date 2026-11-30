@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "In northern Chinese cities like Beijing and Xi'an, streets align strictly north–south and east–west, so locals commonly give directions using **东/南/西/北** ('walk 200 metres north, then turn east') instead of left/right!",
     "The polyphone **银行 (yínháng — bank)** literally means **'silver firm/guild'** — recalling the era when silver ingots (**银 yín**) were stored and exchanged by merchant guilds (**行 háng**).",
     "Singapore's bilingual MRT network lets Year 9 Tanglin students practise Chinese directions every day: **一站** (one stop), **换乘** (transfer lines), **出口** (exit), and **地铁站** (MRT station).",
-    "**热闹 (rènào)** combines **热 (hot)** and **闹 (bustling)** — in Chinese culture, a 'hot and bustling' street market or neighbourhood plaza is considered joyful and auspicious, unlike English 'noisy' (**吵 chǎo**).",
+    "**热闹 (rènao)** combines **热 (hot)** and **闹 (bustling)** — in Chinese culture, a 'hot and bustling' street market or neighbourhood plaza is considered joyful and auspicious, unlike English 'noisy' (**吵 chǎo**).",
   ],
   activities: [
     {

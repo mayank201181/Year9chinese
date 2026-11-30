@@ -783,7 +783,7 @@ export const practice: TopicPractice = {
           question: "Fill in the negative comparison word meaning *\"not as … as\"*: **地理___物理那么难。**",
           answer: {
             type: "text",
-            accept: ["没有", "méiyǒu"],
+            accept: ["没有", "没", "méiyǒu", "méi"],
             display: "没有 (méiyǒu)",
           },
           traps: [

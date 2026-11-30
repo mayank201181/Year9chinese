@@ -845,7 +845,7 @@ export const mcqPapers: Paper[] = [
         question: "Which adjective means **convenient**?",
         options: [
           "安静 (ānjìng)",
-          "热闹 (rènào)",
+          "热闹 (rènao)",
           "新鲜 (xīnxiān)",
           "方便 (fāngbiàn)",
         ],
@@ -862,7 +862,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "comparing-neighbourhoods",
-        question: "How does **热闹 (rènào)** differ in tone from **吵 (chǎo)**?",
+        question: "How does **热闹 (rènao)** differ in tone from **吵 (chǎo)**?",
         options: [
           "热闹 is usually positive ('lively/bustling'), while 吵 is negative ('noisy').",
           "热闹 means completely silent, while 吵 means clean and spacious.",
@@ -875,7 +875,7 @@ export const mcqPapers: Paper[] = [
           "热闹 has a warm, festive connotation; 吵 is an annoyance.",
         ],
         explanation:
-          "**热闹 (rènào)** has a positive nuance ('lively, vibrant, bustling'), whereas **吵 (chǎo)** is negative ('unpleasantly noisy').",
+          "**热闹 (rènao)** has a positive nuance ('lively, vibrant, bustling'), whereas **吵 (chǎo)** is negative ('unpleasantly noisy').",
       },
       {
         id: "neighbourhood-m3-q04",
@@ -895,7 +895,7 @@ export const mcqPapers: Paper[] = [
           "Place 更 directly before 安静 without 很.",
         ],
         explanation:
-          "**郊区没有市中心热闹，但是更安静。** (Jiāoqū méiyǒu shìzhōngxīn rènào, dànshì gèng ānjìng.) uses **没有** and **更安静** cleanly.",
+          "**郊区没有市中心热闹，但是更安静。** (Jiāoqū méiyǒu shìzhōngxīn rènao, dànshì gèng ānjìng.) uses **没有** and **更安静** cleanly.",
       },
       {
         id: "neighbourhood-m3-q05",
@@ -1192,7 +1192,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "马路旁边 = beside the road; 有点儿 (a bit) usually introduces a mild negative quality.",
-          "Check the negative tone of 吵 (chǎo) versus the positive tone of 热闹 (rènào).",
+          "Check the negative tone of 吵 (chǎo) versus the positive tone of 热闹 (rènao).",
         ],
         explanation:
           "**马路旁边有点儿吵** means it is **a bit noisy beside the road** — **有点儿** + **吵** expresses a mild complaint. Students often confuse negative **吵 (noisy)** with positive **热闹 (lively/bustling)**.",
@@ -2113,7 +2113,7 @@ export const mcqPapers: Paper[] = [
           "Reject any option that inserts 很 or 非常 after 比, or moves the adjective before 比.",
         ],
         explanation:
-          "**市中心比郊区热闹得多。** (Shìzhōngxīn bǐ jiāoqū rènào de duō.) places **得多** right after **热闹**. Inserting **很** or **非常** after **比** (*比郊区很热闹*) is one of the most heavily penalised IGCSE comparison mistakes.",
+          "**市中心比郊区热闹得多。** (Shìzhōngxīn bǐ jiāoqū rènao de duō.) places **得多** right after **热闹**. Inserting **很** or **非常** after **比** (*比郊区很热闹*) is one of the most heavily penalised IGCSE comparison mistakes.",
       },
       {
         id: "neighbourhood-m6-q05",
@@ -2160,7 +2160,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "comparing-neighbourhoods",
-        question: "How does choosing **热闹 (rènào)** instead of **吵 (chǎo)** change your meaning when describing Chinatown during Chinese New Year?",
+        question: "How does choosing **热闹 (rènao)** instead of **吵 (chǎo)** change your meaning when describing Chinatown during Chinese New Year?",
         options: [
           "It changes the location from a busy street to a quiet village.",
           "It shifts the sentence from present tense into past-tense regret.",
@@ -2173,7 +2173,7 @@ export const mcqPapers: Paper[] = [
           "Think about how examiners judge tone and opinion in reading and writing tasks.",
         ],
         explanation:
-          "**热闹 (rènào)** conveys a **positive, festive, lively** attitude, whereas **吵 (chǎo)** signals annoyance ('unpleasantly noisy'). Treating **热闹** and **吵** as interchangeable synonyms causes learners to misread a speaker's attitude.",
+          "**热闹 (rènao)** conveys a **positive, festive, lively** attitude, whereas **吵 (chǎo)** signals annoyance ('unpleasantly noisy'). Treating **热闹** and **吵** as interchangeable synonyms causes learners to misread a speaker's attitude.",
       },
       {
         id: "neighbourhood-m6-q08",

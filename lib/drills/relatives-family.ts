@@ -463,7 +463,7 @@ export const drills: Drill[] = [
         }
         if (sub === 1) {
           return {
-            prompt: `Fill in the respectful two-character verb meaning **'to visit warmly'**: **每年${fest}，${name}都会去${city}___${elder}。**`,
+            prompt: `Fill in the respectful two-character verb meaning **'to visit warmly'**: **${fest === "周末" ? "每个周末" : `每年${fest}`}，${name}都会去${city}___${elder}。**`,
             answer: { type: "text", accept: ["看望", "kànwàng"], display: "看望 (kànwàng)" },
             traps: [{ spec: { type: "text", accept: ["看见", "kànjiàn"] }, feedback: "**看见** means 'to catch sight of'; warmly visiting elders is **看望 (kànwàng)**." }],
             hint: "Starts with 看 (kàn) and expresses caring visits to relatives.",
@@ -552,7 +552,7 @@ export const drills: Drill[] = [
         }
         if (mode === 2) {
           return {
-            prompt: `Fill in the three-character noun meaning **'whole-family portrait photo'**: **每年${fest}，${name}全家都会在${rel}家拍一张___。**`,
+            prompt: `Fill in the three-character noun meaning **'whole-family portrait photo'**: **${fest === "周末" ? "每个周末" : `每年${fest}`}，${name}全家都会在${rel}家拍一张___。**`,
             answer: { type: "text", accept: ["全家福", "quánjiāfú"], display: "全家福 (quánjiāfú)" },
             hint: "Literally 'whole (全) + family (家) + blessing (福)'.",
             solution: ["**全家福 (quánjiāfú)** = whole-family portrait photo."],
@@ -633,7 +633,7 @@ export const drills: Drill[] = [
         };
       }
       return {
-        prompt: `Fill in the future-plan verb ('plan to') to add a future time frame: **今年${fest}，${name}___坐飞机去${city}看望${rel}。**`,
+        prompt: `Fill in the future-plan verb ('plan to') to add a future time frame: **${fest === "周末" ? "这个周末" : `今年${fest}`}，${name}___坐飞机去${city}看望${rel}。**`,
         answer: { type: "text", accept: ["打算", "dǎsuan", "dǎsuàn"], display: "打算 (dǎsuan)" },
         hint: "A high-band IGCSE verb for future plans (dǎsuan).",
         solution: [`**打算 (dǎsuan)** introduces a future plan: **${name}打算坐飞机去${city}看望${rel}**。`],
